@@ -183,7 +183,6 @@
     var key = addMessage({ text: text, outgoing: true, status: "sending" });
     var handler = api.onSendMessage;
     if (typeof handler !== "function") {
-      window.setTimeout(function () { updateMessageStatus(key, "delivered"); }, 450);
       return key;
     }
 
