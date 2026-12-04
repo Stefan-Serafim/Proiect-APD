@@ -172,7 +172,7 @@ static void wifi_event_handler(void *arg, esp_event_base_t event_base,
       break;
     }
   } else if (event_base == IP_EVENT && event_id == IP_EVENT_AP_STAIPASSIGNED) {
-    const auto *evt = (const ip_event_assigned_ip_to_client_t *)event_data;
+    const auto *evt = (const ip_event_ap_staipassigned_t *)event_data;
     if (evt) {
       ESP_LOGI(TAG, "SoftAP DHCP assigned IP " IPSTR " to " MACSTR,
                IP2STR(&evt->ip), MAC2STR(evt->mac));
