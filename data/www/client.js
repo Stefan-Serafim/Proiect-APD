@@ -1,6 +1,6 @@
 // data/www/client.js
 const STORAGE_KEY = "apd_offline_chat_history_v1";
-export const MAX_PAYLOAD_BYTES = 250; // ESP-NOW v1 payload limit
+export const MAX_PAYLOAD_BYTES = 220;
 
 const encoder = new TextEncoder();
 
@@ -10,9 +10,9 @@ export class ChatClient {
     const host = window.location.hostname || "192.168.4.1";
     this.wsUrl = options.wsUrl || `ws://${host}/ws`;
     this.apiBaseUrl = options.apiBaseUrl || `http://${host}`;
-    this.useMock = options.useMock ?? true;
+    this.useMock = options.useMock ?? false;
     this.enableRestFallback = options.enableRestFallback ?? false;
-    this.maxPayloadBytes = options.maxPayloadBytes ?? MAX_PAYLOAD_BYTES;
+    this.maxPayloadBytes = MAX_PAYLOAD_BYTES;
 
     this.ws = null;
     this.reconnectTimer = null;
@@ -37,6 +37,14 @@ export class ChatClient {
       reconnectAttempt: this.reconnectAttempt,
       messageCount: this.messages.length,
       maxPayloadBytes: this.maxPayloadBytes,
+    };
+  }
+
+  getUiConnectionState() {
+    return {
+      wsConnected: this.wsConnected,
+      peerOnline: this.peerOnline,
+      mode: this.useMock ? "mock" : "websocket",
     };
   }
 
@@ -80,7 +88,7 @@ export class ChatClient {
 
   init() {
     this.ui?.renderMessages?.(this.messages);
-    this.ui?.setConnectionState?.({ wsConnected: false, peerOnline: false });
+    this.ui?.setConnectionState?.(this.getUiConnectionState());
 
     if (this.useMock) {
       this.startMockMode();
@@ -124,7 +132,7 @@ export class ChatClient {
   startMockMode() {
     this.wsConnected = true;
     this.peerOnline = true;
-    this.ui?.setConnectionState?.({ wsConnected: true, peerOnline: true });
+    this.ui?.setConnectionState?.(this.getUiConnectionState());
     this.emit({ type: "ready", mode: "mock" });
   }
 
@@ -159,7 +167,7 @@ export class ChatClient {
     this.ws.onopen = () => {
       this.reconnectAttempt = 0;
       this.wsConnected = true;
-      this.ui?.setConnectionState?.({ wsConnected: true, peerOnline: this.peerOnline });
+      this.ui?.setConnectionState?.(this.getUiConnectionState());
       this.ws.send(JSON.stringify({ type: "sync_request" }));
       this.emit({ type: "ws_open" });
     };
@@ -175,7 +183,7 @@ export class ChatClient {
 
     this.ws.onclose = () => {
       this.wsConnected = false;
-      this.ui?.setConnectionState?.({ wsConnected: false, peerOnline: this.peerOnline });
+      this.ui?.setConnectionState?.(this.getUiConnectionState());
       this.emit({ type: "ws_close" });
       this.scheduleReconnect();
     };
@@ -229,7 +237,7 @@ export class ChatClient {
 
     if (data.type === "peer_status") {
       this.peerOnline = Boolean(data.online);
-      this.ui?.setConnectionState?.({ wsConnected: this.wsConnected, peerOnline: this.peerOnline });
+      this.ui?.setConnectionState?.(this.getUiConnectionState());
     }
   }
 
@@ -257,7 +265,7 @@ export class ChatClient {
     return { ok: true, text: trimmed, byteLength };
   }
 
-  sendMessage(rawText) {
+  sendMessage(rawText, { localId } = {}) {
     const check = this.validateText(rawText);
     if (!check.ok) {
       return { ok: false, error: check.error };
@@ -272,6 +280,7 @@ export class ChatClient {
       status: "sending",
       retries: 0,
       byteLength: check.byteLength,
+      ...(localId != null ? { localId: String(localId) } : {}),
     };
 
     this.messages = this.deduplicateAndSort([...this.messages, msg]);
@@ -297,10 +306,15 @@ export class ChatClient {
     }
 
     if (this.ws && this.ws.readyState === WebSocket.OPEN) {
-      this.ws.send(
-        JSON.stringify({ type: "send", id, text: check.text, timestamp: msg.timestamp })
-      );
-      return { ok: true, id, byteLength: check.byteLength };
+      try {
+        this.ws.send(
+          JSON.stringify({ type: "send", id, text: check.text, timestamp: msg.timestamp })
+        );
+        return { ok: true, id, msg_id: id, byteLength: check.byteLength };
+      } catch (error) {
+        this.updateMessageStatus(id, "failed");
+        return { ok: false, error: error.message || "Trimiterea prin WebSocket a eșuat." };
+      }
     }
 
     if (this.enableRestFallback) {

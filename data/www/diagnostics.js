@@ -184,7 +184,7 @@ export class DiagnosticsRunner {
     document.body.appendChild(link);
     link.click();
     document.body.removeChild(link);
-    URL.revokeObjectURL(url);
+    setTimeout(() => URL.revokeObjectURL(url), 0);
   }
 
   exportCsv(filename = "apd_diag_results.csv") {

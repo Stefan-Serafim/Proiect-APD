@@ -69,19 +69,32 @@
     status.className = "delivery-status " + message.status;
   }
 
+  function createLocalKey() {
+    var key;
+    do {
+      key = "local-" + (++serial);
+    } while (messages[key]);
+    return key;
+  }
+
   function addMessage(data) {
     if (typeof data === "string") data = { text: data, outgoing: false };
     if (!data || typeof data !== "object") return null;
 
     var text = data.text == null ? "" : String(data.text);
-    var outgoing = data.outgoing === true || data.is_outgoing === true;
+    var outgoing = data.outgoing === true || data.is_outgoing === true ||
+      data.sender === "self" || data.sender === "local";
     var serverId = data.msg_id != null ? String(data.msg_id) : (data.id != null ? String(data.id) : "");
-    var key = data.localId != null ? String(data.localId) : (serverId || "local-" + (++serial));
+    var key = data.localId != null ? String(data.localId) : (serverId || createLocalKey());
     var message = messages[key];
     if (message) {
       message.text = text;
       message.status = normalizeStatus(data.status || message.status);
       message.textNode.textContent = text;
+      if (serverId) {
+        message.serverId = serverId;
+        serverIds[serverId] = key;
+      }
       renderStatus(message);
       return key;
     }
@@ -127,6 +140,27 @@
     return key;
   }
 
+  function renderMessages(items) {
+    while (messageList.firstChild) messageList.removeChild(messageList.firstChild);
+    messages = Object.create(null);
+    serverIds = Object.create(null);
+    if (Array.isArray(items)) {
+      items.forEach(function (item) { addMessage(item); });
+    }
+    updateEmptyState();
+  }
+
+  function upsertMessage(data) {
+    if (!data || typeof data !== "object") return null;
+    var existing = data.localId != null
+      ? resolveMessage(data.localId)
+      : (data.id != null ? resolveMessage(data.id) : null);
+    if (existing && data.localId == null) {
+      data = Object.assign({}, data, { localId: existing.key });
+    }
+    return addMessage(data);
+  }
+
   function resolveMessage(id) {
     var key = String(id);
     return messages[key] || (serverIds[key] ? messages[serverIds[key]] : null);
@@ -152,46 +186,75 @@
     if (peerName) label.textContent += " · " + String(peerName);
   }
 
+  function setConnectionState(state) {
+    if (!state || typeof state !== "object") return;
+    setPeerStatus(state.peerOnline === true && state.wsConnected === true);
+    var mode = document.getElementById("diagnostic-mode");
+    if (state.mode === "mock") {
+      mode.textContent = "Mod mock local";
+    } else {
+      mode.textContent = state.wsConnected ? "Mod WebSocket conectat" : "Mod WebSocket deconectat";
+    }
+  }
+
   function setNodeName(name) {
     document.getElementById("node-name").textContent = String(name || "Nod local");
   }
 
   function setDiagnostics(data) {
     if (!data || typeof data !== "object") return;
-    if (data.running !== undefined || data.total !== undefined) {
-      var done = Number(data.completed) || 0;
-      var total = Number(data.total) || 0;
+    var sent = data.sent !== undefined ? Number(data.sent) || 0 : Number(data.completed) || 0;
+    var total = data.total !== undefined ? Number(data.total) || 0 : 100;
+    if (data.running !== undefined || data.total !== undefined || data.sent !== undefined) {
       document.getElementById("burst-result").textContent = data.running
-        ? "Test în curs: " + done + " / " + total
-        : (total ? "Finalizat: " + done + " / " + total : "Pregătit pentru 100 de pachete");
+        ? "Test în curs: " + sent + " / " + total
+        : (sent ? "Finalizat: " + sent + " pachete" : "Pregătit pentru 100 de pachete");
     }
-    if (data.avg_rtt_ms !== undefined) {
-      document.getElementById("rtt-value").textContent = data.avg_rtt_ms + " ms";
+    var avgRtt = data.avgRttMs !== undefined ? data.avgRttMs : data.avg_rtt_ms;
+    var minRtt = data.minRttMs !== undefined ? data.minRttMs : data.min_rtt_ms;
+    var maxRtt = data.maxRttMs !== undefined ? data.maxRttMs : data.max_rtt_ms;
+    if (avgRtt !== undefined) {
+      var hasRtt = data.delivered !== undefined
+        ? Number(data.delivered) > 0
+        : sent > 0;
+      document.getElementById("rtt-value").textContent =
+        hasRtt ? avgRtt + " ms" : "— ms";
       document.getElementById("rtt-range").textContent =
-        "Min " + (data.min_rtt_ms == null ? "—" : data.min_rtt_ms) +
-        " · Max " + (data.max_rtt_ms == null ? "—" : data.max_rtt_ms);
+        "Min " + (!hasRtt || minRtt == null ? "—" : minRtt) +
+        " · Max " + (!hasRtt || maxRtt == null ? "—" : maxRtt);
     }
-    if (data.loss_pct !== undefined || data.lost !== undefined) {
+    var loss = data.packetLossPct !== undefined ? data.packetLossPct : data.loss_pct;
+    if (loss !== undefined || data.failed !== undefined || data.lost !== undefined) {
       document.getElementById("loss-value").textContent =
-        data.loss_pct == null ? "—" : Number(data.loss_pct).toFixed(1) + "%";
+        sent === 0 || loss == null ? "—" : Number(loss).toFixed(1) + "%";
       document.getElementById("loss-detail").textContent =
-        (Number(data.lost) || 0) + " pierdute · " + (Number(data.completed) || 0) + " finalizate";
+        sent === 0
+          ? "Statistici indisponibile"
+          : (Number(data.failed !== undefined ? data.failed : data.lost) || 0) +
+            " pierdute · " + sent + " finalizate";
+    }
+    if (data.scenario !== undefined) {
+      document.getElementById("diagnostic-message").textContent =
+        "Scenariu „" + data.scenario + "”: " + (Number(data.delivered) || 0) +
+        " livrate, " + (Number(data.failed) || 0) + " eșuate.";
     }
   }
 
   function sendMessage(text) {
-    var key = addMessage({ text: text, outgoing: true, status: "sending" });
+    var content = String(text).trim();
+    if (!content || getBytes(content) > MAX_BYTES) return null;
+    var key = addMessage({ text: content, outgoing: true, status: "sending" });
     var handler = api.onSendMessage;
     if (typeof handler !== "function") {
-      window.setTimeout(function () { updateMessageStatus(key, "delivered"); }, 450);
+      updateMessageStatus(key, "failed");
       return key;
     }
 
     try {
-      var result = handler(text, { id: key });
+      var result = handler(content, { id: key });
       if (result && typeof result.then === "function") {
         result.then(function (response) {
-          if (response && response.ok === false) {
+          if (!response || response.ok === false) {
             updateMessageStatus(key, "failed");
             return;
           }
@@ -251,21 +314,33 @@
     previousFocus = document.activeElement;
     diagnosticPanel.hidden = false;
     document.body.classList.add("modal-open");
-    document.getElementById("diagnostic-mode").textContent = api.mockMode ? "Mod mock local" : "Client conectat";
     diagnosticDialog.focus();
   });
-  document.getElementById("burst-test").addEventListener("click", function () {
+  function runDiagnosticsAction(action) {
     var status = document.getElementById("diagnostic-message");
     if (typeof api.onDiagnosticsAction !== "function") {
       status.textContent = "Modulul de diagnostic nu este conectat încă.";
       return;
     }
     try {
-      api.onDiagnosticsAction("burst");
+      var result = api.onDiagnosticsAction(action);
+      if (result && typeof result.catch === "function") {
+        result.catch(function (error) {
+          status.textContent = "Acțiunea de diagnostic a eșuat.";
+          console.error("Acțiunea de diagnostic a eșuat:", error);
+        });
+      }
     } catch (error) {
-      status.textContent = "Testul nu a putut fi pornit.";
-      console.error("Pornirea testului de diagnostic a eșuat:", error);
+      status.textContent = "Acțiunea de diagnostic a eșuat.";
+      console.error("Acțiunea de diagnostic a eșuat:", error);
     }
+  }
+  document.getElementById("burst-test").addEventListener("click", function () {
+    runDiagnosticsAction("burst");
+  });
+  document.getElementById("csv-export").addEventListener("click", function (event) {
+    event.preventDefault();
+    runDiagnosticsAction("export");
   });
   diagnosticPanel.addEventListener("click", function (event) {
     if (event.target.hasAttribute("data-diagnostics-close")) closeDiagnostics();
@@ -276,19 +351,19 @@
 
   var api = {
     addMessage: addMessage,
+    renderMessages: renderMessages,
+    upsertMessage: upsertMessage,
     updateMessageStatus: updateMessageStatus,
     setPeerStatus: setPeerStatus,
+    setConnectionState: setConnectionState,
     setNodeName: setNodeName,
     setDiagnostics: setDiagnostics,
+    renderDiagnostics: setDiagnostics,
     getMessageBytes: getBytes,
     maxMessageBytes: MAX_BYTES,
     onSendMessage: null,
     onDiagnosticsAction: null
   };
-  Object.defineProperty(api, "mockMode", {
-    enumerable: true,
-    get: function () { return typeof api.onSendMessage !== "function"; }
-  });
   window.ChatUI = api;
   updateComposer();
 })();
