@@ -81,7 +81,7 @@
         <article class="diagnostic-card">
           <span class="card-label">Export</span>
           <strong>Raport CSV</strong>
-          <a id="csv-export" class="secondary-button button-link" href="/api/metrics.csv">Descarcă CSV</a>
+          <a id="csv-export" class="secondary-button button-link" href="#" data-diagnostic-action="export" download="apd_diag_results.csv">Descarcă CSV</a>
         </article>
       </div>
       <p id="diagnostic-message" class="diagnostic-message" role="status">Conectează modulul de diagnostic pentru rezultate live.</p>
@@ -93,7 +93,28 @@
   </div>
 
   <script src="ui.js"></script>
-  <!-- <script src="client.js"></script> -->
-  <!-- <script src="diagnostics.js"></script> -->
+  <script type="module">
+    import { ChatClient } from "./client.js";
+    import { DiagnosticsRunner } from "./diagnostics.js";
+
+    const ui = window.ChatUI;
+    const client = new ChatClient(ui, { useMock: false });
+    const diagnostics = new DiagnosticsRunner(client, ui);
+
+    ui.onSendMessage = (text, options) =>
+      client.sendMessage(text, { localId: options.id });
+    ui.onDiagnosticsAction = (action) => {
+      if (action === "burst") {
+        return diagnostics.runBurst({ count: 100, intervalMs: 120 });
+      }
+      if (action === "export") {
+        diagnostics.exportCsv();
+      }
+    };
+
+    window.ChatClient = client;
+    window.DiagnosticsRunner = diagnostics;
+    client.init();
+  </script>
 </body>
 </html>
