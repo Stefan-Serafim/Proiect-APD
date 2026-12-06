@@ -215,7 +215,9 @@ static void captive_dns_task(void *arg) {
 
   s_dns_sock = sock;
   uint8_t buf[512];
-  const uint32_t ap_ip = inet_addr("192.168.4.1");
+  char ap_ip_str[16] = "192.168.4.1";
+  (void)espnow_link_get_ap_ip(ap_ip_str, sizeof(ap_ip_str));
+  const uint32_t ap_ip = inet_addr(ap_ip_str);
 
   while (s_dns_running) {
     struct sockaddr_in client = {};
@@ -304,9 +306,14 @@ static esp_err_t configure_ap_netif_and_dhcp(void) {
     ESP_LOGW(TAG, "dhcps_stop unexpected error: %s", esp_err_to_name(stop_err));
   }
 
+#if defined(CONFIG_APP_NODE_ID) && (CONFIG_APP_NODE_ID == 1)
+  const uint8_t third_octet = 4;
+#else
+  const uint8_t third_octet = 5;
+#endif
   esp_netif_ip_info_t ip_info = {};
-  esp_netif_set_ip4_addr(&ip_info.ip, 192, 168, 4, 1);
-  esp_netif_set_ip4_addr(&ip_info.gw, 192, 168, 4, 1);
+  esp_netif_set_ip4_addr(&ip_info.ip, 192, 168, third_octet, 1);
+  esp_netif_set_ip4_addr(&ip_info.gw, 192, 168, third_octet, 1);
   esp_netif_set_ip4_addr(&ip_info.netmask, 255, 255, 255, 0);
   esp_err_t err = esp_netif_set_ip_info(s_ap_netif, &ip_info);
   if (err != ESP_OK) {

@@ -205,6 +205,25 @@ export class ChatClient {
       return;
     }
 
+    if (data.type === "status" && !data.id && data.node_name) {
+      if (data.peer && typeof data.peer.online === "boolean") {
+        this.peerOnline = data.peer.online;
+        this.ui?.setConnectionState?.({
+          wsConnected: this.wsConnected,
+          peerOnline: this.peerOnline,
+          peerName: data.peer.name || "",
+        });
+      }
+      this.emit({
+        type: "node_info",
+        id: data.node_id,
+        name: data.node_name,
+        ip: data.ap_ip,
+        ssid: data.ap_ssid,
+      });
+      return;
+    }
+
     if (data.type === "status" && data.id) {
       this.updateMessageStatus(data.id, data.status, data.extra);
       this.emit({ type: "ack", id: data.id, status: data.status, extra: data.extra });
@@ -229,7 +248,11 @@ export class ChatClient {
 
     if (data.type === "peer_status") {
       this.peerOnline = Boolean(data.online);
-      this.ui?.setConnectionState?.({ wsConnected: this.wsConnected, peerOnline: this.peerOnline });
+      this.ui?.setConnectionState?.({
+        wsConnected: this.wsConnected,
+        peerOnline: this.peerOnline,
+        peerName: data.name || "",
+      });
     }
   }
 
