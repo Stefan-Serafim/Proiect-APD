@@ -34,7 +34,7 @@ if (ui) {
       ui.addMessage(payload);
     },
     setConnectionState({ wsConnected, peerOnline, peerName }) {
-      ui.setPeerStatus(Boolean(peerOnline), wsConnected ? (peerName || "") : "WS offline");
+      ui.setPeerStatus(Boolean(wsConnected && peerOnline), wsConnected ? (peerName || "") : "");
     },
     renderDiagnostics(summary) {
       if (!summary) return;
