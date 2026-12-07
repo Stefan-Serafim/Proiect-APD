@@ -761,6 +761,28 @@ bool retry_manager_get_active_peer(chat_peer_t *out)
         }
     }
     xSemaphoreGive(s_state_mutex);
+
+    if (!found) {
+        espnow_neighbor_t nbs[ESPNOW_MAX_NEIGHBORS] = {};
+        const size_t n = espnow_link_get_neighbors(nbs, ESPNOW_MAX_NEIGHBORS);
+        for (size_t i = 0; i < n; ++i) {
+            if (nbs[i].used && nbs[i].node_id != 0 && nbs[i].node_id != s_self_id) {
+                upsert_peer(nbs[i].mac, nbs[i].node_id, nbs[i].rssi);
+                xSemaphoreTake(s_state_mutex, portMAX_DELAY);
+                for (size_t j = 0; j < CHAT_MAX_PEERS; ++j) {
+                    if (s_peers[j].used && s_peers[j].node_id == nbs[i].node_id) {
+                        if (out) *out = s_peers[j];
+                        memcpy(s_selected_mac, s_peers[j].mac, APP_MAC_LEN);
+                        s_have_selected = true;
+                        found = true;
+                        break;
+                    }
+                }
+                xSemaphoreGive(s_state_mutex);
+                break;
+            }
+        }
+    }
     return found;
 }
 
