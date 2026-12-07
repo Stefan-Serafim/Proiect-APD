@@ -158,10 +158,11 @@ static void handle_command(char *line) {
     messaging_stats_t st = {};
     retry_manager_get_stats(&st);
     printf("Node: %s (id=%d) | AP: %s (%s, clients=%d) | ch=%u | "
-           "espnow_peers=%d | neighbors=%u | MAC=%s\n",
+           "espnow_peers=%d (encrypted=%d) | neighbors=%u | MAC=%s\n",
            CONFIG_APP_NODE_NAME, CONFIG_APP_NODE_ID, CONFIG_APP_AP_SSID, ap_ip,
            espnow_link_get_ap_client_count(), espnow_link_get_channel(),
-           espnow_link_get_peer_count(), (unsigned)r_nb_count, macs);
+           espnow_link_get_peer_count(), espnow_link_get_encrypted_peer_count(),
+           (unsigned)r_nb_count, macs);
     printf("EMB-1 Radio: tx_sent=%" PRIu32 " tx_cb=%" PRIu32 " ok=%" PRIu32
            " fail=%" PRIu32 " rx=%" PRIu32 " drop=%" PRIu32 " invalid=%" PRIu32
            "\n",

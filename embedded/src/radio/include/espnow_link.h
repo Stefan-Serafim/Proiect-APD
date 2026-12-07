@@ -52,6 +52,7 @@ esp_err_t espnow_link_add_peer(const uint8_t mac[APP_MAC_LEN]);
 esp_err_t espnow_link_remove_peer(const uint8_t mac[APP_MAC_LEN]);
 bool espnow_link_peer_exists(const uint8_t mac[APP_MAC_LEN]);
 int espnow_link_get_peer_count(void);
+int espnow_link_get_encrypted_peer_count(void);
 size_t espnow_link_get_neighbors(espnow_neighbor_t *out, size_t max_neighbors);
 bool espnow_link_find_neighbor_by_id(uint8_t node_id, espnow_neighbor_t *out);
 void espnow_link_prune_neighbors(uint32_t timeout_ms);

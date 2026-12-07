@@ -294,6 +294,7 @@ char *ws_build_status_json(void)
     cJSON_AddNumberToObject(root, "channel", espnow_link_get_channel());
     cJSON_AddNumberToObject(root, "ap_clients", espnow_link_get_ap_client_count());
     cJSON_AddNumberToObject(root, "espnow_peers", espnow_link_get_peer_count());
+    cJSON_AddNumberToObject(root, "espnow_encrypted_peers", espnow_link_get_encrypted_peer_count());
     cJSON_AddNumberToObject(root, "pending_queue", (double)message_queue_pending_count());
 
     uint8_t mac[APP_MAC_LEN];

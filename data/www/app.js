@@ -85,6 +85,10 @@ if (ui) {
   };
 
   ui.onDiagnosticsAction = (action) => {
+    if (action === "export") {
+      diagnostics.exportCsv();
+      return;
+    }
     if (action !== "burst" || diagnostics.running) return;
     const statusEl = document.getElementById("diagnostic-message");
     if (statusEl) {
