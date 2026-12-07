@@ -36,6 +36,12 @@ Scriptul incarca firmware-ul si imaginea SPIFFS din `data/www/` in partitia `www
 
 Dupa ce incarci firmware-ul, deschide monitorul serial la 115200 si reporneste placa ca sa vezi mesajele de la pornire.
 
+## Criptarea ESP-NOW
+
+Cadrele unicast de mesagerie, ACK si test sunt criptate cu CCMP prin LMK. HELLO-ul de descoperire este broadcast si ramane necriptat, deoarece ESP-NOW nu cripteaza multicast/broadcast. Ambele noduri trebuie configurate cu acelasi `CONFIG_APP_ESPNOW_KEY_HEX` (64 caractere hexazecimale); cheia implicita din repository este publica si destinata exclusiv demonstratiei. Schimba cheia pentru orice utilizare in afara laboratorului. Comanda seriala `/info` afiseaza numarul peer-ilor criptati.
+
+Protocolul de verificare cu doua placi si tabelul de rezultate sunt in [docs/hardware_validation.md](docs/hardware_validation.md) si [tests/results/hardware-validation.csv](tests/results/hardware-validation.csv). Nu completa rezultate hardware inainte de a rula efectiv cazurile de test.
+
 Echipa Web poate verifica aspectul paginii in browser cand exista `data/www/index.html`. Mesageria se testeaza cu ambele placi dupa integrarea modulelor.
 
 ## Structura

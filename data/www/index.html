@@ -93,28 +93,6 @@
   </div>
 
   <script src="ui.js"></script>
-  <script type="module">
-    import { ChatClient } from "./client.js";
-    import { DiagnosticsRunner } from "./diagnostics.js";
-
-    const ui = window.ChatUI;
-    const client = new ChatClient(ui, { useMock: false });
-    const diagnostics = new DiagnosticsRunner(client, ui);
-
-    ui.onSendMessage = (text, options) =>
-      client.sendMessage(text, { localId: options.id });
-    ui.onDiagnosticsAction = (action) => {
-      if (action === "burst") {
-        return diagnostics.runBurst({ count: 100, intervalMs: 120 });
-      }
-      if (action === "export") {
-        diagnostics.exportCsv();
-      }
-    };
-
-    window.ChatClient = client;
-    window.DiagnosticsRunner = diagnostics;
-    client.init();
-  </script>
+  <script type="module" src="app.js"></script>
 </body>
 </html>

@@ -15,6 +15,7 @@
 #include "freertos/task.h"
 #include "lwip/inet.h"
 #include "lwip/sockets.h"
+#include <ctype.h>
 #include <stdio.h>
 #include <string.h>
 
@@ -47,6 +48,8 @@ static bool s_espnow_initialized = false;
 static uint8_t s_sta_mac[APP_MAC_LEN];
 static uint8_t s_ap_mac[APP_MAC_LEN];
 static uint8_t s_channel = 6;
+static uint8_t s_pmk[ESP_NOW_KEY_LEN];
+static uint8_t s_lmk[ESP_NOW_KEY_LEN];
 
 #ifdef CONFIG_APP_NODE_ID
 static uint8_t s_node_id = CONFIG_APP_NODE_ID;
@@ -73,6 +76,42 @@ static uint32_t s_rx_invalid = 0;
 
 static uint32_t radio_now_ms(void) {
   return (uint32_t)(esp_timer_get_time() / 1000ULL);
+}
+
+static bool parse_hex_nibble(char c, uint8_t *out) {
+  if (!out) return false;
+  if (c >= '0' && c <= '9') {
+    *out = (uint8_t)(c - '0');
+    return true;
+  }
+  c = (char)tolower((unsigned char)c);
+  if (c >= 'a' && c <= 'f') {
+    *out = (uint8_t)(c - 'a' + 10);
+    return true;
+  }
+  return false;
+}
+
+static bool load_espnow_keys(void) {
+  const char *hex = CONFIG_APP_ESPNOW_KEY_HEX;
+  uint8_t key[ESP_NOW_KEY_LEN * 2] = {};
+  if (strlen(hex) != sizeof(key) * 2) {
+    ESP_LOGE(TAG, "APP_ESPNOW_KEY_HEX must contain exactly 64 hex characters");
+    return false;
+  }
+  for (size_t i = 0; i < sizeof(key); ++i) {
+    uint8_t hi = 0, lo = 0;
+    if (!parse_hex_nibble(hex[i * 2], &hi) ||
+        !parse_hex_nibble(hex[i * 2 + 1], &lo)) {
+      ESP_LOGE(TAG, "APP_ESPNOW_KEY_HEX contains a non-hex character");
+      return false;
+    }
+    key[i] = (uint8_t)((hi << 4) | lo);
+  }
+  memcpy(s_pmk, key, sizeof(s_pmk));
+  memcpy(s_lmk, key + sizeof(s_pmk), sizeof(s_lmk));
+  memset(key, 0, sizeof(key));
+  return true;
 }
 
 static void recv_cb(const esp_now_recv_info_t *info, const uint8_t *data,
@@ -592,7 +631,10 @@ esp_err_t espnow_link_add_peer(const uint8_t mac[APP_MAC_LEN]) {
   memcpy(peer.peer_addr, mac, APP_MAC_LEN);
   peer.channel = s_channel;
   peer.ifidx = WIFI_IF_STA;
-  peer.encrypt = false;
+  peer.encrypt = memcmp(mac, s_broadcast, APP_MAC_LEN) != 0;
+  if (peer.encrypt) {
+    memcpy(peer.lmk, s_lmk, sizeof(peer.lmk));
+  }
 
   esp_err_t err = esp_now_add_peer(&peer);
   if (err == ESP_ERR_ESPNOW_FULL) {
@@ -607,6 +649,9 @@ esp_err_t espnow_link_add_peer(const uint8_t mac[APP_MAC_LEN]) {
   }
   if (err == ESP_ERR_ESPNOW_EXIST) {
     return ESP_OK;
+  }
+  if (err == ESP_OK && peer.encrypt) {
+    ESP_LOGI(TAG, "Added CCMP-encrypted peer " MACSTR, MAC2STR(mac));
   }
   return err;
 }
@@ -630,6 +675,14 @@ int espnow_link_get_peer_count(void) {
   return num.total_num;
 }
 
+int espnow_link_get_encrypted_peer_count(void) {
+  esp_now_peer_num_t num = {};
+  if (esp_now_get_peer_num(&num) != ESP_OK) {
+    return 0;
+  }
+  return num.encrypt_num;
+}
+
 esp_err_t espnow_link_init(uint8_t channel, const char *ap_ssid,
                            const char *ap_password) {
   if (s_initialized) {
@@ -641,6 +694,9 @@ esp_err_t espnow_link_init(uint8_t channel, const char *ap_ssid,
   }
 
   s_channel = channel;
+  if (!load_espnow_keys()) {
+    return ESP_ERR_INVALID_ARG;
+  }
   memset(s_neighbors, 0, sizeof(s_neighbors));
   __atomic_store_n(&s_tx_sent, 0u, __ATOMIC_RELAXED);
   __atomic_store_n(&s_tx_callbacks, 0u, __ATOMIC_RELAXED);
@@ -831,6 +887,13 @@ esp_err_t espnow_link_init(uint8_t channel, const char *ap_ssid,
   /* Mark ESP-NOW as fully initialised BEFORE any further deinit path
    * so that espnow_link_deinit() can safely call unregister/deinit. */
   s_espnow_initialized = true;
+  err = esp_now_set_pmk(s_pmk);
+  if (err != ESP_OK) {
+    ESP_LOGE(TAG, "Failed to configure ESP-NOW PMK: %s", esp_err_to_name(err));
+    (void)espnow_link_deinit();
+    return err;
+  }
+  ESP_LOGI(TAG, "ESP-NOW CCMP encryption enabled for unicast peers");
   err = espnow_link_add_peer(s_broadcast);
   if (err != ESP_OK) {
     (void)espnow_link_deinit();

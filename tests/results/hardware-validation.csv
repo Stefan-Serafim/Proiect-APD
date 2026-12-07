@@ -1,0 +1,2 @@
+run_id,commit,node_a_board,node_b_board,phone_a,phone_b,channel,distance_m,scenario,sent,delivered,retried,lost,avg_rtt_ms,p95_rtt_ms,avg_rssi_dbm,encrypted_peers_a,encrypted_peers_b,result,notes
+NOT_RUN,,,,,,,,HW-01,,,,,,,,,,,pending hardware run

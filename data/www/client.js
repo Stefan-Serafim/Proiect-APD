@@ -206,6 +206,18 @@ export class ChatClient {
   handleIncomingServerMessage(data) {
     if (!data || !data.type) return;
 
+    if (data.type === "status" && !data.id) {
+      if (data.node_name) {
+        this.emit({
+          type: "node_info",
+          id: data.node_id,
+          name: data.node_name,
+          ip: data.ap_ip,
+        });
+      }
+      return;
+    }
+
     if (data.type === "history" && Array.isArray(data.messages)) {
       this.messages = this.deduplicateAndSort([...this.messages, ...data.messages]);
       this.saveHistory();

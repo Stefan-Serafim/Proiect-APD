@@ -26,6 +26,16 @@ config ESPNOW_CHANNEL
     help
         Both SoftAP and ESP-NOW operate on this fixed channel.
 
+config APP_ESPNOW_KEY_HEX
+    string "Shared ESP-NOW demo key (64 hex characters)"
+    default "00112233445566778899aabbccddeeff102132435465768798a9bacbdcedfe0f"
+    help
+        Both nodes must use the same key. The first 16 bytes are the PMK and
+        the second 16 bytes are the LMK used for encrypted unicast frames.
+        This repository default is public and is for classroom demonstrations
+        only. Replace it with a private key before using the devices outside
+        a controlled lab.
+
 config CHAT_ACK_TIMEOUT_MS
     int "Chat ACK timeout (ms)"
     range 50 5000
