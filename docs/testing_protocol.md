@@ -74,6 +74,6 @@ python scripts/plot_metrics.py tests/results --out build/sender
 python -m unittest discover -s tests -p test_plot_metrics.py
 ```
 
-Prima comandă reproduce `receiver.csv` și `signal.svg` în `build/metrics`. Acceptă și calea exportului recuperat de diagnostic simplu. Nu combinați cele două copii ale acelorași recepții.
+Prima comandă reproduce `receiver.csv`, `signal.svg` și `field_dashboard.svg` în `build/metrics`. Panoul dedicat capturii din 8 decembrie include histograma, boxplotul și marcajele din chat. Scriptul acceptă și calea exportului recuperat de diagnostic simplu. Nu combinați cele două copii ale acelorași recepții.
 
 A doua comandă se folosește după colectarea loturilor. Puneți într-un director doar seriile validate ale aceleiași configurații. Numiți exporturile după convenția QA, de exemplu `PT-04_outdoor_25m_BtoA_r1_ui.csv` sau `PT-01_los_1m_AtoB_r2_fw.csv`. Păstrați receptorul separat. Scriptul ignoră numele neconforme și semnalează lipsa loturilor. Reunește observațiile pe caz, scenariu, sens, sursă și distanță în `conditions.csv`. Graficele SVG folosesc distanța pe orizontală. Loturile cu distanța `na` apar doar în tabel. Folosiți un director de ieșire nou la fiecare campanie și verificați numărul de probe înainte de raportare.

@@ -7,6 +7,7 @@ import sys
 from collections import defaultdict
 from html import escape
 from pathlib import Path
+import metrics_dashboard as dashboard
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tests" / "tools"))
@@ -137,13 +138,16 @@ def sender(folder, out):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("input", type=Path, nargs="?", default=ROOT/"docs/management/field/node_a.csv",
+    capture = ROOT/"docs/management/field/node_a.csv"
+    parser.add_argument("input", type=Path, nargs="?", default=capture,
                         help="One recovered receiver CSV or a directory of QA sender batches")
     parser.add_argument("--out", type=Path, default=Path("build/metrics"))
     args = parser.parse_args()
     args.out.mkdir(parents=True, exist_ok=True)
     try:
         (sender if args.input.is_dir() else receiver)(args.input, args.out)
+        if args.input.resolve() == capture.resolve():
+            dashboard.field(read(capture), args.out/"field_dashboard.svg")
     except (OSError, ValueError, KeyError, csv.Error) as exc:
         parser.error(str(exc))
     print(args.out.resolve())

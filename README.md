@@ -60,7 +60,7 @@ Echipa Web poate verifica aspectul paginii in browser cand exista `data/www/inde
 
 - [Rapoartele celor trei sprinturi și planul pentru demonstrație](docs/management/sprint_reports.md)
 - [Protocolul de testare, fișele de teren și calculul indicatorilor](docs/testing_protocol.md)
-- [Scriptul de analiză](scripts/plot_metrics.py) reproduce graficul din 8 decembrie cu `python scripts/plot_metrics.py`. Rezultatele apar în `build/metrics`.
+- [Scriptul de analiză](scripts/plot_metrics.py) reproduce [graficele din teren](docs/management/field/field_dashboard.svg) cu `python scripts/plot_metrics.py`. Rezultatele apar în `build/metrics`.
 
 ## Structura
 

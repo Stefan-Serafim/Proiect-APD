@@ -11,6 +11,11 @@ import plot_metrics as pm
 
 
 class Metrics(unittest.TestCase):
+    def test_dashboard(self):
+        source = ROOT / "docs/management/field/node_a.csv"
+        pm.dashboard.field(pm.read(source), self.d/"field.svg")
+        self.assertIn("100 m", "".join(ET.parse(self.d/"field.svg").getroot().itertext()))
+
     def setUp(self):
         tmp = tempfile.TemporaryDirectory()
         self.addCleanup(tmp.cleanup)

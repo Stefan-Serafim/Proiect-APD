@@ -29,6 +29,8 @@ La Cetățuia Brașov, pe zăpadă, echipa a testat legătura în exterior. Am r
 | Marcaje găsite pe A | 10, 20, 25, 40, 50 și 75 m | La 75 m există cel puțin o recepție consemnată |
 | Marcaj de 100 m | vizibil pe B la 12:51 | Recepție necunoscută. Repetăm cu exporturi pereche |
 
+![Distribuția semnalului și distanțele consemnate în teren](field/field_dashboard.svg)
+
 ![Semnalul celor 75 de recepții în funcție de timpul de la pornirea nodului A](field/signal.svg)
 
 Punctele reprezintă recepții individuale. Timpul de la pornire nu măsoară latența. Operatorul a schimbat distanța în timpul sesiunii, iar diagnosticele nu conțin poziția. Nu atribuim automat distanța ultimului mesaj fiecărui punct. [Rezumat calculat](field/receiver.csv).
