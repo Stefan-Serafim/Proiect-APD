@@ -42,7 +42,7 @@
       var parsed = new Date(value);
       if (!isNaN(parsed.getTime())) date = parsed;
     }
-    if (!date) date = new Date();
+    if (!date) return "—";
     return date.toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" });
   }
 
@@ -188,7 +188,7 @@
 
   function setConnectionState(state) {
     if (!state || typeof state !== "object") return;
-    setPeerStatus(state.peerOnline === true && state.wsConnected === true);
+    setPeerStatus(state.peerOnline === true && state.wsConnected === true, state.wsConnected ? state.peerName : "");
     var mode = document.getElementById("diagnostic-mode");
     if (state.mode === "mock") {
       mode.textContent = "Mod mock local";
@@ -204,18 +204,18 @@
   function setDiagnostics(data) {
     if (!data || typeof data !== "object") return;
     var sent = data.sent !== undefined ? Number(data.sent) || 0 : Number(data.completed) || 0;
-    var total = data.total !== undefined ? Number(data.total) || 0 : 100;
+    var total = data.total !== undefined ? Number(data.total) || 0 : 20;
     if (data.running !== undefined || data.total !== undefined || data.sent !== undefined) {
       document.getElementById("burst-result").textContent = data.running
         ? "Test în curs: " + sent + " / " + total
-        : (sent ? "Finalizat: " + sent + " pachete" : "Pregătit pentru 100 de pachete");
+        : (sent ? "Finalizat: " + sent + " pachete" : "Pregătit pentru " + total + " de pachete");
     }
     var avgRtt = data.avgRttMs !== undefined ? data.avgRttMs : data.avg_rtt_ms;
     var minRtt = data.minRttMs !== undefined ? data.minRttMs : data.min_rtt_ms;
     var maxRtt = data.maxRttMs !== undefined ? data.maxRttMs : data.max_rtt_ms;
     if (avgRtt !== undefined) {
-      var hasRtt = data.delivered !== undefined
-        ? Number(data.delivered) > 0
+      var hasRtt = data.rttCount !== undefined
+        ? data.rttCount > 0
         : sent > 0;
       document.getElementById("rtt-value").textContent =
         hasRtt ? avgRtt + " ms" : "— ms";
@@ -231,7 +231,7 @@
         sent === 0
           ? "Statistici indisponibile"
           : (Number(data.failed !== undefined ? data.failed : data.lost) || 0) +
-            " pierdute · " + sent + " finalizate";
+            " fără ACK · " + (Number(data.sendErrors) || 0) + " respinse la trimitere";
     }
     if (data.scenario !== undefined) {
       document.getElementById("diagnostic-message").textContent =
@@ -243,7 +243,7 @@
   function sendMessage(text) {
     var content = String(text).trim();
     if (!content || getBytes(content) > MAX_BYTES) return null;
-    var key = addMessage({ text: content, outgoing: true, status: "sending" });
+    var key = addMessage({ text: content, outgoing: true, status: "sending", timestamp: Date.now() });
     var handler = api.onSendMessage;
     if (typeof handler !== "function") {
       updateMessageStatus(key, "failed");
@@ -338,9 +338,11 @@
   document.getElementById("burst-test").addEventListener("click", function () {
     runDiagnosticsAction("burst");
   });
-  document.getElementById("csv-export").addEventListener("click", function (event) {
-    event.preventDefault();
+  document.getElementById("csv-export").addEventListener("click", function () {
     runDiagnosticsAction("export");
+  });
+  document.getElementById("conversation-export").addEventListener("click", function () {
+    runDiagnosticsAction("export_conversation");
   });
   diagnosticPanel.addEventListener("click", function (event) {
     if (event.target.hasAttribute("data-diagnostics-close")) closeDiagnostics();

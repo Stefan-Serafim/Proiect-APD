@@ -23,6 +23,12 @@ idf.py -B build/node_b -D APD_NODE=b build
 
 Profilurile din `embedded/profiles/` aleg nodul si numele retelei Wi-Fi. Configuratia este pentru ESP32 cu 4 MB de flash.
 
+Pentru o placă ESP32-C3 cu 4 MB folosită ca nod A, selectează ținta `esp32c3`, instalează compilatorul RISC-V prin ESP-IDF și folosește un director separat:
+
+```sh
+idf.py -B build/node_a_c3 -D IDF_TARGET=esp32c3 -D APD_NODE=a build
+```
+
 ## Flash si SPIFFS
 
 Identifica porturile in Device Manager si inlocuieste `COM3` si `COM4` cu porturile tale. Din terminalul ESP-IDF, ruleaza scriptul pentru placa pe care vrei sa o incarci.
@@ -35,6 +41,12 @@ Identifica porturile in Device Manager si inlocuieste `COM3` si `COM4` cu portur
 Scriptul incarca firmware-ul si imaginea SPIFFS din `data/www/` in partitia `www`. Partitia `storage` este folosita de firmware pentru istoricul mesajelor.
 
 Dupa ce incarci firmware-ul, deschide monitorul serial la 115200 si reporneste placa ca sa vezi mesajele de la pornire.
+
+## Export CSV din interfața web
+
+În **Diagnostic → Export**, poți descărca separat conversația și ultimul test de diagnostic. Dacă browserul nu salvează fișierul, deschide **Vezi și copiază conținutul CSV**. Ultimul test rămâne în memoria locală a browserului, dacă aceasta este disponibilă.
+
+În CSV-ul conversației, `ora_browser_utc` este timpul de pe telefonul care a trimis sau a observat mesajul, convertit în UTC. Pentru mesaje preluate doar din istoricul plăcii, coloana rămâne goală, iar `timp_placa_ms` indică timpul de la pornire.
 
 ## Criptarea ESP-NOW
 

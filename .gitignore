@@ -3,6 +3,7 @@
 build*/
 sdkconfig*
 !sdkconfig.defaults
+!sdkconfig.defaults.esp32c3
 *.img
 *.pdb
 managed_components/

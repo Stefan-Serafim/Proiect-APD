@@ -65,7 +65,7 @@
       <div class="diagnostic-grid">
         <article class="diagnostic-card">
           <span class="card-label">Test burst</span>
-          <strong id="burst-result">Pregătit pentru 100 de pachete</strong>
+          <strong id="burst-result">Pregătit pentru 20 de pachete</strong>
           <button id="burst-test" class="secondary-button" type="button" data-diagnostic-action="burst">Pornește testul</button>
         </article>
         <article class="diagnostic-card">
@@ -80,11 +80,15 @@
         </article>
         <article class="diagnostic-card">
           <span class="card-label">Export</span>
-          <strong>Raport CSV</strong>
-          <a id="csv-export" class="secondary-button button-link" href="#" data-diagnostic-action="export" download="apd_diag_results.csv">Descarcă CSV</a>
+          <button id="conversation-export" class="secondary-button" type="button">Descarcă conversația CSV</button>
+          <button id="csv-export" class="secondary-button" type="button">Descarcă testul CSV</button>
         </article>
       </div>
       <p id="diagnostic-message" class="diagnostic-message" role="status">Conectează modulul de diagnostic pentru rezultate live.</p>
+      <details id="csv-preview" class="csv-preview" hidden>
+        <summary>Vezi și copiază conținutul CSV</summary>
+        <textarea id="csv-preview-text" rows="5" aria-label="Conținut CSV" readonly spellcheck="false"></textarea>
+      </details>
       <div class="dialog-footer">
         <span id="diagnostic-mode" class="mode-label">Mod local</span>
         <button class="text-button" type="button" data-diagnostics-close>Închide</button>

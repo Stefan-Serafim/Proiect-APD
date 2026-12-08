@@ -1,12 +1,29 @@
 // data/www/diagnostics.js
+import { downloadCsv, makeCsv } from "./csv.js";
+
+const STORAGE_KEY = "apd_last_diagnostics_v1";
+
 export class DiagnosticsRunner {
   constructor(client, ui) {
     this.client = client;
     this.ui = ui;
-    this.records = [];
+    try {
+      const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || "[]");
+      this.records = Array.isArray(saved) ? saved : [];
+    } catch {
+      this.records = [];
+    }
     this.running = false;
     this.abortRequested = false;
-    this.lastScenario = "default";
+    this.lastScenario = this.records.at(-1)?.scenario ?? "default";
+  }
+
+  saveResults() {
+    try {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(this.records));
+    } catch {
+      // The current results remain exportable if browser storage is unavailable.
+    }
   }
 
   stop() {
@@ -18,81 +35,80 @@ export class DiagnosticsRunner {
   reset() {
     if (this.running) return;
     this.records = [];
+    this.saveResults();
     this.ui?.renderDiagnostics?.(this.getSummary(), this.records);
   }
 
   async runBurst({
     count = 20,
     intervalMs = 120,
-    timeoutMs = 1500,
+    timeoutMs = 2500,
     scenario = "default",
     append = false,
   } = {}) {
     if (this.running) return this.getSummary();
     this.running = true;
     this.abortRequested = false;
-    this.lastScenario = String(scenario || "default").trim() || "default";
+    try {
+      this.lastScenario = String(scenario || "default").trim() || "default";
 
-    if (!append) {
-      this.records = [];
-    }
-
-    const startSeq = this.records.length;
-    this.ui?.renderDiagnostics?.(this.getSummary(), this.records);
-
-    for (let i = 1; i <= count; i++) {
-      if (this.abortRequested) break;
-
-      const seq = startSeq + i;
-      const t0 = performance.now();
-      const probeText = `[DIAG #${seq} (${this.lastScenario})]`;
-      const res = this.client.sendMessage(probeText);
-
-      if (!res.ok) {
-        this.records.push({
-          seq,
-          scenario: this.lastScenario,
-          id: "",
-          status: "failed",
-          retries: 0,
-          rttMs: null,
-          rssi: null,
-          error: res.error || "Send failed",
-          timestamp: new Date().toISOString(),
-        });
-      } else {
-        const outcome = await this.waitForAck(res.id, timeoutMs);
-        const rttMs =
-          typeof outcome?.extra?.rttMs === "number"
-            ? outcome.extra.rttMs
-            : Math.round(performance.now() - t0);
-        const delivered = outcome?.status === "delivered";
-
-        this.records.push({
-          seq,
-          scenario: this.lastScenario,
-          id: res.id,
-          status: delivered ? "delivered" : "failed",
-          retries: outcome?.extra?.retries ?? 0,
-          rttMs: delivered ? rttMs : null,
-          rssi: outcome?.extra?.rssi ?? (this.client.useMock ? -58 : null),
-          error: delivered ? "" : "Timeout / No ACK",
-          timestamp: new Date().toISOString(),
-        });
+      if (!append) {
+        this.records = [];
+        this.saveResults();
       }
 
+      const startSeq = this.records.length;
       this.ui?.renderDiagnostics?.(this.getSummary(), this.records);
 
-      if (i < count && intervalMs > 0 && !this.abortRequested) {
-        await new Promise((r) => setTimeout(r, intervalMs));
-      }
-    }
+      for (let i = 1; i <= count; i++) {
+        if (this.abortRequested) break;
 
-    this.running = false;
-    this.abortRequested = false;
-    const summary = this.getSummary();
-    this.ui?.renderDiagnostics?.(summary, this.records);
-    return summary;
+        const seq = startSeq + i;
+        const probeText = `[DIAG #${seq} (${this.lastScenario})]`;
+        const res = this.client.sendMessage(probeText);
+
+        if (!res.ok) {
+          this.records.push({
+            seq,
+            scenario: this.lastScenario,
+            id: "",
+            status: "failed",
+            retries: 0,
+            rttMs: null,
+            rssi: null,
+            error: res.error || "Send failed",
+            timestamp: new Date().toISOString(),
+          });
+        } else {
+          const outcome = await this.waitForAck(res.id, timeoutMs);
+          const delivered = outcome?.status === "delivered";
+
+          this.records.push({
+            seq,
+            scenario: this.lastScenario,
+            id: res.id,
+            status: delivered ? "delivered" : "failed",
+            retries: outcome?.extra?.retries ?? 0,
+            rttMs: delivered && Number.isFinite(outcome?.extra?.rttMs) ? outcome.extra.rttMs : null,
+            rssi: outcome?.extra?.rssi ?? (this.client.useMock ? -58 : null),
+            error: delivered ? "" : (outcome?.extra?.error || "Timeout / No ACK"),
+            timestamp: new Date().toISOString(),
+          });
+        }
+
+        this.saveResults();
+        this.ui?.renderDiagnostics?.(this.getSummary(), this.records);
+
+        if (i < count && intervalMs > 0 && !this.abortRequested) {
+          await new Promise((r) => setTimeout(r, intervalMs));
+        }
+      }
+    } finally {
+      this.running = false;
+      this.abortRequested = false;
+      this.ui?.renderDiagnostics?.(this.getSummary(), this.records);
+    }
+    return this.getSummary();
   }
 
   waitForAck(msgId, timeoutMs) {
@@ -103,7 +119,8 @@ export class DiagnosticsRunner {
       }, timeoutMs);
 
       const unsub = this.client.onEvent((ev) => {
-        if (ev.type === "ack" && ev.id === msgId) {
+        if (ev.type === "ack" && ev.id === msgId &&
+            (ev.status === "delivered" || ev.status === "failed")) {
           clearTimeout(timer);
           unsub();
           resolve(ev);
@@ -120,16 +137,16 @@ export class DiagnosticsRunner {
 
   getSummary() {
     const sent = this.records.length;
-    const deliveredRows = this.records.filter(
-      (r) => r.status === "delivered" && typeof r.rttMs === "number"
-    );
+    const deliveredRows = this.records.filter((r) => r.status === "delivered");
     const delivered = deliveredRows.length;
     const firstTryDelivered = deliveredRows.filter((r) => (r.retries ?? 0) === 0).length;
     const retriedCount = this.records.filter((r) => (r.retries ?? 0) > 0).length;
     const failed = sent - delivered;
-    const packetLossPct = sent > 0 ? Number((((sent - delivered) / sent) * 100).toFixed(2)) : 0;
+    const sendErrors = this.records.filter((r) => r.status === "failed" && r.error && r.error !== "Timeout / No ACK").length;
+    const sentToNode = sent - sendErrors;
+    const packetLossPct = sentToNode > 0 ? Number((((failed - sendErrors) / sentToNode) * 100).toFixed(2)) : null;
 
-    const rtts = deliveredRows.map((r) => r.rttMs).sort((a, b) => a - b);
+    const rtts = deliveredRows.map((r) => r.rttMs).filter(Number.isFinite).sort((a, b) => a - b);
     const minRttMs = rtts.length > 0 ? Number(rtts[0].toFixed(2)) : 0;
     const maxRttMs = rtts.length > 0 ? Number(rtts[rtts.length - 1].toFixed(2)) : 0;
     const avgRttMs =
@@ -164,6 +181,8 @@ export class DiagnosticsRunner {
       firstTryDelivered,
       retriedCount,
       failed,
+      sendErrors,
+      rttCount: rtts.length,
       packetLossPct,
       minRttMs,
       maxRttMs,
@@ -175,19 +194,9 @@ export class DiagnosticsRunner {
     };
   }
 
-  downloadCsv(csvContent, filename) {
-    const blob = new Blob([csvContent], { type: "text/csv;charset=utf-8;" });
-    const url = URL.createObjectURL(blob);
-    const link = document.createElement("a");
-    link.href = url;
-    link.setAttribute("download", filename);
-    document.body.appendChild(link);
-    link.click();
-    document.body.removeChild(link);
-    setTimeout(() => URL.revokeObjectURL(url), 0);
-  }
+  resultsCsv() {
+    if (this.records.length === 0) return "";
 
-  exportCsv(filename = "apd_diag_results.csv") {
     const headers = [
       "seq",
       "scenario",
@@ -199,10 +208,7 @@ export class DiagnosticsRunner {
       "error",
       "timestamp",
     ];
-    const lines = [
-      headers.join(","),
-      ...this.records.map((r) =>
-        [
+    return makeCsv(headers, this.records.map((r) => [
           r.seq,
           r.scenario ?? this.lastScenario,
           r.id,
@@ -212,12 +218,7 @@ export class DiagnosticsRunner {
           r.rssi ?? "",
           r.error ?? "",
           r.timestamp,
-        ]
-          .map((val) => `"${String(val).replaceAll('"', '""')}"`)
-          .join(",")
-      ),
-    ];
-    this.downloadCsv(lines.join("\n"), filename);
+    ]));
   }
 
   exportSummaryCsv(filename = "apd_diag_summary.csv") {
@@ -253,10 +254,8 @@ export class DiagnosticsRunner {
       s.medianRttMs,
       s.p95RttMs,
       s.avgRssi ?? "",
-    ]
-      .map((val) => `"${String(val).replaceAll('"', '""')}"`)
-      .join(",");
+    ];
 
-    this.downloadCsv([headers.join(","), row].join("\n"), filename);
+    downloadCsv(makeCsv(headers, [row]), filename);
   }
 }
