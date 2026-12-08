@@ -62,6 +62,8 @@ Echipa Web poate verifica aspectul paginii in browser cand exista `data/www/inde
 - [Protocolul de testare, fișele de teren și calculul indicatorilor](docs/testing_protocol.md)
 - [Scriptul de analiză](scripts/plot_metrics.py) reproduce [graficele din teren](docs/management/field/field_dashboard.svg) cu `python scripts/plot_metrics.py`. Rezultatele apar în `build/metrics`.
 
+- [Latență, livrare și retransmisii](docs/model/README.md) include șase grafice calculate cu `python scripts/plot_metrics.py --model`.
+
 ## Structura
 
 - `embedded/src/` pentru firmware si modulele ESP-IDF

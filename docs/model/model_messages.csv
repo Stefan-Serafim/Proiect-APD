@@ -1,0 +1,2001 @@
+origin,scenario,distance_m,seq,delivered,retries,rtt_ms
+MODEL,Interior liber,1,1,1,0,22.25
+MODEL,Interior liber,1,2,1,0,22.28
+MODEL,Interior liber,1,3,1,0,21.41
+MODEL,Interior liber,1,4,1,0,19.92
+MODEL,Interior liber,1,5,1,0,21.82
+MODEL,Interior liber,1,6,1,0,20.71
+MODEL,Interior liber,1,7,1,0,21.05
+MODEL,Interior liber,1,8,1,0,17.7
+MODEL,Interior liber,1,9,1,0,15.24
+MODEL,Interior liber,1,10,1,0,17.1
+MODEL,Interior liber,1,11,1,0,13.2
+MODEL,Interior liber,1,12,1,0,21.05
+MODEL,Interior liber,1,13,1,0,12.99
+MODEL,Interior liber,1,14,1,0,17.24
+MODEL,Interior liber,1,15,1,0,24.55
+MODEL,Interior liber,1,16,1,0,14.71
+MODEL,Interior liber,1,17,1,0,15.85
+MODEL,Interior liber,1,18,1,0,21.9
+MODEL,Interior liber,1,19,1,0,17.06
+MODEL,Interior liber,1,20,1,0,14.33
+MODEL,Interior liber,1,21,1,0,23.14
+MODEL,Interior liber,1,22,1,0,12.42
+MODEL,Interior liber,1,23,1,0,15.21
+MODEL,Interior liber,1,24,1,0,14.64
+MODEL,Interior liber,1,25,1,0,16.2
+MODEL,Interior liber,1,26,1,0,24.31
+MODEL,Interior liber,1,27,1,0,20.86
+MODEL,Interior liber,1,28,1,0,14.34
+MODEL,Interior liber,1,29,1,0,20.98
+MODEL,Interior liber,1,30,1,0,23.3
+MODEL,Interior liber,1,31,1,0,20.73
+MODEL,Interior liber,1,32,1,0,19.97
+MODEL,Interior liber,1,33,1,0,21.97
+MODEL,Interior liber,1,34,1,0,14.18
+MODEL,Interior liber,1,35,1,0,15.46
+MODEL,Interior liber,1,36,1,1,217.05
+MODEL,Interior liber,1,37,1,0,12.5
+MODEL,Interior liber,1,38,1,0,13.31
+MODEL,Interior liber,1,39,1,0,16.95
+MODEL,Interior liber,1,40,1,0,25.65
+MODEL,Interior liber,1,41,1,0,14.28
+MODEL,Interior liber,1,42,1,0,12.3
+MODEL,Interior liber,1,43,1,0,24.29
+MODEL,Interior liber,1,44,1,0,21.16
+MODEL,Interior liber,1,45,1,0,20.01
+MODEL,Interior liber,1,46,1,0,12.79
+MODEL,Interior liber,1,47,1,0,20.78
+MODEL,Interior liber,1,48,1,0,16.2
+MODEL,Interior liber,1,49,1,0,14.64
+MODEL,Interior liber,1,50,1,0,21.13
+MODEL,Interior liber,1,51,1,0,20.27
+MODEL,Interior liber,1,52,1,0,15.11
+MODEL,Interior liber,1,53,1,0,17.36
+MODEL,Interior liber,1,54,1,0,15.78
+MODEL,Interior liber,1,55,1,0,25.24
+MODEL,Interior liber,1,56,1,0,14.69
+MODEL,Interior liber,1,57,1,0,21.27
+MODEL,Interior liber,1,58,1,0,17.23
+MODEL,Interior liber,1,59,1,0,17.62
+MODEL,Interior liber,1,60,1,0,15.03
+MODEL,Interior liber,1,61,1,0,23.61
+MODEL,Interior liber,1,62,1,0,26.63
+MODEL,Interior liber,1,63,1,0,12.61
+MODEL,Interior liber,1,64,1,0,24.19
+MODEL,Interior liber,1,65,1,0,15.57
+MODEL,Interior liber,1,66,1,0,14.65
+MODEL,Interior liber,1,67,1,0,25.61
+MODEL,Interior liber,1,68,1,0,16.79
+MODEL,Interior liber,1,69,1,0,24.89
+MODEL,Interior liber,1,70,1,0,15.77
+MODEL,Interior liber,1,71,1,0,17.84
+MODEL,Interior liber,1,72,1,0,23.79
+MODEL,Interior liber,1,73,1,0,14.65
+MODEL,Interior liber,1,74,1,0,20.65
+MODEL,Interior liber,1,75,1,0,14.86
+MODEL,Interior liber,1,76,1,0,14.73
+MODEL,Interior liber,1,77,1,0,27.12
+MODEL,Interior liber,1,78,1,0,26.13
+MODEL,Interior liber,1,79,1,0,21.01
+MODEL,Interior liber,1,80,1,0,18.21
+MODEL,Interior liber,1,81,1,0,14.89
+MODEL,Interior liber,1,82,1,0,25.32
+MODEL,Interior liber,1,83,1,0,23.16
+MODEL,Interior liber,1,84,1,0,20.36
+MODEL,Interior liber,1,85,1,0,20.03
+MODEL,Interior liber,1,86,1,0,23.34
+MODEL,Interior liber,1,87,1,0,23.49
+MODEL,Interior liber,1,88,1,1,226.28
+MODEL,Interior liber,1,89,1,0,12.92
+MODEL,Interior liber,1,90,1,0,25.16
+MODEL,Interior liber,1,91,1,0,25.63
+MODEL,Interior liber,1,92,1,0,13.46
+MODEL,Interior liber,1,93,1,0,18.02
+MODEL,Interior liber,1,94,1,0,15.69
+MODEL,Interior liber,1,95,1,0,14.44
+MODEL,Interior liber,1,96,1,0,26.26
+MODEL,Interior liber,1,97,1,0,13.06
+MODEL,Interior liber,1,98,1,0,12.7
+MODEL,Interior liber,1,99,1,0,25.08
+MODEL,Interior liber,1,100,1,0,12.8
+MODEL,Interior liber,5,1,1,0,27.21
+MODEL,Interior liber,5,2,1,0,13.05
+MODEL,Interior liber,5,3,1,0,14.87
+MODEL,Interior liber,5,4,1,0,23.94
+MODEL,Interior liber,5,5,1,0,15.87
+MODEL,Interior liber,5,6,1,0,27.64
+MODEL,Interior liber,5,7,1,0,20.52
+MODEL,Interior liber,5,8,1,0,24.15
+MODEL,Interior liber,5,9,1,0,23.94
+MODEL,Interior liber,5,10,1,0,13.71
+MODEL,Interior liber,5,11,1,0,15.48
+MODEL,Interior liber,5,12,1,0,16.47
+MODEL,Interior liber,5,13,1,0,15.18
+MODEL,Interior liber,5,14,1,0,24.85
+MODEL,Interior liber,5,15,1,0,19.31
+MODEL,Interior liber,5,16,1,0,20.96
+MODEL,Interior liber,5,17,1,0,25.61
+MODEL,Interior liber,5,18,1,0,20.63
+MODEL,Interior liber,5,19,1,1,219.12
+MODEL,Interior liber,5,20,1,0,26.92
+MODEL,Interior liber,5,21,1,0,26.71
+MODEL,Interior liber,5,22,1,0,14.93
+MODEL,Interior liber,5,23,1,0,22.74
+MODEL,Interior liber,5,24,1,0,24.92
+MODEL,Interior liber,5,25,1,0,16.25
+MODEL,Interior liber,5,26,1,0,17.08
+MODEL,Interior liber,5,27,1,0,23.24
+MODEL,Interior liber,5,28,1,0,22.07
+MODEL,Interior liber,5,29,1,0,26.91
+MODEL,Interior liber,5,30,1,0,25.81
+MODEL,Interior liber,5,31,1,0,21.36
+MODEL,Interior liber,5,32,1,0,17.88
+MODEL,Interior liber,5,33,1,0,19.72
+MODEL,Interior liber,5,34,1,0,20.87
+MODEL,Interior liber,5,35,1,0,18.58
+MODEL,Interior liber,5,36,1,0,14.17
+MODEL,Interior liber,5,37,1,0,18.81
+MODEL,Interior liber,5,38,1,0,20.9
+MODEL,Interior liber,5,39,1,0,20.96
+MODEL,Interior liber,5,40,1,0,13.94
+MODEL,Interior liber,5,41,1,0,27.53
+MODEL,Interior liber,5,42,1,0,14.1
+MODEL,Interior liber,5,43,1,0,18.59
+MODEL,Interior liber,5,44,1,0,25.06
+MODEL,Interior liber,5,45,1,0,22.78
+MODEL,Interior liber,5,46,1,0,21.5
+MODEL,Interior liber,5,47,1,0,13.87
+MODEL,Interior liber,5,48,1,0,26.78
+MODEL,Interior liber,5,49,1,0,19.86
+MODEL,Interior liber,5,50,1,0,23.78
+MODEL,Interior liber,5,51,1,0,12.84
+MODEL,Interior liber,5,52,1,0,18.47
+MODEL,Interior liber,5,53,1,0,14.41
+MODEL,Interior liber,5,54,1,0,13.44
+MODEL,Interior liber,5,55,1,0,27.0
+MODEL,Interior liber,5,56,1,0,13.67
+MODEL,Interior liber,5,57,1,1,222.83
+MODEL,Interior liber,5,58,1,0,25.93
+MODEL,Interior liber,5,59,1,0,16.78
+MODEL,Interior liber,5,60,1,0,23.14
+MODEL,Interior liber,5,61,1,0,21.96
+MODEL,Interior liber,5,62,1,0,19.73
+MODEL,Interior liber,5,63,1,0,20.56
+MODEL,Interior liber,5,64,1,0,23.03
+MODEL,Interior liber,5,65,1,0,25.77
+MODEL,Interior liber,5,66,1,0,17.25
+MODEL,Interior liber,5,67,1,0,24.42
+MODEL,Interior liber,5,68,1,0,25.62
+MODEL,Interior liber,5,69,1,0,24.65
+MODEL,Interior liber,5,70,1,0,16.94
+MODEL,Interior liber,5,71,1,0,13.12
+MODEL,Interior liber,5,72,1,0,16.19
+MODEL,Interior liber,5,73,1,0,22.01
+MODEL,Interior liber,5,74,1,0,26.02
+MODEL,Interior liber,5,75,1,0,22.46
+MODEL,Interior liber,5,76,1,0,18.78
+MODEL,Interior liber,5,77,1,0,25.87
+MODEL,Interior liber,5,78,1,0,19.43
+MODEL,Interior liber,5,79,1,0,20.67
+MODEL,Interior liber,5,80,1,0,21.38
+MODEL,Interior liber,5,81,1,0,14.25
+MODEL,Interior liber,5,82,1,0,18.1
+MODEL,Interior liber,5,83,1,0,18.8
+MODEL,Interior liber,5,84,1,0,12.88
+MODEL,Interior liber,5,85,1,0,17.47
+MODEL,Interior liber,5,86,1,0,16.98
+MODEL,Interior liber,5,87,1,0,19.55
+MODEL,Interior liber,5,88,1,0,27.67
+MODEL,Interior liber,5,89,1,0,18.06
+MODEL,Interior liber,5,90,1,0,21.69
+MODEL,Interior liber,5,91,1,0,13.47
+MODEL,Interior liber,5,92,1,0,16.43
+MODEL,Interior liber,5,93,1,0,23.31
+MODEL,Interior liber,5,94,1,0,24.5
+MODEL,Interior liber,5,95,1,0,25.86
+MODEL,Interior liber,5,96,1,0,14.87
+MODEL,Interior liber,5,97,1,1,226.61
+MODEL,Interior liber,5,98,1,0,26.28
+MODEL,Interior liber,5,99,1,0,25.69
+MODEL,Interior liber,5,100,1,0,27.55
+MODEL,Interior liber,10,1,1,0,28.27
+MODEL,Interior liber,10,2,1,0,25.08
+MODEL,Interior liber,10,3,1,0,24.03
+MODEL,Interior liber,10,4,1,0,27.8
+MODEL,Interior liber,10,5,1,0,20.21
+MODEL,Interior liber,10,6,1,0,24.18
+MODEL,Interior liber,10,7,1,0,20.81
+MODEL,Interior liber,10,8,1,0,16.81
+MODEL,Interior liber,10,9,1,0,25.33
+MODEL,Interior liber,10,10,1,0,13.92
+MODEL,Interior liber,10,11,1,0,22.93
+MODEL,Interior liber,10,12,1,0,15.99
+MODEL,Interior liber,10,13,1,0,14.88
+MODEL,Interior liber,10,14,1,1,226.12
+MODEL,Interior liber,10,15,1,0,25.42
+MODEL,Interior liber,10,16,1,0,16.43
+MODEL,Interior liber,10,17,1,0,21.04
+MODEL,Interior liber,10,18,1,0,17.01
+MODEL,Interior liber,10,19,1,0,21.45
+MODEL,Interior liber,10,20,1,0,16.48
+MODEL,Interior liber,10,21,1,0,20.4
+MODEL,Interior liber,10,22,1,0,19.58
+MODEL,Interior liber,10,23,1,0,18.91
+MODEL,Interior liber,10,24,1,0,14.29
+MODEL,Interior liber,10,25,1,0,27.7
+MODEL,Interior liber,10,26,1,0,26.01
+MODEL,Interior liber,10,27,1,0,15.4
+MODEL,Interior liber,10,28,1,0,14.01
+MODEL,Interior liber,10,29,1,0,14.16
+MODEL,Interior liber,10,30,1,0,25.49
+MODEL,Interior liber,10,31,1,0,26.1
+MODEL,Interior liber,10,32,1,0,27.76
+MODEL,Interior liber,10,33,1,0,27.8
+MODEL,Interior liber,10,34,1,0,24.04
+MODEL,Interior liber,10,35,1,0,24.12
+MODEL,Interior liber,10,36,1,0,23.02
+MODEL,Interior liber,10,37,1,0,16.67
+MODEL,Interior liber,10,38,1,0,22.57
+MODEL,Interior liber,10,39,1,0,26.07
+MODEL,Interior liber,10,40,1,0,15.55
+MODEL,Interior liber,10,41,1,1,220.82
+MODEL,Interior liber,10,42,1,0,18.55
+MODEL,Interior liber,10,43,1,0,16.35
+MODEL,Interior liber,10,44,1,0,26.1
+MODEL,Interior liber,10,45,1,0,22.96
+MODEL,Interior liber,10,46,1,0,25.26
+MODEL,Interior liber,10,47,1,0,16.21
+MODEL,Interior liber,10,48,1,0,15.75
+MODEL,Interior liber,10,49,1,0,16.99
+MODEL,Interior liber,10,50,1,0,18.67
+MODEL,Interior liber,10,51,1,0,26.23
+MODEL,Interior liber,10,52,1,0,19.06
+MODEL,Interior liber,10,53,1,0,21.11
+MODEL,Interior liber,10,54,1,0,26.45
+MODEL,Interior liber,10,55,1,0,16.17
+MODEL,Interior liber,10,56,1,0,26.35
+MODEL,Interior liber,10,57,1,0,18.65
+MODEL,Interior liber,10,58,1,0,18.0
+MODEL,Interior liber,10,59,1,0,20.33
+MODEL,Interior liber,10,60,1,0,27.7
+MODEL,Interior liber,10,61,1,0,22.68
+MODEL,Interior liber,10,62,1,0,25.9
+MODEL,Interior liber,10,63,1,0,17.75
+MODEL,Interior liber,10,64,1,0,14.42
+MODEL,Interior liber,10,65,1,0,22.82
+MODEL,Interior liber,10,66,1,0,26.57
+MODEL,Interior liber,10,67,1,0,27.2
+MODEL,Interior liber,10,68,1,1,219.33
+MODEL,Interior liber,10,69,1,0,27.94
+MODEL,Interior liber,10,70,1,0,24.6
+MODEL,Interior liber,10,71,1,0,21.6
+MODEL,Interior liber,10,72,1,0,26.59
+MODEL,Interior liber,10,73,1,0,16.8
+MODEL,Interior liber,10,74,1,0,27.89
+MODEL,Interior liber,10,75,1,0,27.66
+MODEL,Interior liber,10,76,1,0,22.27
+MODEL,Interior liber,10,77,1,0,28.13
+MODEL,Interior liber,10,78,1,0,27.94
+MODEL,Interior liber,10,79,1,0,18.29
+MODEL,Interior liber,10,80,1,0,19.13
+MODEL,Interior liber,10,81,1,0,21.59
+MODEL,Interior liber,10,82,1,0,18.53
+MODEL,Interior liber,10,83,1,0,25.94
+MODEL,Interior liber,10,84,1,0,20.92
+MODEL,Interior liber,10,85,1,0,15.08
+MODEL,Interior liber,10,86,1,1,216.0
+MODEL,Interior liber,10,87,1,0,26.0
+MODEL,Interior liber,10,88,1,0,26.26
+MODEL,Interior liber,10,89,1,0,27.5
+MODEL,Interior liber,10,90,1,0,27.43
+MODEL,Interior liber,10,91,1,0,27.92
+MODEL,Interior liber,10,92,1,0,22.23
+MODEL,Interior liber,10,93,1,0,20.84
+MODEL,Interior liber,10,94,1,0,16.11
+MODEL,Interior liber,10,95,1,0,21.23
+MODEL,Interior liber,10,96,1,0,23.35
+MODEL,Interior liber,10,97,1,0,18.44
+MODEL,Interior liber,10,98,1,0,27.02
+MODEL,Interior liber,10,99,1,0,19.04
+MODEL,Interior liber,10,100,1,0,20.64
+MODEL,Interior liber,15,1,1,0,14.34
+MODEL,Interior liber,15,2,1,0,14.76
+MODEL,Interior liber,15,3,1,0,19.26
+MODEL,Interior liber,15,4,1,0,14.47
+MODEL,Interior liber,15,5,1,0,21.42
+MODEL,Interior liber,15,6,1,0,20.27
+MODEL,Interior liber,15,7,1,0,26.08
+MODEL,Interior liber,15,8,1,0,25.85
+MODEL,Interior liber,15,9,1,0,17.16
+MODEL,Interior liber,15,10,1,0,20.04
+MODEL,Interior liber,15,11,1,0,24.49
+MODEL,Interior liber,15,12,1,0,26.07
+MODEL,Interior liber,15,13,1,0,18.31
+MODEL,Interior liber,15,14,1,0,23.4
+MODEL,Interior liber,15,15,1,0,14.58
+MODEL,Interior liber,15,16,1,0,21.11
+MODEL,Interior liber,15,17,1,0,16.48
+MODEL,Interior liber,15,18,1,0,19.04
+MODEL,Interior liber,15,19,1,0,15.35
+MODEL,Interior liber,15,20,1,0,20.0
+MODEL,Interior liber,15,21,1,0,23.18
+MODEL,Interior liber,15,22,1,0,27.61
+MODEL,Interior liber,15,23,1,0,28.86
+MODEL,Interior liber,15,24,1,0,22.54
+MODEL,Interior liber,15,25,1,1,228.11
+MODEL,Interior liber,15,26,1,0,20.41
+MODEL,Interior liber,15,27,1,0,22.9
+MODEL,Interior liber,15,28,1,0,19.42
+MODEL,Interior liber,15,29,1,0,24.52
+MODEL,Interior liber,15,30,1,0,27.77
+MODEL,Interior liber,15,31,1,0,28.28
+MODEL,Interior liber,15,32,1,0,16.95
+MODEL,Interior liber,15,33,1,0,22.35
+MODEL,Interior liber,15,34,1,0,22.56
+MODEL,Interior liber,15,35,1,0,17.83
+MODEL,Interior liber,15,36,1,0,16.23
+MODEL,Interior liber,15,37,1,0,22.74
+MODEL,Interior liber,15,38,1,0,27.8
+MODEL,Interior liber,15,39,1,0,22.52
+MODEL,Interior liber,15,40,1,0,24.54
+MODEL,Interior liber,15,41,1,0,28.79
+MODEL,Interior liber,15,42,1,2,415.47
+MODEL,Interior liber,15,43,1,0,26.26
+MODEL,Interior liber,15,44,1,0,21.21
+MODEL,Interior liber,15,45,1,0,14.53
+MODEL,Interior liber,15,46,1,0,18.31
+MODEL,Interior liber,15,47,1,0,17.72
+MODEL,Interior liber,15,48,1,0,20.18
+MODEL,Interior liber,15,49,1,0,18.41
+MODEL,Interior liber,15,50,1,0,20.77
+MODEL,Interior liber,15,51,1,0,26.27
+MODEL,Interior liber,15,52,1,0,23.69
+MODEL,Interior liber,15,53,1,1,223.28
+MODEL,Interior liber,15,54,1,0,21.15
+MODEL,Interior liber,15,55,1,0,26.87
+MODEL,Interior liber,15,56,1,0,24.32
+MODEL,Interior liber,15,57,1,0,19.39
+MODEL,Interior liber,15,58,1,0,27.64
+MODEL,Interior liber,15,59,1,0,24.32
+MODEL,Interior liber,15,60,1,0,17.87
+MODEL,Interior liber,15,61,1,0,27.05
+MODEL,Interior liber,15,62,1,0,16.36
+MODEL,Interior liber,15,63,1,0,22.02
+MODEL,Interior liber,15,64,1,0,20.19
+MODEL,Interior liber,15,65,1,0,19.02
+MODEL,Interior liber,15,66,1,0,20.95
+MODEL,Interior liber,15,67,1,0,14.48
+MODEL,Interior liber,15,68,1,0,23.85
+MODEL,Interior liber,15,69,1,0,26.24
+MODEL,Interior liber,15,70,1,0,23.86
+MODEL,Interior liber,15,71,1,0,18.3
+MODEL,Interior liber,15,72,1,0,25.23
+MODEL,Interior liber,15,73,1,0,18.99
+MODEL,Interior liber,15,74,1,0,26.65
+MODEL,Interior liber,15,75,1,0,26.7
+MODEL,Interior liber,15,76,1,1,222.39
+MODEL,Interior liber,15,77,1,0,23.23
+MODEL,Interior liber,15,78,1,0,17.87
+MODEL,Interior liber,15,79,1,0,25.33
+MODEL,Interior liber,15,80,1,0,26.27
+MODEL,Interior liber,15,81,1,0,17.05
+MODEL,Interior liber,15,82,1,0,17.37
+MODEL,Interior liber,15,83,1,0,25.53
+MODEL,Interior liber,15,84,1,0,22.97
+MODEL,Interior liber,15,85,1,0,14.44
+MODEL,Interior liber,15,86,1,0,21.13
+MODEL,Interior liber,15,87,1,0,15.87
+MODEL,Interior liber,15,88,1,0,14.3
+MODEL,Interior liber,15,89,1,0,20.16
+MODEL,Interior liber,15,90,1,1,225.68
+MODEL,Interior liber,15,91,1,0,26.9
+MODEL,Interior liber,15,92,1,0,17.91
+MODEL,Interior liber,15,93,1,0,15.47
+MODEL,Interior liber,15,94,1,0,28.91
+MODEL,Interior liber,15,95,1,0,26.68
+MODEL,Interior liber,15,96,1,0,27.89
+MODEL,Interior liber,15,97,1,0,14.52
+MODEL,Interior liber,15,98,1,0,25.36
+MODEL,Interior liber,15,99,1,0,16.9
+MODEL,Interior liber,15,100,1,1,223.01
+MODEL,Interior liber,20,1,1,0,24.87
+MODEL,Interior liber,20,2,1,0,20.59
+MODEL,Interior liber,20,3,1,0,27.62
+MODEL,Interior liber,20,4,1,0,25.69
+MODEL,Interior liber,20,5,1,0,20.87
+MODEL,Interior liber,20,6,1,1,229.36
+MODEL,Interior liber,20,7,1,1,228.27
+MODEL,Interior liber,20,8,1,0,24.35
+MODEL,Interior liber,20,9,1,0,23.17
+MODEL,Interior liber,20,10,1,0,20.99
+MODEL,Interior liber,20,11,1,0,15.98
+MODEL,Interior liber,20,12,1,0,20.31
+MODEL,Interior liber,20,13,1,0,18.05
+MODEL,Interior liber,20,14,1,0,21.98
+MODEL,Interior liber,20,15,1,0,24.82
+MODEL,Interior liber,20,16,1,0,28.25
+MODEL,Interior liber,20,17,1,0,18.15
+MODEL,Interior liber,20,18,1,0,16.23
+MODEL,Interior liber,20,19,1,0,15.32
+MODEL,Interior liber,20,20,1,0,22.6
+MODEL,Interior liber,20,21,1,0,26.73
+MODEL,Interior liber,20,22,1,0,28.88
+MODEL,Interior liber,20,23,1,0,17.98
+MODEL,Interior liber,20,24,1,0,25.2
+MODEL,Interior liber,20,25,1,1,219.76
+MODEL,Interior liber,20,26,1,0,20.52
+MODEL,Interior liber,20,27,1,0,15.03
+MODEL,Interior liber,20,28,1,0,27.95
+MODEL,Interior liber,20,29,1,0,28.77
+MODEL,Interior liber,20,30,1,0,18.28
+MODEL,Interior liber,20,31,1,1,224.63
+MODEL,Interior liber,20,32,1,0,20.14
+MODEL,Interior liber,20,33,1,0,15.41
+MODEL,Interior liber,20,34,1,0,29.26
+MODEL,Interior liber,20,35,1,0,21.16
+MODEL,Interior liber,20,36,1,0,27.47
+MODEL,Interior liber,20,37,1,1,215.18
+MODEL,Interior liber,20,38,1,0,24.17
+MODEL,Interior liber,20,39,1,0,21.17
+MODEL,Interior liber,20,40,1,1,216.18
+MODEL,Interior liber,20,41,1,0,29.16
+MODEL,Interior liber,20,42,1,0,25.73
+MODEL,Interior liber,20,43,1,0,15.14
+MODEL,Interior liber,20,44,1,0,22.6
+MODEL,Interior liber,20,45,1,0,16.34
+MODEL,Interior liber,20,46,1,0,18.98
+MODEL,Interior liber,20,47,1,0,15.38
+MODEL,Interior liber,20,48,1,0,19.63
+MODEL,Interior liber,20,49,1,0,28.5
+MODEL,Interior liber,20,50,1,0,24.89
+MODEL,Interior liber,20,51,1,0,29.54
+MODEL,Interior liber,20,52,1,0,15.56
+MODEL,Interior liber,20,53,1,0,21.08
+MODEL,Interior liber,20,54,1,0,17.97
+MODEL,Interior liber,20,55,1,0,15.66
+MODEL,Interior liber,20,56,1,0,28.63
+MODEL,Interior liber,20,57,1,0,17.05
+MODEL,Interior liber,20,58,1,0,20.74
+MODEL,Interior liber,20,59,1,0,24.48
+MODEL,Interior liber,20,60,1,0,19.94
+MODEL,Interior liber,20,61,1,0,16.51
+MODEL,Interior liber,20,62,1,0,16.98
+MODEL,Interior liber,20,63,1,0,22.65
+MODEL,Interior liber,20,64,1,0,19.55
+MODEL,Interior liber,20,65,1,0,24.1
+MODEL,Interior liber,20,66,1,0,21.72
+MODEL,Interior liber,20,67,1,0,20.03
+MODEL,Interior liber,20,68,1,0,24.34
+MODEL,Interior liber,20,69,1,0,28.1
+MODEL,Interior liber,20,70,1,0,29.4
+MODEL,Interior liber,20,71,1,0,22.73
+MODEL,Interior liber,20,72,1,0,27.56
+MODEL,Interior liber,20,73,1,0,19.0
+MODEL,Interior liber,20,74,1,0,15.05
+MODEL,Interior liber,20,75,1,0,23.91
+MODEL,Interior liber,20,76,1,0,24.7
+MODEL,Interior liber,20,77,1,0,21.7
+MODEL,Interior liber,20,78,1,0,15.34
+MODEL,Interior liber,20,79,1,0,19.64
+MODEL,Interior liber,20,80,1,0,22.67
+MODEL,Interior liber,20,81,1,0,29.99
+MODEL,Interior liber,20,82,1,0,16.63
+MODEL,Interior liber,20,83,1,0,20.6
+MODEL,Interior liber,20,84,1,0,23.08
+MODEL,Interior liber,20,85,1,0,24.65
+MODEL,Interior liber,20,86,1,0,25.02
+MODEL,Interior liber,20,87,1,0,24.92
+MODEL,Interior liber,20,88,1,0,23.46
+MODEL,Interior liber,20,89,1,0,24.95
+MODEL,Interior liber,20,90,1,0,29.16
+MODEL,Interior liber,20,91,1,0,19.97
+MODEL,Interior liber,20,92,1,0,28.0
+MODEL,Interior liber,20,93,1,0,23.71
+MODEL,Interior liber,20,94,1,1,222.73
+MODEL,Interior liber,20,95,1,0,15.58
+MODEL,Interior liber,20,96,1,0,22.23
+MODEL,Interior liber,20,97,1,0,28.97
+MODEL,Interior liber,20,98,1,0,15.87
+MODEL,Interior liber,20,99,1,0,23.34
+MODEL,Interior liber,20,100,1,0,19.21
+MODEL,Interior liber,25,1,1,0,24.92
+MODEL,Interior liber,25,2,1,0,27.37
+MODEL,Interior liber,25,3,1,0,30.17
+MODEL,Interior liber,25,4,1,0,29.89
+MODEL,Interior liber,25,5,1,0,22.5
+MODEL,Interior liber,25,6,1,0,18.09
+MODEL,Interior liber,25,7,1,1,216.11
+MODEL,Interior liber,25,8,1,0,16.76
+MODEL,Interior liber,25,9,1,0,20.43
+MODEL,Interior liber,25,10,1,0,27.25
+MODEL,Interior liber,25,11,1,0,24.58
+MODEL,Interior liber,25,12,1,0,22.57
+MODEL,Interior liber,25,13,1,0,30.41
+MODEL,Interior liber,25,14,1,0,30.72
+MODEL,Interior liber,25,15,1,0,19.37
+MODEL,Interior liber,25,16,1,0,27.67
+MODEL,Interior liber,25,17,1,0,28.42
+MODEL,Interior liber,25,18,1,0,18.96
+MODEL,Interior liber,25,19,1,0,29.71
+MODEL,Interior liber,25,20,1,1,229.99
+MODEL,Interior liber,25,21,1,0,23.53
+MODEL,Interior liber,25,22,1,0,27.54
+MODEL,Interior liber,25,23,1,0,23.04
+MODEL,Interior liber,25,24,1,1,221.05
+MODEL,Interior liber,25,25,1,0,25.03
+MODEL,Interior liber,25,26,1,0,23.98
+MODEL,Interior liber,25,27,1,0,20.08
+MODEL,Interior liber,25,28,1,0,21.3
+MODEL,Interior liber,25,29,1,1,216.85
+MODEL,Interior liber,25,30,1,0,27.59
+MODEL,Interior liber,25,31,1,0,21.17
+MODEL,Interior liber,25,32,1,0,23.76
+MODEL,Interior liber,25,33,1,0,17.66
+MODEL,Interior liber,25,34,1,0,20.52
+MODEL,Interior liber,25,35,1,0,21.76
+MODEL,Interior liber,25,36,1,0,16.62
+MODEL,Interior liber,25,37,1,0,29.5
+MODEL,Interior liber,25,38,1,0,25.45
+MODEL,Interior liber,25,39,1,0,23.22
+MODEL,Interior liber,25,40,1,0,24.45
+MODEL,Interior liber,25,41,1,0,20.77
+MODEL,Interior liber,25,42,1,0,20.39
+MODEL,Interior liber,25,43,1,0,20.01
+MODEL,Interior liber,25,44,1,0,23.55
+MODEL,Interior liber,25,45,1,0,24.53
+MODEL,Interior liber,25,46,1,0,22.51
+MODEL,Interior liber,25,47,1,0,20.3
+MODEL,Interior liber,25,48,1,0,19.03
+MODEL,Interior liber,25,49,1,0,19.06
+MODEL,Interior liber,25,50,1,0,18.39
+MODEL,Interior liber,25,51,1,0,29.6
+MODEL,Interior liber,25,52,1,1,229.34
+MODEL,Interior liber,25,53,1,0,30.74
+MODEL,Interior liber,25,54,1,0,25.65
+MODEL,Interior liber,25,55,1,0,18.23
+MODEL,Interior liber,25,56,1,0,27.23
+MODEL,Interior liber,25,57,1,1,227.45
+MODEL,Interior liber,25,58,1,0,30.57
+MODEL,Interior liber,25,59,1,0,23.61
+MODEL,Interior liber,25,60,1,0,29.22
+MODEL,Interior liber,25,61,1,0,28.55
+MODEL,Interior liber,25,62,1,0,19.39
+MODEL,Interior liber,25,63,1,0,20.43
+MODEL,Interior liber,25,64,1,0,19.51
+MODEL,Interior liber,25,65,1,0,27.04
+MODEL,Interior liber,25,66,1,0,16.49
+MODEL,Interior liber,25,67,1,0,28.46
+MODEL,Interior liber,25,68,1,1,225.91
+MODEL,Interior liber,25,69,1,0,20.03
+MODEL,Interior liber,25,70,1,0,17.62
+MODEL,Interior liber,25,71,1,0,22.31
+MODEL,Interior liber,25,72,1,0,19.04
+MODEL,Interior liber,25,73,1,0,25.68
+MODEL,Interior liber,25,74,1,0,18.45
+MODEL,Interior liber,25,75,1,0,18.06
+MODEL,Interior liber,25,76,1,0,21.51
+MODEL,Interior liber,25,77,1,0,26.66
+MODEL,Interior liber,25,78,1,0,16.79
+MODEL,Interior liber,25,79,1,0,16.1
+MODEL,Interior liber,25,80,1,0,28.1
+MODEL,Interior liber,25,81,1,0,23.6
+MODEL,Interior liber,25,82,1,0,26.99
+MODEL,Interior liber,25,83,1,0,26.97
+MODEL,Interior liber,25,84,1,0,29.02
+MODEL,Interior liber,25,85,1,0,26.13
+MODEL,Interior liber,25,86,1,0,22.52
+MODEL,Interior liber,25,87,1,0,18.09
+MODEL,Interior liber,25,88,1,0,23.15
+MODEL,Interior liber,25,89,1,1,217.39
+MODEL,Interior liber,25,90,1,0,29.64
+MODEL,Interior liber,25,91,1,0,27.8
+MODEL,Interior liber,25,92,1,0,19.1
+MODEL,Interior liber,25,93,1,0,28.63
+MODEL,Interior liber,25,94,1,0,16.56
+MODEL,Interior liber,25,95,1,0,18.04
+MODEL,Interior liber,25,96,1,0,19.62
+MODEL,Interior liber,25,97,1,0,23.25
+MODEL,Interior liber,25,98,1,0,19.21
+MODEL,Interior liber,25,99,1,0,17.46
+MODEL,Interior liber,25,100,1,0,26.92
+MODEL,Doi pereți,1,1,1,0,13.92
+MODEL,Doi pereți,1,2,1,0,13.82
+MODEL,Doi pereți,1,3,1,0,23.94
+MODEL,Doi pereți,1,4,1,0,20.13
+MODEL,Doi pereți,1,5,1,0,22.66
+MODEL,Doi pereți,1,6,1,0,16.79
+MODEL,Doi pereți,1,7,1,0,12.56
+MODEL,Doi pereți,1,8,1,0,24.09
+MODEL,Doi pereți,1,9,1,0,13.22
+MODEL,Doi pereți,1,10,1,0,14.88
+MODEL,Doi pereți,1,11,1,0,23.49
+MODEL,Doi pereți,1,12,1,0,19.22
+MODEL,Doi pereți,1,13,1,0,14.65
+MODEL,Doi pereți,1,14,1,0,20.32
+MODEL,Doi pereți,1,15,1,0,20.74
+MODEL,Doi pereți,1,16,1,0,20.09
+MODEL,Doi pereți,1,17,1,0,20.96
+MODEL,Doi pereți,1,18,1,0,15.53
+MODEL,Doi pereți,1,19,1,0,26.05
+MODEL,Doi pereți,1,20,1,0,23.19
+MODEL,Doi pereți,1,21,1,0,23.83
+MODEL,Doi pereți,1,22,1,0,19.79
+MODEL,Doi pereți,1,23,1,0,16.59
+MODEL,Doi pereți,1,24,1,0,19.08
+MODEL,Doi pereți,1,25,1,1,217.28
+MODEL,Doi pereți,1,26,1,1,217.38
+MODEL,Doi pereți,1,27,1,0,18.1
+MODEL,Doi pereți,1,28,1,0,23.62
+MODEL,Doi pereți,1,29,1,0,16.61
+MODEL,Doi pereți,1,30,1,0,13.54
+MODEL,Doi pereți,1,31,1,0,12.35
+MODEL,Doi pereți,1,32,1,0,25.87
+MODEL,Doi pereți,1,33,1,0,15.75
+MODEL,Doi pereți,1,34,1,1,215.78
+MODEL,Doi pereți,1,35,1,0,25.43
+MODEL,Doi pereți,1,36,1,0,23.04
+MODEL,Doi pereți,1,37,1,0,19.48
+MODEL,Doi pereți,1,38,1,0,12.57
+MODEL,Doi pereți,1,39,1,0,21.3
+MODEL,Doi pereți,1,40,1,0,24.37
+MODEL,Doi pereți,1,41,1,0,24.66
+MODEL,Doi pereți,1,42,1,0,16.88
+MODEL,Doi pereți,1,43,1,0,14.87
+MODEL,Doi pereți,1,44,1,0,26.06
+MODEL,Doi pereți,1,45,1,0,24.59
+MODEL,Doi pereți,1,46,1,0,20.43
+MODEL,Doi pereți,1,47,1,0,22.34
+MODEL,Doi pereți,1,48,1,0,22.26
+MODEL,Doi pereți,1,49,1,0,21.2
+MODEL,Doi pereți,1,50,1,0,19.61
+MODEL,Doi pereți,1,51,1,0,26.21
+MODEL,Doi pereți,1,52,1,0,13.41
+MODEL,Doi pereți,1,53,1,0,21.04
+MODEL,Doi pereți,1,54,1,0,25.09
+MODEL,Doi pereți,1,55,1,0,15.76
+MODEL,Doi pereți,1,56,1,0,15.03
+MODEL,Doi pereți,1,57,1,0,22.34
+MODEL,Doi pereți,1,58,1,0,21.96
+MODEL,Doi pereți,1,59,1,0,17.13
+MODEL,Doi pereți,1,60,1,0,25.67
+MODEL,Doi pereți,1,61,1,0,25.3
+MODEL,Doi pereți,1,62,1,0,13.86
+MODEL,Doi pereți,1,63,1,0,13.21
+MODEL,Doi pereți,1,64,1,1,222.28
+MODEL,Doi pereți,1,65,1,0,21.34
+MODEL,Doi pereți,1,66,1,0,14.75
+MODEL,Doi pereți,1,67,1,0,16.33
+MODEL,Doi pereți,1,68,1,0,22.52
+MODEL,Doi pereți,1,69,1,0,18.9
+MODEL,Doi pereți,1,70,1,0,24.55
+MODEL,Doi pereți,1,71,1,0,24.47
+MODEL,Doi pereți,1,72,1,0,24.91
+MODEL,Doi pereți,1,73,1,0,25.25
+MODEL,Doi pereți,1,74,1,0,26.95
+MODEL,Doi pereți,1,75,1,0,13.03
+MODEL,Doi pereți,1,76,1,0,24.05
+MODEL,Doi pereți,1,77,1,0,17.51
+MODEL,Doi pereți,1,78,1,0,20.18
+MODEL,Doi pereți,1,79,1,0,17.32
+MODEL,Doi pereți,1,80,1,0,25.44
+MODEL,Doi pereți,1,81,1,0,20.01
+MODEL,Doi pereți,1,82,1,0,23.18
+MODEL,Doi pereți,1,83,1,0,21.89
+MODEL,Doi pereți,1,84,1,0,20.91
+MODEL,Doi pereți,1,85,1,0,16.21
+MODEL,Doi pereți,1,86,1,0,13.91
+MODEL,Doi pereți,1,87,1,0,26.25
+MODEL,Doi pereți,1,88,1,0,24.89
+MODEL,Doi pereți,1,89,1,0,22.18
+MODEL,Doi pereți,1,90,1,0,12.77
+MODEL,Doi pereți,1,91,1,0,22.02
+MODEL,Doi pereți,1,92,1,0,25.21
+MODEL,Doi pereți,1,93,1,0,12.89
+MODEL,Doi pereți,1,94,1,0,15.54
+MODEL,Doi pereți,1,95,1,0,21.05
+MODEL,Doi pereți,1,96,1,0,24.82
+MODEL,Doi pereți,1,97,1,0,26.87
+MODEL,Doi pereți,1,98,1,0,18.64
+MODEL,Doi pereți,1,99,1,0,17.78
+MODEL,Doi pereți,1,100,1,0,26.63
+MODEL,Doi pereți,5,1,1,1,225.94
+MODEL,Doi pereți,5,2,1,2,426.22
+MODEL,Doi pereți,5,3,1,0,18.19
+MODEL,Doi pereți,5,4,1,0,15.88
+MODEL,Doi pereți,5,5,1,0,27.39
+MODEL,Doi pereți,5,6,1,1,220.13
+MODEL,Doi pereți,5,7,1,0,25.56
+MODEL,Doi pereți,5,8,1,0,19.61
+MODEL,Doi pereți,5,9,1,0,14.13
+MODEL,Doi pereți,5,10,1,0,21.08
+MODEL,Doi pereți,5,11,1,0,26.17
+MODEL,Doi pereți,5,12,1,1,225.71
+MODEL,Doi pereți,5,13,1,0,23.44
+MODEL,Doi pereți,5,14,1,0,13.56
+MODEL,Doi pereți,5,15,1,0,12.89
+MODEL,Doi pereți,5,16,1,0,23.76
+MODEL,Doi pereți,5,17,1,1,217.77
+MODEL,Doi pereți,5,18,1,0,27.73
+MODEL,Doi pereți,5,19,1,0,21.84
+MODEL,Doi pereți,5,20,1,0,18.74
+MODEL,Doi pereți,5,21,1,0,14.33
+MODEL,Doi pereți,5,22,1,0,20.04
+MODEL,Doi pereți,5,23,1,0,24.27
+MODEL,Doi pereți,5,24,1,0,26.31
+MODEL,Doi pereți,5,25,1,0,23.25
+MODEL,Doi pereți,5,26,1,1,221.22
+MODEL,Doi pereți,5,27,1,0,17.58
+MODEL,Doi pereți,5,28,1,0,20.39
+MODEL,Doi pereți,5,29,1,0,16.72
+MODEL,Doi pereți,5,30,1,0,22.63
+MODEL,Doi pereți,5,31,1,0,20.66
+MODEL,Doi pereți,5,32,1,0,19.55
+MODEL,Doi pereți,5,33,1,0,16.23
+MODEL,Doi pereți,5,34,1,0,23.89
+MODEL,Doi pereți,5,35,1,1,213.52
+MODEL,Doi pereți,5,36,1,0,22.8
+MODEL,Doi pereți,5,37,1,0,17.93
+MODEL,Doi pereți,5,38,1,0,14.6
+MODEL,Doi pereți,5,39,1,0,12.83
+MODEL,Doi pereți,5,40,1,0,12.88
+MODEL,Doi pereți,5,41,1,0,25.19
+MODEL,Doi pereți,5,42,1,0,24.26
+MODEL,Doi pereți,5,43,1,1,217.99
+MODEL,Doi pereți,5,44,1,0,16.1
+MODEL,Doi pereți,5,45,1,0,13.06
+MODEL,Doi pereți,5,46,1,0,20.04
+MODEL,Doi pereți,5,47,1,0,14.08
+MODEL,Doi pereți,5,48,1,0,13.78
+MODEL,Doi pereți,5,49,1,0,15.12
+MODEL,Doi pereți,5,50,1,0,24.21
+MODEL,Doi pereți,5,51,1,0,15.58
+MODEL,Doi pereți,5,52,1,0,15.35
+MODEL,Doi pereți,5,53,1,0,17.92
+MODEL,Doi pereți,5,54,1,1,222.66
+MODEL,Doi pereți,5,55,1,0,26.96
+MODEL,Doi pereți,5,56,1,0,25.7
+MODEL,Doi pereți,5,57,1,0,22.54
+MODEL,Doi pereți,5,58,1,0,13.49
+MODEL,Doi pereți,5,59,1,0,25.94
+MODEL,Doi pereți,5,60,1,0,15.26
+MODEL,Doi pereți,5,61,1,0,16.55
+MODEL,Doi pereți,5,62,1,0,13.1
+MODEL,Doi pereți,5,63,1,0,18.45
+MODEL,Doi pereți,5,64,1,0,24.76
+MODEL,Doi pereți,5,65,1,0,15.64
+MODEL,Doi pereți,5,66,1,0,19.18
+MODEL,Doi pereți,5,67,1,0,23.39
+MODEL,Doi pereți,5,68,1,0,16.77
+MODEL,Doi pereți,5,69,1,0,15.89
+MODEL,Doi pereți,5,70,1,0,25.56
+MODEL,Doi pereți,5,71,1,0,22.54
+MODEL,Doi pereți,5,72,1,0,21.48
+MODEL,Doi pereți,5,73,1,0,25.85
+MODEL,Doi pereți,5,74,1,0,13.88
+MODEL,Doi pereți,5,75,1,1,219.57
+MODEL,Doi pereți,5,76,1,0,23.03
+MODEL,Doi pereți,5,77,1,0,21.4
+MODEL,Doi pereți,5,78,1,2,420.54
+MODEL,Doi pereți,5,79,1,0,21.63
+MODEL,Doi pereți,5,80,1,0,25.21
+MODEL,Doi pereți,5,81,1,0,14.62
+MODEL,Doi pereți,5,82,1,0,16.17
+MODEL,Doi pereți,5,83,1,0,23.32
+MODEL,Doi pereți,5,84,1,0,19.72
+MODEL,Doi pereți,5,85,1,0,19.4
+MODEL,Doi pereți,5,86,1,0,18.52
+MODEL,Doi pereți,5,87,1,0,26.13
+MODEL,Doi pereți,5,88,1,0,13.22
+MODEL,Doi pereți,5,89,1,0,24.48
+MODEL,Doi pereți,5,90,1,0,16.97
+MODEL,Doi pereți,5,91,1,0,19.38
+MODEL,Doi pereți,5,92,1,0,20.1
+MODEL,Doi pereți,5,93,1,0,27.72
+MODEL,Doi pereți,5,94,1,0,14.09
+MODEL,Doi pereți,5,95,1,0,23.49
+MODEL,Doi pereți,5,96,1,0,20.09
+MODEL,Doi pereți,5,97,1,0,18.03
+MODEL,Doi pereți,5,98,1,0,20.35
+MODEL,Doi pereți,5,99,1,0,22.92
+MODEL,Doi pereți,5,100,1,0,17.25
+MODEL,Doi pereți,10,1,1,0,15.68
+MODEL,Doi pereți,10,2,1,1,228.32
+MODEL,Doi pereți,10,3,1,0,23.06
+MODEL,Doi pereți,10,4,1,0,24.22
+MODEL,Doi pereți,10,5,1,0,23.66
+MODEL,Doi pereți,10,6,1,0,28.26
+MODEL,Doi pereți,10,7,1,1,213.61
+MODEL,Doi pereți,10,8,1,0,25.79
+MODEL,Doi pereți,10,9,1,1,227.04
+MODEL,Doi pereți,10,10,1,0,24.26
+MODEL,Doi pereți,10,11,1,0,13.97
+MODEL,Doi pereți,10,12,1,0,17.38
+MODEL,Doi pereți,10,13,1,0,20.9
+MODEL,Doi pereți,10,14,1,1,225.16
+MODEL,Doi pereți,10,15,1,0,26.18
+MODEL,Doi pereți,10,16,1,1,214.0
+MODEL,Doi pereți,10,17,1,0,25.4
+MODEL,Doi pereți,10,18,1,0,14.25
+MODEL,Doi pereți,10,19,1,0,27.85
+MODEL,Doi pereți,10,20,1,0,17.03
+MODEL,Doi pereți,10,21,1,0,17.81
+MODEL,Doi pereți,10,22,1,0,27.59
+MODEL,Doi pereți,10,23,1,2,426.46
+MODEL,Doi pereți,10,24,1,0,14.73
+MODEL,Doi pereți,10,25,1,1,223.42
+MODEL,Doi pereți,10,26,1,1,226.79
+MODEL,Doi pereți,10,27,1,1,223.24
+MODEL,Doi pereți,10,28,1,0,27.1
+MODEL,Doi pereți,10,29,1,0,19.71
+MODEL,Doi pereți,10,30,1,0,26.61
+MODEL,Doi pereți,10,31,1,0,24.02
+MODEL,Doi pereți,10,32,1,0,14.4
+MODEL,Doi pereți,10,33,1,1,218.39
+MODEL,Doi pereți,10,34,1,0,19.63
+MODEL,Doi pereți,10,35,1,1,215.73
+MODEL,Doi pereți,10,36,1,0,27.87
+MODEL,Doi pereți,10,37,1,1,226.47
+MODEL,Doi pereți,10,38,1,0,14.44
+MODEL,Doi pereți,10,39,1,0,20.15
+MODEL,Doi pereți,10,40,1,0,17.78
+MODEL,Doi pereți,10,41,1,0,19.36
+MODEL,Doi pereți,10,42,1,0,23.23
+MODEL,Doi pereți,10,43,1,0,25.6
+MODEL,Doi pereți,10,44,1,0,14.97
+MODEL,Doi pereți,10,45,1,2,423.21
+MODEL,Doi pereți,10,46,1,3,616.94
+MODEL,Doi pereți,10,47,1,0,16.64
+MODEL,Doi pereți,10,48,1,0,27.22
+MODEL,Doi pereți,10,49,1,0,27.45
+MODEL,Doi pereți,10,50,1,0,25.21
+MODEL,Doi pereți,10,51,1,1,219.56
+MODEL,Doi pereți,10,52,1,1,220.39
+MODEL,Doi pereți,10,53,1,0,23.85
+MODEL,Doi pereți,10,54,1,0,27.62
+MODEL,Doi pereți,10,55,1,0,22.11
+MODEL,Doi pereți,10,56,1,0,20.74
+MODEL,Doi pereți,10,57,1,1,223.94
+MODEL,Doi pereți,10,58,1,0,25.03
+MODEL,Doi pereți,10,59,1,1,225.73
+MODEL,Doi pereți,10,60,1,1,228.44
+MODEL,Doi pereți,10,61,1,0,23.57
+MODEL,Doi pereți,10,62,1,0,19.26
+MODEL,Doi pereți,10,63,1,0,27.72
+MODEL,Doi pereți,10,64,1,0,20.12
+MODEL,Doi pereți,10,65,1,0,16.94
+MODEL,Doi pereți,10,66,1,0,28.37
+MODEL,Doi pereți,10,67,1,0,19.13
+MODEL,Doi pereți,10,68,1,0,15.49
+MODEL,Doi pereți,10,69,1,0,21.02
+MODEL,Doi pereți,10,70,1,0,17.97
+MODEL,Doi pereți,10,71,1,0,19.67
+MODEL,Doi pereți,10,72,1,0,17.27
+MODEL,Doi pereți,10,73,1,0,15.68
+MODEL,Doi pereți,10,74,1,0,14.62
+MODEL,Doi pereți,10,75,1,0,19.21
+MODEL,Doi pereți,10,76,1,0,17.94
+MODEL,Doi pereți,10,77,1,0,20.39
+MODEL,Doi pereți,10,78,1,0,16.47
+MODEL,Doi pereți,10,79,1,0,22.98
+MODEL,Doi pereți,10,80,1,0,27.07
+MODEL,Doi pereți,10,81,1,0,27.77
+MODEL,Doi pereți,10,82,1,2,427.9
+MODEL,Doi pereți,10,83,1,0,26.26
+MODEL,Doi pereți,10,84,1,1,220.16
+MODEL,Doi pereți,10,85,1,1,220.31
+MODEL,Doi pereți,10,86,1,0,14.92
+MODEL,Doi pereți,10,87,1,1,217.15
+MODEL,Doi pereți,10,88,1,0,18.7
+MODEL,Doi pereți,10,89,1,2,415.71
+MODEL,Doi pereți,10,90,1,0,15.41
+MODEL,Doi pereți,10,91,1,0,24.98
+MODEL,Doi pereți,10,92,1,0,23.43
+MODEL,Doi pereți,10,93,1,0,21.06
+MODEL,Doi pereți,10,94,1,0,16.48
+MODEL,Doi pereți,10,95,1,2,422.07
+MODEL,Doi pereți,10,96,1,0,18.77
+MODEL,Doi pereți,10,97,1,0,23.6
+MODEL,Doi pereți,10,98,1,0,14.24
+MODEL,Doi pereți,10,99,1,0,19.97
+MODEL,Doi pereți,10,100,1,0,26.17
+MODEL,Doi pereți,15,1,1,0,20.68
+MODEL,Doi pereți,15,2,1,0,26.66
+MODEL,Doi pereți,15,3,1,0,23.29
+MODEL,Doi pereți,15,4,1,0,22.79
+MODEL,Doi pereți,15,5,1,1,214.91
+MODEL,Doi pereți,15,6,1,0,20.06
+MODEL,Doi pereți,15,7,1,0,16.98
+MODEL,Doi pereți,15,8,1,0,16.58
+MODEL,Doi pereți,15,9,1,1,229.22
+MODEL,Doi pereți,15,10,1,0,17.15
+MODEL,Doi pereți,15,11,1,0,14.85
+MODEL,Doi pereți,15,12,1,1,221.93
+MODEL,Doi pereți,15,13,1,0,18.48
+MODEL,Doi pereți,15,14,1,0,14.38
+MODEL,Doi pereți,15,15,1,0,15.44
+MODEL,Doi pereți,15,16,1,0,19.28
+MODEL,Doi pereți,15,17,1,0,19.03
+MODEL,Doi pereți,15,18,1,0,23.61
+MODEL,Doi pereți,15,19,1,0,18.77
+MODEL,Doi pereți,15,20,1,1,225.74
+MODEL,Doi pereți,15,21,1,2,424.33
+MODEL,Doi pereți,15,22,1,2,421.92
+MODEL,Doi pereți,15,23,1,0,25.9
+MODEL,Doi pereți,15,24,1,1,217.56
+MODEL,Doi pereți,15,25,1,0,29.07
+MODEL,Doi pereți,15,26,1,0,19.95
+MODEL,Doi pereți,15,27,1,1,218.9
+MODEL,Doi pereți,15,28,1,0,28.03
+MODEL,Doi pereți,15,29,1,2,425.22
+MODEL,Doi pereți,15,30,1,0,21.69
+MODEL,Doi pereți,15,31,1,0,17.77
+MODEL,Doi pereți,15,32,1,0,29.22
+MODEL,Doi pereți,15,33,1,1,217.74
+MODEL,Doi pereți,15,34,0,3,
+MODEL,Doi pereți,15,35,1,1,225.37
+MODEL,Doi pereți,15,36,1,1,223.16
+MODEL,Doi pereți,15,37,1,0,20.2
+MODEL,Doi pereți,15,38,1,0,15.11
+MODEL,Doi pereți,15,39,1,1,221.27
+MODEL,Doi pereți,15,40,1,0,25.22
+MODEL,Doi pereți,15,41,1,0,25.24
+MODEL,Doi pereți,15,42,1,0,22.89
+MODEL,Doi pereți,15,43,1,0,18.9
+MODEL,Doi pereți,15,44,1,0,27.94
+MODEL,Doi pereți,15,45,1,0,26.17
+MODEL,Doi pereți,15,46,1,1,221.83
+MODEL,Doi pereți,15,47,1,0,18.61
+MODEL,Doi pereți,15,48,1,0,23.76
+MODEL,Doi pereți,15,49,1,0,26.21
+MODEL,Doi pereți,15,50,1,0,28.15
+MODEL,Doi pereți,15,51,1,0,24.93
+MODEL,Doi pereți,15,52,1,0,23.17
+MODEL,Doi pereți,15,53,1,0,15.39
+MODEL,Doi pereți,15,54,1,2,426.42
+MODEL,Doi pereți,15,55,1,1,220.96
+MODEL,Doi pereți,15,56,1,0,16.14
+MODEL,Doi pereți,15,57,1,1,219.69
+MODEL,Doi pereți,15,58,1,3,620.02
+MODEL,Doi pereți,15,59,1,0,21.99
+MODEL,Doi pereți,15,60,1,0,26.35
+MODEL,Doi pereți,15,61,1,0,16.17
+MODEL,Doi pereți,15,62,1,2,427.55
+MODEL,Doi pereți,15,63,1,0,20.14
+MODEL,Doi pereți,15,64,1,0,19.06
+MODEL,Doi pereți,15,65,1,0,20.91
+MODEL,Doi pereți,15,66,1,0,28.55
+MODEL,Doi pereți,15,67,1,0,28.14
+MODEL,Doi pereți,15,68,1,0,15.25
+MODEL,Doi pereți,15,69,1,0,26.19
+MODEL,Doi pereți,15,70,1,0,16.15
+MODEL,Doi pereți,15,71,1,0,20.57
+MODEL,Doi pereți,15,72,1,0,16.49
+MODEL,Doi pereți,15,73,1,0,16.12
+MODEL,Doi pereți,15,74,1,0,25.42
+MODEL,Doi pereți,15,75,1,0,28.99
+MODEL,Doi pereți,15,76,1,0,21.35
+MODEL,Doi pereți,15,77,1,0,25.48
+MODEL,Doi pereți,15,78,1,0,16.11
+MODEL,Doi pereți,15,79,1,1,219.14
+MODEL,Doi pereți,15,80,1,0,20.52
+MODEL,Doi pereți,15,81,1,0,27.53
+MODEL,Doi pereți,15,82,1,3,618.95
+MODEL,Doi pereți,15,83,1,1,219.98
+MODEL,Doi pereți,15,84,1,1,215.8
+MODEL,Doi pereți,15,85,1,0,22.42
+MODEL,Doi pereți,15,86,1,0,23.44
+MODEL,Doi pereți,15,87,1,2,414.99
+MODEL,Doi pereți,15,88,1,3,619.53
+MODEL,Doi pereți,15,89,1,0,28.92
+MODEL,Doi pereți,15,90,1,0,16.0
+MODEL,Doi pereți,15,91,1,0,20.78
+MODEL,Doi pereți,15,92,1,0,15.77
+MODEL,Doi pereți,15,93,1,1,228.09
+MODEL,Doi pereți,15,94,1,0,26.85
+MODEL,Doi pereți,15,95,1,0,20.29
+MODEL,Doi pereți,15,96,1,0,26.38
+MODEL,Doi pereți,15,97,1,0,27.1
+MODEL,Doi pereți,15,98,1,0,18.35
+MODEL,Doi pereți,15,99,1,0,21.3
+MODEL,Doi pereți,15,100,1,1,221.56
+MODEL,Doi pereți,20,1,1,0,26.05
+MODEL,Doi pereți,20,2,1,0,29.11
+MODEL,Doi pereți,20,3,1,1,228.71
+MODEL,Doi pereți,20,4,1,0,18.95
+MODEL,Doi pereți,20,5,1,1,218.41
+MODEL,Doi pereți,20,6,1,0,20.25
+MODEL,Doi pereți,20,7,1,0,24.82
+MODEL,Doi pereți,20,8,1,1,215.49
+MODEL,Doi pereți,20,9,1,0,18.94
+MODEL,Doi pereți,20,10,1,0,15.69
+MODEL,Doi pereți,20,11,1,0,19.77
+MODEL,Doi pereți,20,12,1,1,217.97
+MODEL,Doi pereți,20,13,1,0,26.53
+MODEL,Doi pereți,20,14,1,2,425.39
+MODEL,Doi pereți,20,15,1,0,26.05
+MODEL,Doi pereți,20,16,1,1,227.51
+MODEL,Doi pereți,20,17,1,0,15.97
+MODEL,Doi pereți,20,18,1,1,216.87
+MODEL,Doi pereți,20,19,1,0,19.38
+MODEL,Doi pereți,20,20,1,0,24.13
+MODEL,Doi pereți,20,21,1,0,16.21
+MODEL,Doi pereți,20,22,1,1,222.96
+MODEL,Doi pereți,20,23,1,1,220.48
+MODEL,Doi pereți,20,24,1,0,18.67
+MODEL,Doi pereți,20,25,1,0,21.17
+MODEL,Doi pereți,20,26,1,0,16.95
+MODEL,Doi pereți,20,27,1,0,21.12
+MODEL,Doi pereți,20,28,1,0,25.1
+MODEL,Doi pereți,20,29,1,0,21.43
+MODEL,Doi pereți,20,30,1,0,23.16
+MODEL,Doi pereți,20,31,1,0,28.97
+MODEL,Doi pereți,20,32,1,2,422.79
+MODEL,Doi pereți,20,33,1,0,20.21
+MODEL,Doi pereți,20,34,1,0,24.32
+MODEL,Doi pereți,20,35,1,0,17.29
+MODEL,Doi pereți,20,36,1,0,18.75
+MODEL,Doi pereți,20,37,1,0,25.99
+MODEL,Doi pereți,20,38,1,1,228.7
+MODEL,Doi pereți,20,39,1,0,22.16
+MODEL,Doi pereți,20,40,1,0,16.01
+MODEL,Doi pereți,20,41,1,2,426.36
+MODEL,Doi pereți,20,42,1,1,219.29
+MODEL,Doi pereți,20,43,1,0,19.8
+MODEL,Doi pereți,20,44,1,0,19.31
+MODEL,Doi pereți,20,45,1,0,25.38
+MODEL,Doi pereți,20,46,1,2,427.55
+MODEL,Doi pereți,20,47,1,0,24.55
+MODEL,Doi pereți,20,48,1,0,22.84
+MODEL,Doi pereți,20,49,1,0,23.24
+MODEL,Doi pereți,20,50,1,1,220.42
+MODEL,Doi pereți,20,51,1,0,27.38
+MODEL,Doi pereți,20,52,1,0,19.53
+MODEL,Doi pereți,20,53,1,0,15.86
+MODEL,Doi pereți,20,54,1,0,15.91
+MODEL,Doi pereți,20,55,1,0,23.05
+MODEL,Doi pereți,20,56,1,0,20.82
+MODEL,Doi pereți,20,57,1,0,19.16
+MODEL,Doi pereți,20,58,1,0,20.14
+MODEL,Doi pereți,20,59,1,0,27.22
+MODEL,Doi pereți,20,60,1,3,618.7
+MODEL,Doi pereți,20,61,1,0,22.68
+MODEL,Doi pereți,20,62,1,0,21.54
+MODEL,Doi pereți,20,63,1,1,216.38
+MODEL,Doi pereți,20,64,1,2,416.34
+MODEL,Doi pereți,20,65,1,1,225.5
+MODEL,Doi pereți,20,66,1,0,19.05
+MODEL,Doi pereți,20,67,1,1,229.82
+MODEL,Doi pereți,20,68,1,0,15.92
+MODEL,Doi pereți,20,69,1,3,628.0
+MODEL,Doi pereți,20,70,1,0,26.73
+MODEL,Doi pereți,20,71,1,2,428.96
+MODEL,Doi pereți,20,72,1,0,27.52
+MODEL,Doi pereți,20,73,1,0,22.75
+MODEL,Doi pereți,20,74,1,0,22.71
+MODEL,Doi pereți,20,75,1,1,225.34
+MODEL,Doi pereți,20,76,1,1,215.04
+MODEL,Doi pereți,20,77,1,0,19.56
+MODEL,Doi pereți,20,78,1,1,218.2
+MODEL,Doi pereți,20,79,1,2,421.03
+MODEL,Doi pereți,20,80,1,1,226.99
+MODEL,Doi pereți,20,81,1,0,15.08
+MODEL,Doi pereți,20,82,1,0,23.47
+MODEL,Doi pereți,20,83,0,3,
+MODEL,Doi pereți,20,84,1,2,424.01
+MODEL,Doi pereți,20,85,1,0,25.66
+MODEL,Doi pereți,20,86,1,0,29.5
+MODEL,Doi pereți,20,87,1,0,15.78
+MODEL,Doi pereți,20,88,1,0,27.62
+MODEL,Doi pereți,20,89,1,2,424.51
+MODEL,Doi pereți,20,90,1,1,218.59
+MODEL,Doi pereți,20,91,1,0,28.8
+MODEL,Doi pereți,20,92,1,1,216.11
+MODEL,Doi pereți,20,93,1,0,24.17
+MODEL,Doi pereți,20,94,0,3,
+MODEL,Doi pereți,20,95,1,0,20.28
+MODEL,Doi pereți,20,96,1,0,25.15
+MODEL,Doi pereți,20,97,1,0,23.92
+MODEL,Doi pereți,20,98,1,0,23.04
+MODEL,Doi pereți,20,99,1,0,26.25
+MODEL,Doi pereți,20,100,1,0,21.17
+MODEL,Doi pereți,25,1,1,0,23.38
+MODEL,Doi pereți,25,2,1,0,29.79
+MODEL,Doi pereți,25,3,1,1,218.6
+MODEL,Doi pereți,25,4,1,1,229.91
+MODEL,Doi pereți,25,5,1,0,16.9
+MODEL,Doi pereți,25,6,0,3,
+MODEL,Doi pereți,25,7,1,1,230.69
+MODEL,Doi pereți,25,8,1,1,219.72
+MODEL,Doi pereți,25,9,1,0,20.74
+MODEL,Doi pereți,25,10,1,0,16.83
+MODEL,Doi pereți,25,11,1,0,24.13
+MODEL,Doi pereți,25,12,1,0,19.58
+MODEL,Doi pereți,25,13,1,0,29.32
+MODEL,Doi pereți,25,14,1,0,26.76
+MODEL,Doi pereți,25,15,1,0,27.52
+MODEL,Doi pereți,25,16,0,3,
+MODEL,Doi pereți,25,17,1,1,229.57
+MODEL,Doi pereți,25,18,1,0,21.81
+MODEL,Doi pereți,25,19,1,2,417.21
+MODEL,Doi pereți,25,20,1,0,29.73
+MODEL,Doi pereți,25,21,1,1,227.18
+MODEL,Doi pereți,25,22,1,2,426.61
+MODEL,Doi pereți,25,23,1,0,24.45
+MODEL,Doi pereți,25,24,1,0,24.82
+MODEL,Doi pereți,25,25,1,0,24.16
+MODEL,Doi pereți,25,26,1,1,216.32
+MODEL,Doi pereți,25,27,1,1,222.86
+MODEL,Doi pereți,25,28,1,0,22.01
+MODEL,Doi pereți,25,29,1,0,19.3
+MODEL,Doi pereți,25,30,0,3,
+MODEL,Doi pereți,25,31,1,0,20.78
+MODEL,Doi pereți,25,32,1,0,23.9
+MODEL,Doi pereți,25,33,1,1,229.13
+MODEL,Doi pereți,25,34,0,3,
+MODEL,Doi pereți,25,35,1,0,26.06
+MODEL,Doi pereți,25,36,1,0,19.12
+MODEL,Doi pereți,25,37,1,0,21.85
+MODEL,Doi pereți,25,38,1,0,24.5
+MODEL,Doi pereți,25,39,1,0,29.51
+MODEL,Doi pereți,25,40,1,1,220.38
+MODEL,Doi pereți,25,41,1,0,23.32
+MODEL,Doi pereți,25,42,1,3,620.07
+MODEL,Doi pereți,25,43,1,0,27.92
+MODEL,Doi pereți,25,44,1,2,418.85
+MODEL,Doi pereți,25,45,0,3,
+MODEL,Doi pereți,25,46,1,2,423.88
+MODEL,Doi pereți,25,47,1,1,225.23
+MODEL,Doi pereți,25,48,1,2,425.64
+MODEL,Doi pereți,25,49,1,0,18.47
+MODEL,Doi pereți,25,50,1,1,224.58
+MODEL,Doi pereți,25,51,1,0,21.66
+MODEL,Doi pereți,25,52,1,3,629.99
+MODEL,Doi pereți,25,53,1,0,23.35
+MODEL,Doi pereți,25,54,1,1,217.18
+MODEL,Doi pereți,25,55,1,2,422.58
+MODEL,Doi pereți,25,56,1,0,24.97
+MODEL,Doi pereți,25,57,1,2,419.07
+MODEL,Doi pereți,25,58,1,0,18.08
+MODEL,Doi pereți,25,59,1,1,222.42
+MODEL,Doi pereți,25,60,1,1,228.24
+MODEL,Doi pereți,25,61,1,1,217.36
+MODEL,Doi pereți,25,62,1,0,21.46
+MODEL,Doi pereți,25,63,1,0,26.6
+MODEL,Doi pereți,25,64,1,1,230.18
+MODEL,Doi pereți,25,65,1,0,25.99
+MODEL,Doi pereți,25,66,1,0,26.54
+MODEL,Doi pereți,25,67,1,3,626.53
+MODEL,Doi pereți,25,68,1,3,620.52
+MODEL,Doi pereți,25,69,1,2,419.99
+MODEL,Doi pereți,25,70,1,0,26.67
+MODEL,Doi pereți,25,71,1,2,420.73
+MODEL,Doi pereți,25,72,1,1,229.59
+MODEL,Doi pereți,25,73,1,0,29.41
+MODEL,Doi pereți,25,74,1,0,30.08
+MODEL,Doi pereți,25,75,1,1,216.71
+MODEL,Doi pereți,25,76,1,0,26.76
+MODEL,Doi pereți,25,77,1,0,19.15
+MODEL,Doi pereți,25,78,1,0,21.89
+MODEL,Doi pereți,25,79,1,1,229.09
+MODEL,Doi pereți,25,80,1,1,219.43
+MODEL,Doi pereți,25,81,1,1,218.07
+MODEL,Doi pereți,25,82,1,0,16.87
+MODEL,Doi pereți,25,83,1,0,28.66
+MODEL,Doi pereți,25,84,1,0,16.98
+MODEL,Doi pereți,25,85,1,3,624.54
+MODEL,Doi pereți,25,86,1,1,226.71
+MODEL,Doi pereți,25,87,1,0,20.25
+MODEL,Doi pereți,25,88,1,3,624.39
+MODEL,Doi pereți,25,89,1,0,23.43
+MODEL,Doi pereți,25,90,1,0,17.93
+MODEL,Doi pereți,25,91,1,1,223.33
+MODEL,Doi pereți,25,92,1,3,625.47
+MODEL,Doi pereți,25,93,1,3,622.28
+MODEL,Doi pereți,25,94,1,0,23.96
+MODEL,Doi pereți,25,95,1,1,224.41
+MODEL,Doi pereți,25,96,1,1,222.77
+MODEL,Doi pereți,25,97,1,0,25.46
+MODEL,Doi pereți,25,98,1,0,28.07
+MODEL,Doi pereți,25,99,1,0,28.86
+MODEL,Doi pereți,25,100,1,0,25.11
+MODEL,Exterior,1,1,1,0,13.64
+MODEL,Exterior,1,2,1,0,25.23
+MODEL,Exterior,1,3,1,0,14.68
+MODEL,Exterior,1,4,1,0,20.92
+MODEL,Exterior,1,5,1,0,25.2
+MODEL,Exterior,1,6,1,0,18.51
+MODEL,Exterior,1,7,1,0,22.27
+MODEL,Exterior,1,8,1,0,25.8
+MODEL,Exterior,1,9,1,0,23.07
+MODEL,Exterior,1,10,1,0,14.72
+MODEL,Exterior,1,11,1,0,23.77
+MODEL,Exterior,1,12,1,0,20.4
+MODEL,Exterior,1,13,1,0,14.79
+MODEL,Exterior,1,14,1,1,219.43
+MODEL,Exterior,1,15,1,0,21.28
+MODEL,Exterior,1,16,1,0,12.36
+MODEL,Exterior,1,17,1,0,24.63
+MODEL,Exterior,1,18,1,0,17.03
+MODEL,Exterior,1,19,1,1,218.93
+MODEL,Exterior,1,20,1,0,19.74
+MODEL,Exterior,1,21,1,0,15.31
+MODEL,Exterior,1,22,1,0,12.9
+MODEL,Exterior,1,23,1,0,13.15
+MODEL,Exterior,1,24,1,0,23.57
+MODEL,Exterior,1,25,1,1,223.51
+MODEL,Exterior,1,26,1,0,14.36
+MODEL,Exterior,1,27,1,0,14.22
+MODEL,Exterior,1,28,1,0,13.82
+MODEL,Exterior,1,29,1,1,224.35
+MODEL,Exterior,1,30,1,0,19.89
+MODEL,Exterior,1,31,1,0,27.0
+MODEL,Exterior,1,32,1,0,26.98
+MODEL,Exterior,1,33,1,0,13.8
+MODEL,Exterior,1,34,1,0,21.32
+MODEL,Exterior,1,35,1,0,12.95
+MODEL,Exterior,1,36,1,0,14.07
+MODEL,Exterior,1,37,1,0,18.11
+MODEL,Exterior,1,38,1,0,21.98
+MODEL,Exterior,1,39,1,0,20.74
+MODEL,Exterior,1,40,1,0,24.43
+MODEL,Exterior,1,41,1,0,14.26
+MODEL,Exterior,1,42,1,0,26.56
+MODEL,Exterior,1,43,1,0,14.14
+MODEL,Exterior,1,44,1,0,26.86
+MODEL,Exterior,1,45,1,0,13.39
+MODEL,Exterior,1,46,1,0,26.61
+MODEL,Exterior,1,47,1,0,14.1
+MODEL,Exterior,1,48,1,0,26.0
+MODEL,Exterior,1,49,1,0,14.27
+MODEL,Exterior,1,50,1,0,14.9
+MODEL,Exterior,1,51,1,0,22.53
+MODEL,Exterior,1,52,1,0,26.71
+MODEL,Exterior,1,53,1,0,23.36
+MODEL,Exterior,1,54,1,0,22.38
+MODEL,Exterior,1,55,1,0,23.28
+MODEL,Exterior,1,56,1,0,21.13
+MODEL,Exterior,1,57,1,0,12.44
+MODEL,Exterior,1,58,1,0,16.67
+MODEL,Exterior,1,59,1,0,20.98
+MODEL,Exterior,1,60,1,0,18.63
+MODEL,Exterior,1,61,1,0,20.24
+MODEL,Exterior,1,62,1,0,21.71
+MODEL,Exterior,1,63,1,0,25.02
+MODEL,Exterior,1,64,1,0,12.49
+MODEL,Exterior,1,65,1,0,12.94
+MODEL,Exterior,1,66,1,0,17.86
+MODEL,Exterior,1,67,1,0,20.16
+MODEL,Exterior,1,68,1,0,12.34
+MODEL,Exterior,1,69,1,0,14.18
+MODEL,Exterior,1,70,1,0,18.01
+MODEL,Exterior,1,71,1,0,12.9
+MODEL,Exterior,1,72,1,0,13.84
+MODEL,Exterior,1,73,1,0,26.99
+MODEL,Exterior,1,74,1,0,26.53
+MODEL,Exterior,1,75,1,0,24.29
+MODEL,Exterior,1,76,1,0,15.7
+MODEL,Exterior,1,77,1,0,18.05
+MODEL,Exterior,1,78,1,0,20.38
+MODEL,Exterior,1,79,1,0,24.78
+MODEL,Exterior,1,80,1,0,19.8
+MODEL,Exterior,1,81,1,0,18.63
+MODEL,Exterior,1,82,1,0,13.92
+MODEL,Exterior,1,83,1,0,23.87
+MODEL,Exterior,1,84,1,1,214.02
+MODEL,Exterior,1,85,1,0,24.18
+MODEL,Exterior,1,86,1,0,12.63
+MODEL,Exterior,1,87,1,0,20.74
+MODEL,Exterior,1,88,1,0,19.62
+MODEL,Exterior,1,89,1,0,19.71
+MODEL,Exterior,1,90,1,0,14.13
+MODEL,Exterior,1,91,1,0,25.03
+MODEL,Exterior,1,92,1,0,25.28
+MODEL,Exterior,1,93,1,0,24.76
+MODEL,Exterior,1,94,1,0,15.47
+MODEL,Exterior,1,95,1,0,20.32
+MODEL,Exterior,1,96,1,1,226.44
+MODEL,Exterior,1,97,1,0,20.24
+MODEL,Exterior,1,98,1,0,15.99
+MODEL,Exterior,1,99,1,0,19.78
+MODEL,Exterior,1,100,1,0,26.08
+MODEL,Exterior,10,1,1,0,27.99
+MODEL,Exterior,10,2,1,0,17.38
+MODEL,Exterior,10,3,1,0,23.78
+MODEL,Exterior,10,4,1,0,17.37
+MODEL,Exterior,10,5,1,0,13.59
+MODEL,Exterior,10,6,1,0,21.8
+MODEL,Exterior,10,7,1,0,18.84
+MODEL,Exterior,10,8,1,0,27.97
+MODEL,Exterior,10,9,1,1,224.48
+MODEL,Exterior,10,10,1,0,16.48
+MODEL,Exterior,10,11,1,0,14.17
+MODEL,Exterior,10,12,1,0,21.99
+MODEL,Exterior,10,13,1,0,18.93
+MODEL,Exterior,10,14,1,0,16.95
+MODEL,Exterior,10,15,1,0,27.35
+MODEL,Exterior,10,16,1,0,18.47
+MODEL,Exterior,10,17,1,0,22.06
+MODEL,Exterior,10,18,1,0,15.86
+MODEL,Exterior,10,19,1,0,15.24
+MODEL,Exterior,10,20,1,0,17.82
+MODEL,Exterior,10,21,1,0,28.1
+MODEL,Exterior,10,22,1,0,23.41
+MODEL,Exterior,10,23,1,0,16.92
+MODEL,Exterior,10,24,1,0,22.03
+MODEL,Exterior,10,25,1,0,19.87
+MODEL,Exterior,10,26,1,0,24.02
+MODEL,Exterior,10,27,1,0,13.86
+MODEL,Exterior,10,28,1,0,27.25
+MODEL,Exterior,10,29,1,0,27.38
+MODEL,Exterior,10,30,1,1,218.45
+MODEL,Exterior,10,31,1,0,14.13
+MODEL,Exterior,10,32,1,0,24.06
+MODEL,Exterior,10,33,1,0,18.36
+MODEL,Exterior,10,34,1,0,25.73
+MODEL,Exterior,10,35,1,0,18.05
+MODEL,Exterior,10,36,1,0,24.46
+MODEL,Exterior,10,37,1,0,25.13
+MODEL,Exterior,10,38,1,1,215.12
+MODEL,Exterior,10,39,1,0,16.07
+MODEL,Exterior,10,40,1,0,19.48
+MODEL,Exterior,10,41,1,0,27.33
+MODEL,Exterior,10,42,1,0,21.47
+MODEL,Exterior,10,43,1,0,15.17
+MODEL,Exterior,10,44,1,0,14.6
+MODEL,Exterior,10,45,1,0,26.52
+MODEL,Exterior,10,46,1,0,15.2
+MODEL,Exterior,10,47,1,0,25.84
+MODEL,Exterior,10,48,1,0,19.91
+MODEL,Exterior,10,49,1,0,24.86
+MODEL,Exterior,10,50,1,0,25.91
+MODEL,Exterior,10,51,1,0,25.51
+MODEL,Exterior,10,52,1,0,20.12
+MODEL,Exterior,10,53,1,0,15.51
+MODEL,Exterior,10,54,1,0,20.86
+MODEL,Exterior,10,55,1,0,13.54
+MODEL,Exterior,10,56,1,0,17.72
+MODEL,Exterior,10,57,1,0,26.73
+MODEL,Exterior,10,58,1,2,426.61
+MODEL,Exterior,10,59,1,0,14.43
+MODEL,Exterior,10,60,1,0,25.78
+MODEL,Exterior,10,61,1,0,22.38
+MODEL,Exterior,10,62,1,0,23.92
+MODEL,Exterior,10,63,1,0,24.44
+MODEL,Exterior,10,64,1,0,27.22
+MODEL,Exterior,10,65,1,0,14.41
+MODEL,Exterior,10,66,1,0,26.43
+MODEL,Exterior,10,67,1,0,26.15
+MODEL,Exterior,10,68,1,0,16.24
+MODEL,Exterior,10,69,1,0,18.41
+MODEL,Exterior,10,70,1,0,28.1
+MODEL,Exterior,10,71,1,0,25.1
+MODEL,Exterior,10,72,1,0,21.27
+MODEL,Exterior,10,73,1,0,23.34
+MODEL,Exterior,10,74,1,0,15.31
+MODEL,Exterior,10,75,1,0,19.14
+MODEL,Exterior,10,76,1,0,20.96
+MODEL,Exterior,10,77,1,0,17.07
+MODEL,Exterior,10,78,1,0,28.25
+MODEL,Exterior,10,79,1,0,21.52
+MODEL,Exterior,10,80,1,0,18.54
+MODEL,Exterior,10,81,1,0,20.04
+MODEL,Exterior,10,82,1,0,13.87
+MODEL,Exterior,10,83,1,0,23.59
+MODEL,Exterior,10,84,1,0,15.46
+MODEL,Exterior,10,85,1,0,14.29
+MODEL,Exterior,10,86,1,1,223.57
+MODEL,Exterior,10,87,1,0,25.31
+MODEL,Exterior,10,88,1,0,18.38
+MODEL,Exterior,10,89,1,0,16.18
+MODEL,Exterior,10,90,1,1,226.7
+MODEL,Exterior,10,91,1,0,23.2
+MODEL,Exterior,10,92,1,0,15.15
+MODEL,Exterior,10,93,1,0,18.63
+MODEL,Exterior,10,94,1,0,14.26
+MODEL,Exterior,10,95,1,0,15.6
+MODEL,Exterior,10,96,1,0,23.15
+MODEL,Exterior,10,97,1,0,16.59
+MODEL,Exterior,10,98,1,0,27.04
+MODEL,Exterior,10,99,1,0,21.66
+MODEL,Exterior,10,100,1,0,22.77
+MODEL,Exterior,20,1,1,0,16.22
+MODEL,Exterior,20,2,1,0,23.24
+MODEL,Exterior,20,3,1,0,24.98
+MODEL,Exterior,20,4,1,0,18.08
+MODEL,Exterior,20,5,1,0,27.03
+MODEL,Exterior,20,6,1,0,19.12
+MODEL,Exterior,20,7,1,0,26.6
+MODEL,Exterior,20,8,1,0,16.13
+MODEL,Exterior,20,9,1,0,26.76
+MODEL,Exterior,20,10,1,1,223.4
+MODEL,Exterior,20,11,1,2,417.74
+MODEL,Exterior,20,12,1,0,21.61
+MODEL,Exterior,20,13,1,0,29.53
+MODEL,Exterior,20,14,1,0,19.44
+MODEL,Exterior,20,15,1,0,23.16
+MODEL,Exterior,20,16,1,0,15.45
+MODEL,Exterior,20,17,1,0,21.26
+MODEL,Exterior,20,18,1,0,24.11
+MODEL,Exterior,20,19,1,0,20.93
+MODEL,Exterior,20,20,1,2,415.39
+MODEL,Exterior,20,21,1,0,17.42
+MODEL,Exterior,20,22,1,0,29.93
+MODEL,Exterior,20,23,1,0,18.01
+MODEL,Exterior,20,24,1,1,217.82
+MODEL,Exterior,20,25,1,1,219.76
+MODEL,Exterior,20,26,1,0,17.18
+MODEL,Exterior,20,27,1,0,19.43
+MODEL,Exterior,20,28,1,0,19.53
+MODEL,Exterior,20,29,1,0,27.77
+MODEL,Exterior,20,30,1,0,19.03
+MODEL,Exterior,20,31,1,1,221.57
+MODEL,Exterior,20,32,1,1,218.3
+MODEL,Exterior,20,33,1,0,29.31
+MODEL,Exterior,20,34,1,0,20.68
+MODEL,Exterior,20,35,1,0,27.74
+MODEL,Exterior,20,36,1,0,26.31
+MODEL,Exterior,20,37,1,1,222.78
+MODEL,Exterior,20,38,1,1,219.19
+MODEL,Exterior,20,39,1,0,15.77
+MODEL,Exterior,20,40,1,0,23.33
+MODEL,Exterior,20,41,1,0,15.42
+MODEL,Exterior,20,42,1,0,15.48
+MODEL,Exterior,20,43,1,0,27.23
+MODEL,Exterior,20,44,1,0,26.94
+MODEL,Exterior,20,45,1,1,227.0
+MODEL,Exterior,20,46,1,0,23.3
+MODEL,Exterior,20,47,1,0,21.29
+MODEL,Exterior,20,48,1,0,29.0
+MODEL,Exterior,20,49,1,0,16.79
+MODEL,Exterior,20,50,1,0,20.19
+MODEL,Exterior,20,51,1,0,21.25
+MODEL,Exterior,20,52,1,1,228.19
+MODEL,Exterior,20,53,1,0,19.73
+MODEL,Exterior,20,54,1,0,16.36
+MODEL,Exterior,20,55,1,0,25.84
+MODEL,Exterior,20,56,1,0,28.59
+MODEL,Exterior,20,57,1,0,27.16
+MODEL,Exterior,20,58,1,0,25.4
+MODEL,Exterior,20,59,1,0,15.92
+MODEL,Exterior,20,60,1,0,19.01
+MODEL,Exterior,20,61,1,0,29.31
+MODEL,Exterior,20,62,1,0,22.49
+MODEL,Exterior,20,63,1,0,21.13
+MODEL,Exterior,20,64,1,0,20.77
+MODEL,Exterior,20,65,1,0,19.03
+MODEL,Exterior,20,66,1,0,27.97
+MODEL,Exterior,20,67,1,0,26.35
+MODEL,Exterior,20,68,1,0,25.45
+MODEL,Exterior,20,69,1,0,18.86
+MODEL,Exterior,20,70,1,0,26.93
+MODEL,Exterior,20,71,1,0,18.52
+MODEL,Exterior,20,72,1,0,23.36
+MODEL,Exterior,20,73,1,0,25.44
+MODEL,Exterior,20,74,1,0,25.48
+MODEL,Exterior,20,75,1,0,25.81
+MODEL,Exterior,20,76,1,0,28.32
+MODEL,Exterior,20,77,1,1,225.95
+MODEL,Exterior,20,78,1,0,17.44
+MODEL,Exterior,20,79,1,0,29.35
+MODEL,Exterior,20,80,1,0,16.27
+MODEL,Exterior,20,81,1,0,29.76
+MODEL,Exterior,20,82,1,0,27.31
+MODEL,Exterior,20,83,1,0,15.17
+MODEL,Exterior,20,84,1,0,27.57
+MODEL,Exterior,20,85,1,0,16.27
+MODEL,Exterior,20,86,1,1,220.48
+MODEL,Exterior,20,87,1,0,18.7
+MODEL,Exterior,20,88,1,0,15.8
+MODEL,Exterior,20,89,1,1,222.02
+MODEL,Exterior,20,90,1,0,21.76
+MODEL,Exterior,20,91,1,0,18.97
+MODEL,Exterior,20,92,1,0,26.96
+MODEL,Exterior,20,93,1,0,20.27
+MODEL,Exterior,20,94,1,0,26.12
+MODEL,Exterior,20,95,1,0,19.22
+MODEL,Exterior,20,96,1,0,24.07
+MODEL,Exterior,20,97,1,0,29.35
+MODEL,Exterior,20,98,1,0,19.55
+MODEL,Exterior,20,99,1,0,20.99
+MODEL,Exterior,20,100,1,0,28.47
+MODEL,Exterior,25,1,1,0,25.01
+MODEL,Exterior,25,2,1,0,25.65
+MODEL,Exterior,25,3,1,0,17.28
+MODEL,Exterior,25,4,1,1,229.56
+MODEL,Exterior,25,5,1,0,22.22
+MODEL,Exterior,25,6,1,0,24.33
+MODEL,Exterior,25,7,1,0,30.36
+MODEL,Exterior,25,8,1,0,20.36
+MODEL,Exterior,25,9,1,0,15.76
+MODEL,Exterior,25,10,1,0,20.07
+MODEL,Exterior,25,11,1,0,16.99
+MODEL,Exterior,25,12,1,0,16.96
+MODEL,Exterior,25,13,1,0,27.0
+MODEL,Exterior,25,14,1,1,222.41
+MODEL,Exterior,25,15,1,0,15.95
+MODEL,Exterior,25,16,1,0,25.74
+MODEL,Exterior,25,17,1,0,28.52
+MODEL,Exterior,25,18,1,0,25.52
+MODEL,Exterior,25,19,1,1,230.19
+MODEL,Exterior,25,20,1,0,30.02
+MODEL,Exterior,25,21,1,0,29.12
+MODEL,Exterior,25,22,1,1,228.78
+MODEL,Exterior,25,23,1,0,27.06
+MODEL,Exterior,25,24,1,0,24.92
+MODEL,Exterior,25,25,1,1,227.7
+MODEL,Exterior,25,26,1,0,18.29
+MODEL,Exterior,25,27,1,1,224.89
+MODEL,Exterior,25,28,1,1,218.66
+MODEL,Exterior,25,29,1,0,21.2
+MODEL,Exterior,25,30,1,0,22.1
+MODEL,Exterior,25,31,1,0,25.97
+MODEL,Exterior,25,32,1,0,16.58
+MODEL,Exterior,25,33,1,0,24.29
+MODEL,Exterior,25,34,1,0,29.43
+MODEL,Exterior,25,35,1,1,221.77
+MODEL,Exterior,25,36,1,0,28.4
+MODEL,Exterior,25,37,1,0,16.17
+MODEL,Exterior,25,38,1,0,23.08
+MODEL,Exterior,25,39,1,0,19.56
+MODEL,Exterior,25,40,1,0,19.62
+MODEL,Exterior,25,41,1,0,26.69
+MODEL,Exterior,25,42,1,0,16.08
+MODEL,Exterior,25,43,1,0,18.59
+MODEL,Exterior,25,44,1,1,228.2
+MODEL,Exterior,25,45,1,0,27.78
+MODEL,Exterior,25,46,1,0,25.87
+MODEL,Exterior,25,47,1,0,22.77
+MODEL,Exterior,25,48,1,1,218.69
+MODEL,Exterior,25,49,1,0,16.0
+MODEL,Exterior,25,50,1,2,423.41
+MODEL,Exterior,25,51,1,1,227.1
+MODEL,Exterior,25,52,1,0,21.16
+MODEL,Exterior,25,53,1,0,29.0
+MODEL,Exterior,25,54,1,0,18.35
+MODEL,Exterior,25,55,1,0,20.03
+MODEL,Exterior,25,56,1,1,220.0
+MODEL,Exterior,25,57,1,0,22.58
+MODEL,Exterior,25,58,1,1,227.91
+MODEL,Exterior,25,59,1,0,17.31
+MODEL,Exterior,25,60,1,0,18.23
+MODEL,Exterior,25,61,1,0,28.07
+MODEL,Exterior,25,62,1,0,23.82
+MODEL,Exterior,25,63,1,1,220.97
+MODEL,Exterior,25,64,1,0,26.08
+MODEL,Exterior,25,65,1,1,218.83
+MODEL,Exterior,25,66,1,0,23.39
+MODEL,Exterior,25,67,1,2,427.86
+MODEL,Exterior,25,68,1,0,25.12
+MODEL,Exterior,25,69,1,0,28.99
+MODEL,Exterior,25,70,1,0,20.27
+MODEL,Exterior,25,71,1,0,20.96
+MODEL,Exterior,25,72,1,0,27.05
+MODEL,Exterior,25,73,1,0,17.95
+MODEL,Exterior,25,74,1,0,16.3
+MODEL,Exterior,25,75,1,0,18.71
+MODEL,Exterior,25,76,1,0,17.09
+MODEL,Exterior,25,77,1,0,30.23
+MODEL,Exterior,25,78,1,1,229.66
+MODEL,Exterior,25,79,1,0,15.92
+MODEL,Exterior,25,80,1,0,25.01
+MODEL,Exterior,25,81,1,0,22.65
+MODEL,Exterior,25,82,1,0,18.35
+MODEL,Exterior,25,83,1,2,429.13
+MODEL,Exterior,25,84,1,0,25.26
+MODEL,Exterior,25,85,1,0,21.42
+MODEL,Exterior,25,86,1,0,17.17
+MODEL,Exterior,25,87,1,0,24.23
+MODEL,Exterior,25,88,1,0,15.99
+MODEL,Exterior,25,89,1,1,221.94
+MODEL,Exterior,25,90,1,0,27.07
+MODEL,Exterior,25,91,1,2,420.91
+MODEL,Exterior,25,92,1,1,216.39
+MODEL,Exterior,25,93,1,2,428.88
+MODEL,Exterior,25,94,1,0,15.83
+MODEL,Exterior,25,95,1,0,15.8
+MODEL,Exterior,25,96,1,1,221.29
+MODEL,Exterior,25,97,1,0,19.87
+MODEL,Exterior,25,98,1,0,24.34
+MODEL,Exterior,25,99,1,0,22.66
+MODEL,Exterior,25,100,1,0,17.26
+MODEL,Exterior,40,1,1,0,23.34
+MODEL,Exterior,40,2,1,0,20.45
+MODEL,Exterior,40,3,1,3,627.93
+MODEL,Exterior,40,4,1,0,26.51
+MODEL,Exterior,40,5,1,0,28.28
+MODEL,Exterior,40,6,1,1,222.21
+MODEL,Exterior,40,7,1,0,21.87
+MODEL,Exterior,40,8,1,0,29.77
+MODEL,Exterior,40,9,1,0,31.17
+MODEL,Exterior,40,10,1,0,22.9
+MODEL,Exterior,40,11,1,0,20.8
+MODEL,Exterior,40,12,1,1,226.97
+MODEL,Exterior,40,13,1,0,28.96
+MODEL,Exterior,40,14,1,1,224.44
+MODEL,Exterior,40,15,1,0,19.89
+MODEL,Exterior,40,16,1,0,18.36
+MODEL,Exterior,40,17,1,0,29.73
+MODEL,Exterior,40,18,1,0,25.58
+MODEL,Exterior,40,19,1,0,24.67
+MODEL,Exterior,40,20,1,0,18.02
+MODEL,Exterior,40,21,1,0,24.19
+MODEL,Exterior,40,22,1,1,227.62
+MODEL,Exterior,40,23,1,0,28.08
+MODEL,Exterior,40,24,0,3,
+MODEL,Exterior,40,25,1,1,224.82
+MODEL,Exterior,40,26,1,1,218.77
+MODEL,Exterior,40,27,1,0,26.25
+MODEL,Exterior,40,28,1,0,29.41
+MODEL,Exterior,40,29,1,1,218.22
+MODEL,Exterior,40,30,1,0,20.98
+MODEL,Exterior,40,31,1,0,27.78
+MODEL,Exterior,40,32,1,0,32.81
+MODEL,Exterior,40,33,1,0,31.87
+MODEL,Exterior,40,34,1,2,420.32
+MODEL,Exterior,40,35,1,0,27.02
+MODEL,Exterior,40,36,1,0,23.77
+MODEL,Exterior,40,37,1,0,19.34
+MODEL,Exterior,40,38,1,0,27.87
+MODEL,Exterior,40,39,1,0,30.15
+MODEL,Exterior,40,40,1,0,19.94
+MODEL,Exterior,40,41,1,1,221.51
+MODEL,Exterior,40,42,1,1,225.78
+MODEL,Exterior,40,43,1,1,220.94
+MODEL,Exterior,40,44,1,0,21.62
+MODEL,Exterior,40,45,1,0,23.8
+MODEL,Exterior,40,46,1,1,224.03
+MODEL,Exterior,40,47,1,0,18.21
+MODEL,Exterior,40,48,1,0,23.76
+MODEL,Exterior,40,49,1,0,31.59
+MODEL,Exterior,40,50,1,0,32.15
+MODEL,Exterior,40,51,1,2,420.01
+MODEL,Exterior,40,52,1,0,24.94
+MODEL,Exterior,40,53,1,1,220.97
+MODEL,Exterior,40,54,1,1,225.18
+MODEL,Exterior,40,55,1,0,25.9
+MODEL,Exterior,40,56,1,0,32.21
+MODEL,Exterior,40,57,1,0,30.21
+MODEL,Exterior,40,58,1,0,27.15
+MODEL,Exterior,40,59,1,1,218.52
+MODEL,Exterior,40,60,1,2,429.07
+MODEL,Exterior,40,61,1,0,22.09
+MODEL,Exterior,40,62,1,1,219.29
+MODEL,Exterior,40,63,1,0,24.4
+MODEL,Exterior,40,64,1,0,23.89
+MODEL,Exterior,40,65,1,0,23.32
+MODEL,Exterior,40,66,1,0,32.31
+MODEL,Exterior,40,67,1,0,24.75
+MODEL,Exterior,40,68,1,0,30.51
+MODEL,Exterior,40,69,1,0,26.5
+MODEL,Exterior,40,70,1,0,19.31
+MODEL,Exterior,40,71,1,0,23.16
+MODEL,Exterior,40,72,1,0,20.69
+MODEL,Exterior,40,73,1,0,25.09
+MODEL,Exterior,40,74,1,1,232.97
+MODEL,Exterior,40,75,1,0,19.85
+MODEL,Exterior,40,76,1,3,627.42
+MODEL,Exterior,40,77,1,0,25.54
+MODEL,Exterior,40,78,1,0,19.95
+MODEL,Exterior,40,79,1,0,19.95
+MODEL,Exterior,40,80,1,1,224.33
+MODEL,Exterior,40,81,1,0,19.45
+MODEL,Exterior,40,82,1,0,24.45
+MODEL,Exterior,40,83,1,1,227.47
+MODEL,Exterior,40,84,1,0,30.07
+MODEL,Exterior,40,85,1,3,622.04
+MODEL,Exterior,40,86,1,0,24.8
+MODEL,Exterior,40,87,1,0,19.09
+MODEL,Exterior,40,88,1,2,419.46
+MODEL,Exterior,40,89,1,0,22.3
+MODEL,Exterior,40,90,1,0,20.72
+MODEL,Exterior,40,91,1,1,224.13
+MODEL,Exterior,40,92,1,0,26.64
+MODEL,Exterior,40,93,1,0,20.93
+MODEL,Exterior,40,94,1,0,18.94
+MODEL,Exterior,40,95,1,0,25.28
+MODEL,Exterior,40,96,1,0,18.54
+MODEL,Exterior,40,97,1,0,27.21
+MODEL,Exterior,40,98,1,2,423.35
+MODEL,Exterior,40,99,1,0,29.25
+MODEL,Exterior,40,100,1,3,624.11
+MODEL,Exterior,50,1,1,2,429.97
+MODEL,Exterior,50,2,1,0,26.39
+MODEL,Exterior,50,3,1,1,222.03
+MODEL,Exterior,50,4,1,0,24.56
+MODEL,Exterior,50,5,1,0,24.75
+MODEL,Exterior,50,6,1,2,423.64
+MODEL,Exterior,50,7,1,0,22.5
+MODEL,Exterior,50,8,1,0,25.7
+MODEL,Exterior,50,9,1,0,20.46
+MODEL,Exterior,50,10,1,0,22.12
+MODEL,Exterior,50,11,1,0,21.93
+MODEL,Exterior,50,12,1,0,24.52
+MODEL,Exterior,50,13,0,3,
+MODEL,Exterior,50,14,1,0,21.34
+MODEL,Exterior,50,15,1,0,34.01
+MODEL,Exterior,50,16,1,2,423.51
+MODEL,Exterior,50,17,1,1,223.81
+MODEL,Exterior,50,18,1,0,19.79
+MODEL,Exterior,50,19,1,0,23.97
+MODEL,Exterior,50,20,1,0,28.89
+MODEL,Exterior,50,21,1,1,230.53
+MODEL,Exterior,50,22,1,3,625.48
+MODEL,Exterior,50,23,1,0,20.35
+MODEL,Exterior,50,24,1,0,24.65
+MODEL,Exterior,50,25,1,1,229.5
+MODEL,Exterior,50,26,1,0,25.95
+MODEL,Exterior,50,27,1,0,26.11
+MODEL,Exterior,50,28,1,0,30.35
+MODEL,Exterior,50,29,1,0,26.33
+MODEL,Exterior,50,30,1,0,26.69
+MODEL,Exterior,50,31,1,0,24.15
+MODEL,Exterior,50,32,1,0,25.15
+MODEL,Exterior,50,33,1,1,225.55
+MODEL,Exterior,50,34,1,0,31.85
+MODEL,Exterior,50,35,1,1,220.28
+MODEL,Exterior,50,36,1,0,20.6
+MODEL,Exterior,50,37,1,1,230.0
+MODEL,Exterior,50,38,1,2,434.15
+MODEL,Exterior,50,39,1,2,428.16
+MODEL,Exterior,50,40,1,0,28.67
+MODEL,Exterior,50,41,1,0,28.28
+MODEL,Exterior,50,42,1,1,229.66
+MODEL,Exterior,50,43,1,0,24.38
+MODEL,Exterior,50,44,1,2,430.28
+MODEL,Exterior,50,45,1,0,30.94
+MODEL,Exterior,50,46,1,1,222.29
+MODEL,Exterior,50,47,1,0,21.62
+MODEL,Exterior,50,48,1,0,31.36
+MODEL,Exterior,50,49,1,0,32.1
+MODEL,Exterior,50,50,1,0,29.89
+MODEL,Exterior,50,51,1,0,28.65
+MODEL,Exterior,50,52,1,0,26.51
+MODEL,Exterior,50,53,1,0,25.41
+MODEL,Exterior,50,54,1,1,232.49
+MODEL,Exterior,50,55,1,0,27.87
+MODEL,Exterior,50,56,1,1,223.94
+MODEL,Exterior,50,57,1,0,30.17
+MODEL,Exterior,50,58,1,3,632.01
+MODEL,Exterior,50,59,1,0,23.05
+MODEL,Exterior,50,60,0,3,
+MODEL,Exterior,50,61,1,1,225.16
+MODEL,Exterior,50,62,1,0,29.66
+MODEL,Exterior,50,63,1,0,21.28
+MODEL,Exterior,50,64,1,1,224.0
+MODEL,Exterior,50,65,1,0,23.37
+MODEL,Exterior,50,66,1,0,30.5
+MODEL,Exterior,50,67,1,1,231.0
+MODEL,Exterior,50,68,1,0,27.36
+MODEL,Exterior,50,69,1,0,33.97
+MODEL,Exterior,50,70,1,2,429.92
+MODEL,Exterior,50,71,1,0,26.03
+MODEL,Exterior,50,72,1,0,32.17
+MODEL,Exterior,50,73,1,1,228.53
+MODEL,Exterior,50,74,1,2,424.01
+MODEL,Exterior,50,75,1,0,32.71
+MODEL,Exterior,50,76,1,0,30.61
+MODEL,Exterior,50,77,1,0,33.97
+MODEL,Exterior,50,78,1,0,20.97
+MODEL,Exterior,50,79,1,3,630.76
+MODEL,Exterior,50,80,1,0,32.12
+MODEL,Exterior,50,81,1,1,230.86
+MODEL,Exterior,50,82,1,0,28.62
+MODEL,Exterior,50,83,1,0,30.75
+MODEL,Exterior,50,84,1,0,32.52
+MODEL,Exterior,50,85,1,0,24.9
+MODEL,Exterior,50,86,1,0,33.03
+MODEL,Exterior,50,87,1,2,428.8
+MODEL,Exterior,50,88,1,0,24.9
+MODEL,Exterior,50,89,1,2,431.16
+MODEL,Exterior,50,90,1,1,234.03
+MODEL,Exterior,50,91,1,2,433.92
+MODEL,Exterior,50,92,1,1,223.7
+MODEL,Exterior,50,93,1,0,20.59
+MODEL,Exterior,50,94,1,0,22.07
+MODEL,Exterior,50,95,1,0,25.1
+MODEL,Exterior,50,96,1,0,21.67
+MODEL,Exterior,50,97,1,1,227.76
+MODEL,Exterior,50,98,1,1,231.5
+MODEL,Exterior,50,99,1,1,229.7
+MODEL,Exterior,50,100,1,0,22.43
+MODEL,Exterior,75,1,1,0,38.17
+MODEL,Exterior,75,2,1,1,234.07
+MODEL,Exterior,75,3,0,3,
+MODEL,Exterior,75,4,1,2,431.17
+MODEL,Exterior,75,5,1,1,225.91
+MODEL,Exterior,75,6,1,0,29.56
+MODEL,Exterior,75,7,1,1,223.76
+MODEL,Exterior,75,8,1,2,434.51
+MODEL,Exterior,75,9,1,0,27.09
+MODEL,Exterior,75,10,1,0,23.59
+MODEL,Exterior,75,11,1,0,27.4
+MODEL,Exterior,75,12,1,0,31.73
+MODEL,Exterior,75,13,1,1,237.62
+MODEL,Exterior,75,14,1,1,237.64
+MODEL,Exterior,75,15,1,0,25.29
+MODEL,Exterior,75,16,1,1,231.9
+MODEL,Exterior,75,17,1,2,424.18
+MODEL,Exterior,75,18,1,0,32.36
+MODEL,Exterior,75,19,1,1,225.73
+MODEL,Exterior,75,20,1,1,223.63
+MODEL,Exterior,75,21,1,2,425.23
+MODEL,Exterior,75,22,1,2,429.57
+MODEL,Exterior,75,23,1,0,25.01
+MODEL,Exterior,75,24,1,2,436.71
+MODEL,Exterior,75,25,1,0,31.6
+MODEL,Exterior,75,26,1,0,23.41
+MODEL,Exterior,75,27,1,0,37.91
+MODEL,Exterior,75,28,1,0,37.89
+MODEL,Exterior,75,29,1,1,224.95
+MODEL,Exterior,75,30,1,0,32.29
+MODEL,Exterior,75,31,1,0,25.9
+MODEL,Exterior,75,32,1,1,233.99
+MODEL,Exterior,75,33,0,3,
+MODEL,Exterior,75,34,1,0,33.77
+MODEL,Exterior,75,35,1,2,431.16
+MODEL,Exterior,75,36,1,2,430.7
+MODEL,Exterior,75,37,1,1,224.57
+MODEL,Exterior,75,38,1,0,31.2
+MODEL,Exterior,75,39,1,0,24.33
+MODEL,Exterior,75,40,1,0,35.6
+MODEL,Exterior,75,41,1,1,229.86
+MODEL,Exterior,75,42,1,0,27.25
+MODEL,Exterior,75,43,1,1,236.28
+MODEL,Exterior,75,44,1,0,29.71
+MODEL,Exterior,75,45,1,0,35.16
+MODEL,Exterior,75,46,0,3,
+MODEL,Exterior,75,47,1,2,428.64
+MODEL,Exterior,75,48,1,0,37.53
+MODEL,Exterior,75,49,1,1,236.1
+MODEL,Exterior,75,50,1,0,23.99
+MODEL,Exterior,75,51,1,2,423.48
+MODEL,Exterior,75,52,1,0,35.64
+MODEL,Exterior,75,53,0,3,
+MODEL,Exterior,75,54,1,1,231.73
+MODEL,Exterior,75,55,1,1,223.93
+MODEL,Exterior,75,56,0,3,
+MODEL,Exterior,75,57,1,1,226.45
+MODEL,Exterior,75,58,1,0,28.78
+MODEL,Exterior,75,59,0,3,
+MODEL,Exterior,75,60,1,1,235.47
+MODEL,Exterior,75,61,0,3,
+MODEL,Exterior,75,62,1,1,229.88
+MODEL,Exterior,75,63,1,1,235.52
+MODEL,Exterior,75,64,1,0,24.28
+MODEL,Exterior,75,65,1,0,24.85
+MODEL,Exterior,75,66,1,0,29.49
+MODEL,Exterior,75,67,1,0,37.5
+MODEL,Exterior,75,68,1,0,30.03
+MODEL,Exterior,75,69,1,0,27.93
+MODEL,Exterior,75,70,1,1,235.48
+MODEL,Exterior,75,71,1,0,36.86
+MODEL,Exterior,75,72,1,2,428.35
+MODEL,Exterior,75,73,1,0,28.59
+MODEL,Exterior,75,74,1,1,226.05
+MODEL,Exterior,75,75,1,0,29.06
+MODEL,Exterior,75,76,1,0,30.31
+MODEL,Exterior,75,77,1,1,237.07
+MODEL,Exterior,75,78,1,0,32.5
+MODEL,Exterior,75,79,1,1,227.26
+MODEL,Exterior,75,80,1,0,33.26
+MODEL,Exterior,75,81,1,2,426.2
+MODEL,Exterior,75,82,1,0,35.64
+MODEL,Exterior,75,83,1,2,433.43
+MODEL,Exterior,75,84,1,1,232.07
+MODEL,Exterior,75,85,1,2,425.62
+MODEL,Exterior,75,86,1,1,231.11
+MODEL,Exterior,75,87,1,1,233.83
+MODEL,Exterior,75,88,1,0,36.24
+MODEL,Exterior,75,89,1,1,228.37
+MODEL,Exterior,75,90,1,0,27.22
+MODEL,Exterior,75,91,1,0,29.79
+MODEL,Exterior,75,92,1,0,29.14
+MODEL,Exterior,75,93,1,0,25.25
+MODEL,Exterior,75,94,1,1,224.68
+MODEL,Exterior,75,95,0,3,
+MODEL,Exterior,75,96,1,2,428.34
+MODEL,Exterior,75,97,1,0,36.45
+MODEL,Exterior,75,98,1,0,23.59
+MODEL,Exterior,75,99,1,0,37.8
+MODEL,Exterior,75,100,1,0,28.11
+MODEL,Exterior,100,1,1,2,427.5
+MODEL,Exterior,100,2,1,2,430.07
+MODEL,Exterior,100,3,1,2,439.07
+MODEL,Exterior,100,4,0,3,
+MODEL,Exterior,100,5,1,1,239.54
+MODEL,Exterior,100,6,1,1,238.69
+MODEL,Exterior,100,7,1,1,236.74
+MODEL,Exterior,100,8,1,3,631.23
+MODEL,Exterior,100,9,1,0,39.0
+MODEL,Exterior,100,10,0,3,
+MODEL,Exterior,100,11,1,2,431.12
+MODEL,Exterior,100,12,1,0,37.67
+MODEL,Exterior,100,13,1,1,231.17
+MODEL,Exterior,100,14,1,1,238.2
+MODEL,Exterior,100,15,1,2,428.37
+MODEL,Exterior,100,16,1,1,236.46
+MODEL,Exterior,100,17,1,0,41.08
+MODEL,Exterior,100,18,1,2,438.38
+MODEL,Exterior,100,19,1,1,237.66
+MODEL,Exterior,100,20,1,3,635.52
+MODEL,Exterior,100,21,1,1,241.77
+MODEL,Exterior,100,22,1,1,238.29
+MODEL,Exterior,100,23,0,3,
+MODEL,Exterior,100,24,0,3,
+MODEL,Exterior,100,25,1,1,239.55
+MODEL,Exterior,100,26,1,0,34.44
+MODEL,Exterior,100,27,1,0,40.66
+MODEL,Exterior,100,28,1,1,237.24
+MODEL,Exterior,100,29,1,3,636.67
+MODEL,Exterior,100,30,1,0,29.86
+MODEL,Exterior,100,31,1,0,38.31
+MODEL,Exterior,100,32,1,3,635.13
+MODEL,Exterior,100,33,1,3,630.08
+MODEL,Exterior,100,34,1,3,637.36
+MODEL,Exterior,100,35,1,1,241.96
+MODEL,Exterior,100,36,1,0,40.79
+MODEL,Exterior,100,37,1,0,30.19
+MODEL,Exterior,100,38,0,3,
+MODEL,Exterior,100,39,1,0,28.97
+MODEL,Exterior,100,40,1,1,235.96
+MODEL,Exterior,100,41,1,2,439.44
+MODEL,Exterior,100,42,0,3,
+MODEL,Exterior,100,43,0,3,
+MODEL,Exterior,100,44,1,1,231.85
+MODEL,Exterior,100,45,1,2,439.5
+MODEL,Exterior,100,46,1,0,41.79
+MODEL,Exterior,100,47,1,1,230.83
+MODEL,Exterior,100,48,1,1,240.99
+MODEL,Exterior,100,49,1,1,239.16
+MODEL,Exterior,100,50,1,0,36.01
+MODEL,Exterior,100,51,1,0,33.03
+MODEL,Exterior,100,52,0,3,
+MODEL,Exterior,100,53,1,0,35.53
+MODEL,Exterior,100,54,1,1,231.41
+MODEL,Exterior,100,55,1,0,28.37
+MODEL,Exterior,100,56,1,3,630.19
+MODEL,Exterior,100,57,1,1,227.1
+MODEL,Exterior,100,58,0,3,
+MODEL,Exterior,100,59,1,3,633.87
+MODEL,Exterior,100,60,0,3,
+MODEL,Exterior,100,61,0,3,
+MODEL,Exterior,100,62,1,1,234.24
+MODEL,Exterior,100,63,1,0,30.39
+MODEL,Exterior,100,64,1,0,38.96
+MODEL,Exterior,100,65,1,1,232.24
+MODEL,Exterior,100,66,0,3,
+MODEL,Exterior,100,67,0,3,
+MODEL,Exterior,100,68,1,2,437.12
+MODEL,Exterior,100,69,0,3,
+MODEL,Exterior,100,70,1,1,238.16
+MODEL,Exterior,100,71,0,3,
+MODEL,Exterior,100,72,1,0,36.32
+MODEL,Exterior,100,73,1,0,34.74
+MODEL,Exterior,100,74,1,1,227.89
+MODEL,Exterior,100,75,1,2,434.28
+MODEL,Exterior,100,76,1,1,227.71
+MODEL,Exterior,100,77,1,2,429.55
+MODEL,Exterior,100,78,1,1,236.54
+MODEL,Exterior,100,79,1,3,630.07
+MODEL,Exterior,100,80,1,1,234.25
+MODEL,Exterior,100,81,1,3,629.8
+MODEL,Exterior,100,82,1,1,236.03
+MODEL,Exterior,100,83,1,0,35.16
+MODEL,Exterior,100,84,1,0,32.58
+MODEL,Exterior,100,85,1,1,240.59
+MODEL,Exterior,100,86,1,0,40.48
+MODEL,Exterior,100,87,1,2,431.6
+MODEL,Exterior,100,88,1,0,31.97
+MODEL,Exterior,100,89,1,0,41.77
+MODEL,Exterior,100,90,1,0,39.57
+MODEL,Exterior,100,91,1,1,229.97
+MODEL,Exterior,100,92,1,1,234.04
+MODEL,Exterior,100,93,1,3,637.5
+MODEL,Exterior,100,94,1,0,36.43
+MODEL,Exterior,100,95,0,3,
+MODEL,Exterior,100,96,0,3,
+MODEL,Exterior,100,97,1,0,36.23
+MODEL,Exterior,100,98,1,1,234.27
+MODEL,Exterior,100,99,0,3,
+MODEL,Exterior,100,100,1,3,629.72

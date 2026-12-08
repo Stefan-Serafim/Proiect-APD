@@ -1,4 +1,6 @@
-"""SVG views for the field capture."""
+"""SVG views for the field capture and a separate, seeded teaching model."""
+import math
+import random
 import statistics
 from html import escape
 
@@ -76,3 +78,62 @@ def field(rows, path):
         c.text(x, 614, "Primit pe A" if received else "Doar pe B", 15, color, "middle")
     c.text(50, 643, "Fiecare marcaj se referă la un mesaj individual. Poziția fiecărui diagnostic RSSI nu a fost înregistrată.", 14)
     c.write(path)
+
+
+SCENES = [("Interior liber", "#1564ad", 0.06, [1, 5, 10, 15, 20, 25]),
+          ("Doi pereți", "#ae4c10", 0.34, [1, 5, 10, 15, 20, 25]),
+          ("Exterior", "#087e79", 0.13, [1, 10, 20, 25, 40, 50, 75, 100])]
+
+
+def model(qa, save, out):
+    rng = random.Random(20261208)
+    summary, raw = [], []
+    for scene, color, slope, distances in SCENES:
+        for d in distances:
+            p = min(.92, .025+slope*d/20)
+            batch = []
+            for seq in range(1, 101):
+                for retry in range(4):
+                    delivered = rng.random() >= p
+                    if delivered:
+                        break
+                rtt = round(12+.15*d+200*retry+rng.uniform(0, 15), 2) if delivered else None
+                batch.append(dict(delivered=delivered, retries=retry, rtt=rtt, rssi=None, error=""))
+                raw.append(dict(origin="MODEL", scenario=scene, distance_m=d, seq=seq,
+                                delivered=int(delivered), retries=retry, rtt_ms=rtt))
+            summary.append(dict(origin="MODEL", scenario=scene, distance_m=d,
+                                **qa.summarize(batch, "ui")))
+    out.mkdir(parents=True, exist_ok=True)
+    save(out/"model_messages.csv", raw)
+    save(out/"model_summary.csv", summary)
+    c = Canvas(1000, "Latență, livrare și retransmisii",
+               "Model teoretic   •   100 de mesaje pentru fiecare combinație de distanță și mediu")
+    for i, (scene, color, _, _) in enumerate(SCENES):
+        c.dot(48+240*i, 109, color, scene)
+        c.text(62+240*i, 115, scene)
+    panels = [("median_rtt_ms", "Latență mediană (ms)"), ("p95_rtt_ms", "Percentila 95 a latenței (ms)"),
+              ("final_loss_pct", "Fără confirmare (%)"), ("first_try_pct", "Livrare din prima (%)"),
+              ("recovered_pct", "Recuperare prin retry (%)"),
+              ("delivered_retransmissions", "Retransmisii la mesaje livrate")]
+    for i, (key, title) in enumerate(panels):
+        x, y = 30+480*(i%2), 140+280*(i//2)
+        c.rect(x, y, 460, 262, radius=10)
+        c.text(x+20, y+31, title, 19, bold=True)
+        limit = 100 if key.endswith("pct") else max(4, 20*math.ceil(max(r[key] for r in summary)/20))
+        for j in range(5):
+            v = y+196-36*j
+            c.line(x+58, v, x+430, v)
+            c.text(x+48, v+5, f"{limit*j/4:g}", 13, anchor="end")
+            c.text(x+58+93*j, y+218, 25*j, 13, anchor="middle")
+        c.text(x+244, y+244, "Distanță (m)", 14, anchor="middle")
+        for scene, color, _, _ in SCENES:
+            prev = None
+            for r in summary:
+                if r["scenario"] != scene:
+                    continue
+                point = (x+58+3.72*r["distance_m"], y+196-144*r[key]/limit)
+                if prev:
+                    c.line(*prev, *point, color, 2)
+                c.dot(*point, color, f"{scene}, {r['distance_m']} m, {r[key]}")
+                prev = point
+    c.write(out/"model.svg")
