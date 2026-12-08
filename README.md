@@ -56,6 +56,12 @@ Protocolul de verificare cu doua placi si tabelul de rezultate sunt in [docs/har
 
 Echipa Web poate verifica aspectul paginii in browser cand exista `data/www/index.html`. Mesageria se testeaza cu ambele placi dupa integrarea modulelor.
 
+## Planificare și teste de teren
+
+- [Rapoartele celor trei sprinturi și planul pentru demonstrație](docs/management/sprint_reports.md)
+- [Protocolul de testare, fișele de teren și calculul indicatorilor](docs/testing_protocol.md)
+- [Scriptul de analiză](scripts/plot_metrics.py) reproduce graficul din 8 decembrie cu `python scripts/plot_metrics.py`. Rezultatele apar în `build/metrics`.
+
 ## Structura
 
 - `embedded/src/` pentru firmware si modulele ESP-IDF

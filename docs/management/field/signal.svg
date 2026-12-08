@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 329" width="900" height="329">
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="sans-serif" fill="#18354b">
+<text x="26" y="34" font-size="23" text-anchor="start">Received diagnostics | signal strength</text>
+<text x="26" y="60" font-size="14" text-anchor="start">75 readings. Horizontal axis shows receiver uptime (seconds). Gaps have no inferred values.</text>
+<text x="26" y="93" font-size="17" text-anchor="start">RSSI (dBm)</text>
+<path d="M88 108h770" stroke="#d6e1e8"/>
+<text x="77" y="113" font-size="14" text-anchor="end">-56</text>
+<text x="88" y="292" font-size="14" text-anchor="middle">0</text>
+<path d="M88 140h770" stroke="#d6e1e8"/>
+<text x="77" y="145" font-size="14" text-anchor="end">-64.6</text>
+<text x="242" y="292" font-size="14" text-anchor="middle">127.6</text>
+<path d="M88 172h770" stroke="#d6e1e8"/>
+<text x="77" y="177" font-size="14" text-anchor="end">-73.2</text>
+<text x="396" y="292" font-size="14" text-anchor="middle">255.2</text>
+<path d="M88 204h770" stroke="#d6e1e8"/>
+<text x="77" y="209" font-size="14" text-anchor="end">-81.8</text>
+<text x="550" y="292" font-size="14" text-anchor="middle">382.8</text>
+<path d="M88 236h770" stroke="#d6e1e8"/>
+<text x="77" y="241" font-size="14" text-anchor="end">-90.4</text>
+<text x="704" y="292" font-size="14" text-anchor="middle">510.4</text>
+<path d="M88 268h770" stroke="#d6e1e8"/>
+<text x="77" y="273" font-size="14" text-anchor="end">-99</text>
+<text x="858" y="292" font-size="14" text-anchor="middle">638</text>
+<circle cx="316.08" cy="245.67" r="4" fill="#007c79"><title>188.982, -93</title></circle>
+<circle cx="318.04" cy="241.95" r="4" fill="#007c79"><title>190.606, -92</title></circle>
+<circle cx="320.15" cy="253.12" r="4" fill="#007c79"><title>192.352, -95</title></circle>
+<circle cx="322.31" cy="249.40" r="4" fill="#007c79"><title>194.145, -94</title></circle>
+<circle cx="328.73" cy="249.40" r="4" fill="#007c79"><title>199.466, -94</title></circle>
+<circle cx="330.97" cy="245.67" r="4" fill="#007c79"><title>201.318, -93</title></circle>
+<circle cx="333.23" cy="245.67" r="4" fill="#007c79"><title>203.188, -93</title></circle>
+<circle cx="335.41" cy="245.67" r="4" fill="#007c79"><title>205, -93</title></circle>
+<circle cx="337.64" cy="245.67" r="4" fill="#007c79"><title>206.842, -93</title></circle>
+<circle cx="340.93" cy="241.95" r="4" fill="#007c79"><title>209.571, -92</title></circle>
+<circle cx="344.83" cy="249.40" r="4" fill="#007c79"><title>212.805, -94</title></circle>
+<circle cx="346.93" cy="253.12" r="4" fill="#007c79"><title>214.547, -95</title></circle>
+<circle cx="350.10" cy="238.23" r="4" fill="#007c79"><title>217.166, -91</title></circle>
+<circle cx="352.01" cy="241.95" r="4" fill="#007c79"><title>218.755, -92</title></circle>
+<circle cx="354.03" cy="245.67" r="4" fill="#007c79"><title>220.427, -93</title></circle>
+<circle cx="356.06" cy="249.40" r="4" fill="#007c79"><title>222.112, -94</title></circle>
+<circle cx="359.22" cy="249.40" r="4" fill="#007c79"><title>224.726, -94</title></circle>
+<circle cx="362.33" cy="245.67" r="4" fill="#007c79"><title>227.307, -93</title></circle>
+<circle cx="499.53" cy="260.56" r="4" fill="#007c79"><title>340.985, -97</title></circle>
+<circle cx="522.01" cy="253.12" r="4" fill="#007c79"><title>359.614, -95</title></circle>
+<circle cx="524.82" cy="249.40" r="4" fill="#007c79"><title>361.941, -94</title></circle>
+<circle cx="527.05" cy="245.67" r="4" fill="#007c79"><title>363.79, -93</title></circle>
+<circle cx="529.15" cy="241.95" r="4" fill="#007c79"><title>365.529, -92</title></circle>
+<circle cx="531.42" cy="238.23" r="4" fill="#007c79"><title>367.408, -91</title></circle>
+<circle cx="533.57" cy="256.84" r="4" fill="#007c79"><title>369.186, -96</title></circle>
+<circle cx="535.80" cy="241.95" r="4" fill="#007c79"><title>371.035, -92</title></circle>
+<circle cx="538.01" cy="249.40" r="4" fill="#007c79"><title>372.869, -94</title></circle>
+<circle cx="540.15" cy="253.12" r="4" fill="#007c79"><title>374.644, -95</title></circle>
+<circle cx="544.54" cy="245.67" r="4" fill="#007c79"><title>378.274, -93</title></circle>
+<circle cx="550.12" cy="256.84" r="4" fill="#007c79"><title>382.902, -96</title></circle>
+<circle cx="563.61" cy="249.40" r="4" fill="#007c79"><title>394.076, -94</title></circle>
+<circle cx="566.74" cy="241.95" r="4" fill="#007c79"><title>396.672, -92</title></circle>
+<circle cx="568.89" cy="249.40" r="4" fill="#007c79"><title>398.454, -94</title></circle>
+<circle cx="571.99" cy="249.40" r="4" fill="#007c79"><title>401.025, -94</title></circle>
+<circle cx="573.99" cy="238.23" r="4" fill="#007c79"><title>402.682, -91</title></circle>
+<circle cx="710.07" cy="115.44" r="4" fill="#007c79"><title>515.435, -58</title></circle>
+<circle cx="713.26" cy="130.33" r="4" fill="#007c79"><title>518.077, -62</title></circle>
+<circle cx="715.43" cy="130.33" r="4" fill="#007c79"><title>519.869, -62</title></circle>
+<circle cx="717.74" cy="115.44" r="4" fill="#007c79"><title>521.785, -58</title></circle>
+<circle cx="719.94" cy="126.60" r="4" fill="#007c79"><title>523.612, -61</title></circle>
+<circle cx="722.06" cy="119.16" r="4" fill="#007c79"><title>525.364, -59</title></circle>
+<circle cx="724.20" cy="122.88" r="4" fill="#007c79"><title>527.142, -60</title></circle>
+<circle cx="726.47" cy="122.88" r="4" fill="#007c79"><title>529.022, -60</title></circle>
+<circle cx="728.70" cy="126.60" r="4" fill="#007c79"><title>530.87, -61</title></circle>
+<circle cx="730.93" cy="119.16" r="4" fill="#007c79"><title>532.713, -59</title></circle>
+<circle cx="733.07" cy="130.33" r="4" fill="#007c79"><title>534.487, -62</title></circle>
+<circle cx="735.29" cy="137.77" r="4" fill="#007c79"><title>536.327, -64</title></circle>
+<circle cx="737.49" cy="119.16" r="4" fill="#007c79"><title>538.149, -59</title></circle>
+<circle cx="739.69" cy="122.88" r="4" fill="#007c79"><title>539.976, -60</title></circle>
+<circle cx="741.90" cy="119.16" r="4" fill="#007c79"><title>541.802, -59</title></circle>
+<circle cx="744.15" cy="119.16" r="4" fill="#007c79"><title>543.667, -59</title></circle>
+<circle cx="746.27" cy="126.60" r="4" fill="#007c79"><title>545.426, -61</title></circle>
+<circle cx="748.44" cy="126.60" r="4" fill="#007c79"><title>547.225, -61</title></circle>
+<circle cx="750.73" cy="122.88" r="4" fill="#007c79"><title>549.12, -60</title></circle>
+<circle cx="752.91" cy="130.33" r="4" fill="#007c79"><title>550.932, -62</title></circle>
+<circle cx="814.43" cy="122.88" r="4" fill="#007c79"><title>601.905, -60</title></circle>
+<circle cx="817.57" cy="126.60" r="4" fill="#007c79"><title>604.503, -61</title></circle>
+<circle cx="819.70" cy="119.16" r="4" fill="#007c79"><title>606.272, -59</title></circle>
+<circle cx="821.98" cy="122.88" r="4" fill="#007c79"><title>608.16, -60</title></circle>
+<circle cx="824.14" cy="119.16" r="4" fill="#007c79"><title>609.947, -59</title></circle>
+<circle cx="826.36" cy="126.60" r="4" fill="#007c79"><title>611.784, -61</title></circle>
+<circle cx="828.49" cy="126.60" r="4" fill="#007c79"><title>613.548, -61</title></circle>
+<circle cx="830.74" cy="130.33" r="4" fill="#007c79"><title>615.42, -62</title></circle>
+<circle cx="832.88" cy="126.60" r="4" fill="#007c79"><title>617.191, -61</title></circle>
+<circle cx="835.20" cy="122.88" r="4" fill="#007c79"><title>619.113, -60</title></circle>
+<circle cx="837.34" cy="122.88" r="4" fill="#007c79"><title>620.888, -60</title></circle>
+<circle cx="839.50" cy="119.16" r="4" fill="#007c79"><title>622.675, -59</title></circle>
+<circle cx="842.78" cy="119.16" r="4" fill="#007c79"><title>625.396, -59</title></circle>
+<circle cx="845.03" cy="119.16" r="4" fill="#007c79"><title>627.256, -59</title></circle>
+<circle cx="847.20" cy="122.88" r="4" fill="#007c79"><title>629.054, -60</title></circle>
+<circle cx="849.34" cy="122.88" r="4" fill="#007c79"><title>630.83, -60</title></circle>
+<circle cx="851.55" cy="126.60" r="4" fill="#007c79"><title>632.657, -61</title></circle>
+<circle cx="853.79" cy="119.16" r="4" fill="#007c79"><title>634.511, -59</title></circle>
+<circle cx="855.94" cy="119.16" r="4" fill="#007c79"><title>636.293, -59</title></circle>
+<circle cx="858.00" cy="119.16" r="4" fill="#007c79"><title>638.003, -59</title></circle>
+</g></svg>
