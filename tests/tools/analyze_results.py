@@ -22,7 +22,7 @@ spune asta si se opreste. Definitiile statisticilor sunt aceleasi ca in firmware
       pentru retransmisii; de aceea se raporteaza si mediana/p95 pe mesajele livrate
       din prima incercare (*_first_try_ms),
     - ui_send_errors = randuri esuate din alt motiv decat timeout de ACK (ex. WebSocket
-      inchis); nu sunt pierderi radio si trebuie scazute la interpretare.
+      inchis); sunt excluse din numarul de mesaje trimise si din ratele de livrare.
 
 Utilizare:
     python tests/tools/analyze_results.py
@@ -82,6 +82,9 @@ def read_rows(path, src):
 
 
 def summarize(rows, src):
+    # UI exports local send errors separately from accepted sends without an ACK.
+    attempted = len(rows)
+    rows = [r for r in rows if r["delivered"] or r["error"] in ("", "Timeout / No ACK")]
     sent = len(rows)
     delivered = [r for r in rows if r["delivered"]]
     first_try = [r for r in delivered if r["retries"] == 0]
@@ -89,8 +92,6 @@ def summarize(rows, src):
     failed = sent - len(delivered)
     rtts = sorted(r["rtt"] for r in delivered if r["rtt"] is not None)
     rtts_ft = sorted(r["rtt"] for r in first_try if r["rtt"] is not None)
-    # esecuri care NU sunt timeout de ACK (ex. WebSocket inchis -> "Send failed"): nu sunt pierderi radio
-    send_errors = sum(1 for r in rows if not r["delivered"] and r["error"] not in ("", "Timeout / No ACK"))
     rssis = [r["rssi"] for r in rows if r["rssi"] is not None]
     limit = 500.0 if src == "ui" else 50.0  # cerinte nefunctionale: ACK < 500 ms (UI), RTT radio < 50 ms (fw)
 
@@ -98,6 +99,7 @@ def summarize(rows, src):
         return round(100.0 * n / sent, 2) if sent else None
 
     return {
+        "attempted": attempted,
         "sent": sent,
         "delivered": len(delivered),
         "first_try": len(first_try),
@@ -106,14 +108,14 @@ def summarize(rows, src):
         "first_try_pct": pct(len(first_try)),
         "recovered_pct": pct(len(recovered)),
         "final_loss_pct": pct(failed),
-        "total_retransmissions": sum(r["retries"] for r in delivered),
+        "delivered_retransmissions": sum(r["retries"] for r in delivered),
         "mean_rtt_ms": round(statistics.fmean(rtts), 2) if rtts else None,
         "std_rtt_ms": round(statistics.pstdev(rtts), 2) if len(rtts) > 1 else (0.0 if rtts else None),
         "median_rtt_ms": round(statistics.median(rtts), 2) if rtts else None,
         "p95_rtt_ms": percentile_nearest_rank(rtts, 95),
         "median_rtt_first_try_ms": round(statistics.median(rtts_ft), 2) if rtts_ft else None,
         "p95_rtt_first_try_ms": percentile_nearest_rank(rtts_ft, 95),
-        "ui_send_errors": send_errors,
+        "ui_send_errors": attempted - sent,
         "min_rtt_ms": rtts[0] if rtts else None,
         "max_rtt_ms": rtts[-1] if rtts else None,
         "pct_rtt_under_limit": round(100.0 * sum(1 for v in rtts if v < limit) / sent, 2) if sent else None,
@@ -172,7 +174,7 @@ def make_plots(by_cond_rows, pooled_rtts, out_dir, src):
         fl = [r["final_loss_pct"] or 0 for r in rows]
         ax[1].bar(x, ft, label="livrat din prima")
         ax[1].bar(x, rc, bottom=ft, label="recuperat prin retry")
-        ax[1].bar(x, fl, bottom=[a + b for a, b in zip(ft, rc)], label="esec final")
+        ax[1].bar(x, fl, bottom=[a + b for a, b in zip(ft, rc)], label="fara ACK in fereastra de masurare")
         ax[1].set_xticks(list(x))
         ax[1].set_xticklabels(labels)
         ax[1].set_ylim(0, 100)
@@ -211,9 +213,7 @@ def main():
         print(f"Nu exista fisiere brute care sa respecte conventia de nume in {res_dir}.\n"
               "Nimic de analizat (scriptul nu genereaza date).")
         return 0
-    out_dir.mkdir(parents=True, exist_ok=True)
-
-    per_run, pooled_rows, pooled_rtts = [], defaultdict(list), defaultdict(list)
+    per_run, pooled_rows = [], defaultdict(list)
     for p, m in files:
         rows = read_rows(p, m["src"])
         if not rows:
@@ -225,8 +225,11 @@ def main():
                         "source": m["src"], **s})
         key = (m["src"], m["test"], m["scenario"], m["dist"], m["dir"])
         pooled_rows[key].extend(rows)
-        pooled_rtts[(m["test"], m["scenario"], m["dist"], m["dir"])].extend(
-            r["rtt"] for r in rows if r["delivered"] and r["rtt"] is not None)
+
+    if not per_run:
+        print("Fisierele brute nu contin randuri de masurare. Nimic de analizat.")
+        return 0
+    out_dir.mkdir(parents=True, exist_ok=True)
 
     by_cond = []
     for (src, test, scen, dist, direction), rows in sorted(
@@ -240,7 +243,7 @@ def main():
     cols_cond = list(by_cond[0].keys())
     write_csv(out_dir / "summary_per_run.csv", per_run, cols_run)
     write_csv(out_dir / "summary_by_condition.csv", by_cond, cols_cond)
-    show = ["source", "test", "scenario", "distance", "direction", "runs", "sent", "first_try_pct",
+    show = ["source", "test", "scenario", "distance", "direction", "runs", "attempted", "sent", "first_try_pct",
             "recovered_pct", "final_loss_pct", "mean_rtt_ms", "std_rtt_ms", "median_rtt_ms",
             "p95_rtt_ms", "median_rtt_first_try_ms", "pct_rtt_under_limit", "ui_send_errors", "mean_rssi_dbm"]
     md = md_table(by_cond, show)

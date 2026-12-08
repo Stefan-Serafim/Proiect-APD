@@ -36,7 +36,7 @@ Telefoanele se țin cu **Mod Avion + Wi-Fi pornit**, conectate doar la SoftAP-ul
 ### 2.3 Repetări
 
 - Cazurile funcționale `FT`/`EC`: **3 repetări**; cazul trece doar dacă trece la toate trei (o eșuare izolată se raportează ca defect intermitent, nu se ignoră).
-- Cazurile `PT`: un lot = **un burst de 100 de mesaje** (valoarea fixă din interfață, vezi §4). Pe fiecare condiție: **3 loturi A→B** și **1 lot B→A** (verifică simetria). Total ≥ 400 de mesaje pe condiție, deci peste minimul de 100 din enunț.
+- Cazurile `PT`: un lot UI = **cel puțin 100 de mesaje acceptate**, colectate din minimum cinci burst-uri de 20. Un lot firmware = o comandă `/test 100`. Pe fiecare condiție: **3 loturi A→B** și **1 lot B→A** (verifică simetria). Total ≥ 400 de mesaje pe condiție, deci peste minimul de 100 din enunț.
 
 ### 2.4 Denumirea fișierelor brute
 
@@ -54,14 +54,14 @@ Scriptul `tests/tools/analyze_results.py` citește exact această convenție. Fi
 | Metrică | Definiție | Sursă |
 | --- | --- | --- |
 | RTT DATA→ACK | Timp de la **prima transmisie** a pachetului DATA până la primirea ACK-ului, în ms (rotunjit). Include timpul de așteptare dacă au fost retransmisii. **Nu** include latența telefon↔ESP32 (WebSocket/Wi-Fi). | `rtt_ms` din export UI |
-| RTT PING→PONG | Timp radio de dus-întors fără coadă de aplicație și fără UI. | `rtt_ms` din export `fw` |
+| RTT PING→PONG | Timp de la primul PING până la PONG, inclusiv timpul de așteptare dacă se retransmite. Pentru latența fără retransmisii se folosesc rezultatele din prima încercare. | `rtt_ms` din export `fw` |
 | Livrat din prima | Mesaj livrat cu `retries = 0`. | `retries` |
 | Recuperat prin retry | Mesaj livrat cu `retries ≥ 1`. | `retries` |
-| Eșec final | Mesaj care nu a primit ACK după toate încercările (`Failed`). | `status` / `acked` |
-| Pierdere finală % | eșecuri finale / mesaje trimise. | calculat |
-| Rată de livrare din prima % | livrate din prima / mesaje trimise. Include atât pierderea DATA, cât și pierderea ACK. | calculat |
-| % sub 500 ms | mesaje livrate cu RTT < 500 ms / mesaje trimise (eșecurile contează ca neconforme). | calculat |
-| Statistici RTT | medie, deviație standard (**de populație**, /N), mediană, percentila 95 (**nearest-rank**, rang = ⌈0,95·N⌉), min, max — doar pe mesajele livrate. Definițiile sunt aceleași ca în firmware și în `diagnostics.js`, ca valorile din UI și cele din raport să fie comparabile. | calculat |
+| Eșec final | Trimitere acceptată fără ACK în fereastra de măsurare. Pentru UI se verifică în firmware dacă mesajul a rămas definitiv nelivrat. | `status` / `acked` |
+| Pierdere finală % | mesaje fără ACK în fereastra de măsurare / trimiteri acceptate. Erorile locale de trimitere sunt raportate separat. | calculat |
+| Rată de livrare din prima % | livrate din prima / trimiteri acceptate. Include atât pierderea DATA, cât și pierderea ACK. | calculat |
+| % sub 500 ms | mesaje livrate cu RTT < 500 ms / trimiteri acceptate (eșecurile contează ca neconforme). | calculat |
+| Statistici RTT | medie, deviație standard (**de populație**, /N), mediană, percentila 95 (**nearest-rank**, rang = ⌈0,95·N⌉), min, max — doar pe mesajele livrate. Raportul folosește mediana standard. UI folosește nearest-rank și pentru mediană, deci valorile pot diferi pentru un număr par de eșantioane. | calculat |
 
 **Separarea pierderii DATA de pierderea ACK.** Expeditorul nu poate distinge cele două cazuri. Receptorul poate: `rx_duplicates` crește când a primit DATA a doua oară (ACK-ul anterior s-a pierdut sau a întârziat). De aceea, la fiecare lot `PT` se salvează `/info` de pe ambele plăci **înainte și după** lot (contoarele sunt cumulative de la pornire, deci se scade; ele se resetează la repornirea plăcii).
 
@@ -69,7 +69,7 @@ Scriptul `tests/tools/analyze_results.py` citește exact această convenție. Fi
 
 | Instrument | Ce face | Limitări de care ținem cont |
 | --- | --- | --- |
-| Panou Diagnostic → *Test burst* (`diagnostics.js`) | Trimite 100 de mesaje de chat reale, la 120 ms interval, cu așteptare de 1500 ms per mesaj. Exportă CSV per mesaj (`seq,scenario,id,status,retries,rtt_ms,rssi,error,timestamp`). Este metrica din enunț (DATA→ACK). | Numărul (100), intervalul și timeout-ul sunt fixe în `app.js`; coloana `scenario` este mereu `default` (de aceea scenariul stă în numele fișierului). Timeout-ul UI de 1500 ms este mai mic decât timpul după care firmware-ul declară eșecul (vezi observația O-3 din `performance_analysis.md`). Exportul de sumar (`exportSummaryCsv`) nu este legat la niciun buton. RSSI este gol sau 0 când firmware-ul nu îl raportează; scriptul tratează 0 ca valoare lipsă. |
+| Panou Diagnostic → *Test burst* (`diagnostics.js`) | Trimite 20 de mesaje de chat reale, la 120 ms interval, cu așteptare de 1500 ms per mesaj. Exportă CSV per mesaj (`seq,scenario,id,status,retries,rtt_ms,rssi,error,timestamp`). Este metrica din enunț (DATA→ACK). | Numărul (20) este setat în `app.js`, iar intervalul și timeout-ul au valori implicite în `diagnostics.js`; coloana `scenario` este mereu `default` (de aceea scenariul stă în numele fișierului). Timeout-ul UI de 1500 ms este mai mic decât timpul după care firmware-ul declară eșecul (vezi observația O-3 din `performance_analysis.md`). Exportul de sumar (`exportSummaryCsv`) nu este legat la niciun buton. RSSI este gol sau 0 când firmware-ul nu îl raportează; scriptul tratează 0 ca valoare lipsă. |
 | `/test N` în consola serială sau `POST /api/test` | Burst PING→PONG la nivel de firmware; `GET /api/metrics.csv` exportă `seq,acked,rtt_ms,retries,rssi_dbm`. | Maximum **500** de eșantioane păstrate (`TEST_MAX_SAMPLES`); măsoară alt flux decât chatul (nu trece prin coada de mesaje și nu ajunge la UI). Nu se compară direct cu RTT DATA→ACK. |
 | `/info` (serial) | `espnow_peers`, `encrypted`, canal, `tx_sent`, `ack1`, `retried`, `retrans`, `fail`, `rx`, `dup`. | Cumulativ de la pornire. |
 | `/loss <0..100>` | Pierde la **recepție** DATA (și PING) cu probabilitatea dată, pe nodul unde este setat. ACK/PONG **nu** sunt pierdute de simulare. | Se setează pe **receptor**. Setat pe expeditor nu afectează fluxul expeditor→receptor. |
@@ -108,7 +108,7 @@ Precondiție comună: ambele plăci flash-uite cu același commit, `/info` arat�
 | FT-07 | Ordine cronologică și marcaj temporal | Trimite alternativ 5 mesaje A→B și B→A. | Ordinea pe ambele ecrane este cronologică; fiecare mesaj are marcaj temporal. |
 | FT-08 | Istoric după reîncărcarea paginii | După FT-07, reîncarcă pagina pe ambele telefoane. | Istoricul sesiunii se reîncarcă (nu se pierd mesajele nici stările). |
 | FT-09 | Starea `Failed` vizibilă | Oprește B; trimite de la A. | După epuizarea încercărilor mesajul apare `Failed` pe A (vezi EC-03 pentru timpi). |
-| FT-10 | Export metrici | Rulează burst-ul din UI, apoi *Export*. Rulează `/test 100` și `GET /api/metrics.csv`. | Se obțin ambele CSV-uri cu coloanele din §2.4/§4; numărul de rânduri = numărul de mesaje trimise. |
+| FT-10 | Export metrici | Rulează burst-ul din UI, apoi *Export*. Rulează `/test 100` și `GET /api/metrics.csv`. | Se obțin ambele CSV-uri cu coloanele din §2.4/§4; numărul de rânduri corespunde încercărilor exportate. |
 | FT-11 | **C1** — 20 mesaje bidirecționale în timp real | Datele mobile oprite. Schimbă ≥ 20 de mesaje (10 A→B, 10 B→A, manual, texte diferite). | Toate 20 apar o singură dată la destinatar și ajung `Delivered`. |
 
 ## 7. Cazuri limită și robustețe (EC)
@@ -132,7 +132,7 @@ Precondiție comună: ambele plăci flash-uite cu același commit, `/info` arat�
 
 ## 8. Cazuri de performanță (PT)
 
-Toate rulările `PT` se fac cu aceeași orientare a plăcilor și a antenelor pe tot parcursul unei serii, **fără** `/loss` activ (`/info` → `sim_loss_pct = 0`), cu `CONFIG_CHAT_ACK_TIMEOUT_MS` și `CONFIG_CHAT_MAX_RETRIES` la valorile implicite (400 ms / 4), notate în fișa de rulare. Se măsoară mai întâi cu burst-ul din UI (sursa `ui`), apoi cu `/test 100` pe serial (sursa `fw`), în aceeași poziție.
+Toate rulările `PT` se fac cu aceeași orientare a plăcilor și a antenelor pe tot parcursul unei serii, **fără** `/loss` activ (`/info` → `sim_loss_pct = 0`), cu `CONFIG_CHAT_ACK_TIMEOUT_MS` și `CONFIG_CHAT_MAX_RETRIES` la valorile implicite (400 ms / 4), notate în fișa de rulare. Se măsoară mai întâi cu lotul de burst-uri din UI (sursa `ui`), apoi cu `/test 100` pe serial (sursa `fw`), în aceeași poziție.
 
 | ID | Scenariu fizic | Distanțe | Ce se măsoară | Note |
 | --- | --- | --- | --- | --- |
@@ -147,11 +147,11 @@ Toate rulările `PT` se fac cu aceeași orientare a plăcilor și a antenelor pe
 
 1. Fixează plăcile la distanță și notează fișa de rulare (§2.2). Verifică `sim_loss_pct = 0` și `encrypted=1`.
 2. Salvează `/info` de pe ambele plăci (**înainte**).
-3. Pe telefonul expeditorului: Diagnostic → *Test burst* (100 de mesaje) → așteaptă finalizarea → *Export*. Redenumește fișierul conform §2.4 (sursa `ui`).
+3. Pe telefonul expeditorului: Diagnostic → *Test burst* → așteaptă finalizarea → *Export*. Exportă după fiecare burst, înainte de următorul. Repetă până ai minimum 100 de trimiteri acceptate. Salvează fiecare CSV separat, cu un număr `r` unic în condiția și direcția respectivă, și notează în fișa de rulare ce fișiere formează lotul.
 4. Pe serialul expeditorului: `/test 100`; la final `GET /api/metrics.csv` (sau copiază rezultatul din consolă) → fișier cu sursa `fw`.
 5. Salvează `/info` pe ambele plăci (**după**).
-6. Repetă pașii 3–5 pentru loturile r2, r3 (A→B) și r1 B→A.
-7. Rulează `python tests/tools/analyze_results.py`, verifică avertismentele (ex.: lot cu < 100 de mesaje) și comite fișierele brute **împreună cu** fișa de rulare.
+6. Repetă pașii 3–5 pentru încă două loturi A→B și un lot B→A.
+7. Rulează `python tests/tools/analyze_results.py`, verifică avertismentele (ex.: condiție și direcție cu < 100 de trimiteri acceptate) și comite fișierele brute **împreună cu** fișa de rulare.
 
 ## 9. Unde se înregistrează rezultatele
 
