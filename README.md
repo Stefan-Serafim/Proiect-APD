@@ -36,6 +36,12 @@ Scriptul incarca firmware-ul si imaginea SPIFFS din `data/www/` in partitia `www
 
 Dupa ce incarci firmware-ul, deschide monitorul serial la 115200 si reporneste placa ca sa vezi mesajele de la pornire.
 
+## Criptarea ESP-NOW
+
+Cadrele unicast de mesagerie, ACK si test sunt criptate cu CCMP prin LMK. HELLO-ul de descoperire este broadcast si ramane necriptat, deoarece ESP-NOW nu cripteaza multicast/broadcast. Ambele noduri trebuie configurate cu acelasi `CONFIG_APP_ESPNOW_KEY_HEX` (64 caractere hexazecimale); cheia implicita din repository este publica si destinata exclusiv demonstratiei. Schimba cheia pentru orice utilizare in afara laboratorului. Comanda seriala `/info` afiseaza numarul peer-ilor criptati.
+
+Protocolul de verificare cu doua placi si tabelul de rezultate sunt in [docs/hardware_validation.md](docs/hardware_validation.md) si [tests/results/hardware-validation.csv](tests/results/hardware-validation.csv). Nu completa rezultate hardware inainte de a rula efectiv cazurile de test.
+
 Echipa Web poate verifica aspectul paginii in browser cand exista `data/www/index.html`. Mesageria se testeaza cu ambele placi dupa integrarea modulelor.
 
 ## Structura
@@ -51,7 +57,7 @@ Pune fiecare suita Unity care ruleaza pe PC intr-un folder `test/test_native_<mo
 
 ## Cum lucram pe GitHub
 
-Accepta invitatia la repository si foloseste branch-ul din tabel pentru rolul tau. Embedded si Web isi impart fisierele in echipa. Fiecare coleg pune 1-2 commituri cu schimbarile sale pe branch-ul echipei.
+Accepta invitatia la repository si foloseste branch-ul din tabel pentru rolul tau. Embedded lucreaza pe un branch comun, iar colegii Web lucreaza pe branch-urile lor. Fiecare coleg pune 1-2 commituri cu schimbarile sale pe branch-ul din tabel.
 
 Exemplu pentru Embedded. Pentru Web, Protocol sau QA, inlocuieste `feature/embedded` cu branch-ul tau.
 
@@ -70,7 +76,7 @@ git pull --rebase
 git push
 ```
 
-Primul push al unui coleg pe un branch `feature/...` deschide automat un PR catre `main`. Urmatoarele push-uri se aduna in acelasi PR.
+Primul push al unui coleg pe un branch `feature/...` sau pe unul dintre cele doua branch-uri Web deschide automat un PR catre `main`. Urmatoarele push-uri se aduna in acelasi PR.
 
 GitHub cere automat review lui Darius (`dcirstoc34-ai`) pentru PR-urile create la push-urile celorlalti colegi. Pentru un PR deschis manual, adauga-l pe Darius la `Reviewers`. Darius cere review unui alt coleg pentru PR-urile sale.
 
@@ -81,7 +87,8 @@ CI compileaza ambele noduri, genereaza imaginile SPIFFS si ruleaza suitele nativ
 | PM | `feature/<task>` | `docs/management/`, `docs/testing_protocol.md`, `scripts/plot_metrics.py` |
 | Technical Lead | `feature/<task>` | `docs/architecture.md`, `embedded/src/main/` |
 | Embedded | `feature/embedded` | `embedded/src/radio/`, `embedded/src/messaging/`, `embedded/src/server/` |
-| Web | `feature/web` | `data/www/` |
+| Web 1 | `web1-chat-ui` | Interfata de chat in `data/www/` |
+| Web 2 | `feat/web2-client-diagnostics` | `data/www/client.js`, `data/www/diagnostics.js` |
 | Protocol | `feature/protocol` | `embedded/src/protocol/`, `test/test_native_protocol/`, `docs/protocol_spec.md` |
 | QA | `feature/qa` | `docs/test_cases.md`, `docs/performance_analysis.md`, `tests/results/` |
 | DevOps | `main` sau `dev-ops` | `CMakeLists.txt`, `partitions.csv`, `sdkconfig.defaults`, `.github/`, `scripts/flash_nodes.ps1`, `README.md` |
