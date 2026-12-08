@@ -43,7 +43,7 @@ Sursele întâlnirilor sunt Sprint1.pdf, Sprint2.pdf și Sprint3.pdf ale echipei
 
 [Raport detaliat](../model/analysis/README.md) · [Date de intrare](../model/messages.csv) · [Indicatori pe scenariu](../model/analysis/by_scenario.csv)
 
-Cele 2.000 de rânduri reproduc modelul de referință. Le analizăm separat de jurnalul radio de la Cetățuie. Din 2.000 de mesaje, 1.580 au primit confirmare din prima, 383 după retransmitere și 37 au rămas fără confirmare. Rata finală de livrare este **98,15%**. Cele 643 de retransmisii includ 111 încercări pentru mesaje care au rămas fără confirmare.
+În [seria de referință](../model/README.md), 1.580 dintre cele 2.000 de mesaje au primit confirmare din prima, 383 după retransmitere și 37 au rămas fără confirmare. Rata finală de livrare este **98,15%**. Cele 643 de retransmisii includ 111 încercări pentru mesaje care au rămas fără confirmare.
 
 | Mediu | Confirmate / total | RTT median | P95 RTT | Cea mai mare distanță cu cel mult 1% eșecuri |
 |---|---:|---:|---:|---:|

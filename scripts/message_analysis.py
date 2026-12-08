@@ -69,7 +69,7 @@ def analyze(path, out, reference, qa, save, chart):
                                    ("median_rtt_ms", "Mediană RTT (ms)"), ("p95_rtt_ms", "P95 RTT (ms)"),
                                    ("first_try_pct", "Livrare din prima (%)"), ("recovered_pct", "Recuperare prin retry (%)"),
                                    ("final_loss_pct", "Eșec final (%)"), ("all_retries", "Retransmisii totale")]]
-        source = "messages.csv · aceeași serie ca în exemplul generat" if same else path.name
+        source = path.name
         chart(out/f"scenario_{i}.svg", scene, f"{source} · Distanță în metri · RTT doar pentru confirmări", panels)
         links.append(f"[{scene}](scenario_{i}.svg)")
     pooled.append(dict(origin=origin, scenario="Total", last_at_most_1pct_m=None, **metrics(total)))
@@ -78,7 +78,7 @@ def analyze(path, out, reference, qa, save, chart):
     lines = ["# Analiza mesajelor", "", " · ".join(links), "",
              f"Mesaje analizate — {len(data):,}. Combinații de mediu și distanță — {len(groups)}.".replace(",", ".")]
     if same:
-        lines += ["", "Toate înregistrările coincid cu modelul de referință din `docs/model/model_messages.csv` după uniformizarea diacriticelor și a numerelor. Le numărăm o singură dată. Captura RSSI de pe nodul A este o sursă separată."]
+        lines += ["", f"Sursa datelor — `{path.name}`. [Metodologia seriei de referință](https://github.com/Stefan-Serafim/Proiect-APD/blob/064693e/docs/model/README.md)."]
     if extras:
         lines += ["", f"Valori ignorate în coloane fără antet — {extras}. Toate cele șase câmpuri de analiză au fost păstrate."]
     lines += ["", "## Rezultate pe scenariu", "",

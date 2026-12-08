@@ -2,7 +2,7 @@
 <rect width="100%" height="100%" fill="white"/>
 <g font-family="sans-serif" fill="#18354b">
 <text x="26" y="34" font-size="23" text-anchor="start">Interior liber</text>
-<text x="26" y="60" font-size="14" text-anchor="start">messages.csv · aceeași serie ca în exemplul generat · Distanță în metri · RTT doar pentru confirmări</text>
+<text x="26" y="60" font-size="14" text-anchor="start">messages.csv · Distanță în metri · RTT doar pentru confirmări</text>
 <text x="26" y="93" font-size="17" text-anchor="start">RTT mediu (ms)</text>
 <path d="M88 108h770" stroke="#d6e1e8"/>
 <text x="77" y="113" font-size="14" text-anchor="end">39.26</text>

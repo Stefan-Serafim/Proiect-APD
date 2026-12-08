@@ -4,7 +4,7 @@
 
 Mesaje analizate — 2.000. Combinații de mediu și distanță — 20.
 
-Toate înregistrările coincid cu modelul de referință din `docs/model/model_messages.csv` după uniformizarea diacriticelor și a numerelor. Le numărăm o singură dată. Captura RSSI de pe nodul A este o sursă separată.
+Sursa datelor — `messages.csv`. [Metodologia seriei de referință](https://github.com/Stefan-Serafim/Proiect-APD/blob/064693e/docs/model/README.md).
 
 Valori ignorate în coloane fără antet — 1. Toate cele șase câmpuri de analiză au fost păstrate.
 

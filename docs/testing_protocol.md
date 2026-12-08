@@ -70,7 +70,7 @@ python scripts/plot_metrics.py docs/model/messages.csv --out build/messages
 
 Scriptul citește scenariul, distanța în metri, numărul de ordine, confirmarea (0 sau 1), numărul de retransmisii și RTT în ms. Fiecare combinație scenariu–distanță–număr trebuie să fie unică. Exportați separat sesiunile în care numerotarea reîncepe. Lăsați RTT gol la eșec. Coloanele fără antet sunt ignorate, iar raportul numără valorile găsite în ele.
 
-Rezultatul include [fișa completată pentru 20 de condiții](model/analysis/README.md), două tabele CSV și opt grafice pentru fiecare mediu. Comparația cu setul de referință folosește toate cele șase câmpuri, independent de ordinea rândurilor. Când valorile coincid, păstrați o singură copie în calcule. Pentru trasabilitatea unei sesiuni fizice, atașați fișa A și exporturile originale.
+Rezultatul include [fișa completată pentru 20 de condiții](model/analysis/README.md), două tabele CSV și opt grafice pentru fiecare mediu. Pentru trasabilitatea unei sesiuni fizice, atașați fișa A și exporturile originale.
 
 ## Calcul și reproducere
 
