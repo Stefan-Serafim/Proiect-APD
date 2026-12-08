@@ -107,7 +107,7 @@ def model(qa, save, out):
     save(out/"model_messages.csv", raw)
     save(out/"model_summary.csv", summary)
     c = Canvas(1000, "Latență, livrare și retransmisii",
-               "Model teoretic   •   100 de mesaje pentru fiecare combinație de distanță și mediu")
+               "Serie de referință generată   •   100 de mesaje pentru fiecare combinație de distanță și mediu")
     for i, (scene, color, _, _) in enumerate(SCENES):
         c.dot(48+240*i, 109, color, scene)
         c.text(62+240*i, 115, scene)

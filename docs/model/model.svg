@@ -2,7 +2,7 @@
 <rect width="100%" height="100%" fill="#f3f6fa"/>
 <g font-family="Arial, sans-serif">
 <text x="32" y="46" text-anchor="start" font-weight="700" font-size="26" fill="#19324a">Latență, livrare și retransmisii</text>
-<text x="32" y="75" text-anchor="start" font-weight="400" font-size="16" fill="#19324a">Model teoretic   •   100 de mesaje pentru fiecare combinație de distanță și mediu</text>
+<text x="32" y="75" text-anchor="start" font-weight="400" font-size="16" fill="#19324a">Serie de referință generată   •   100 de mesaje pentru fiecare combinație de distanță și mediu</text>
 <circle cx="48" cy="109" r="5" fill="#1564ad"><title>Interior liber</title></circle>
 <text x="62" y="115" text-anchor="start" font-weight="400" font-size="15" fill="#19324a">Interior liber</text>
 <circle cx="288" cy="109" r="5" fill="#ae4c10"><title>Doi pereți</title></circle>

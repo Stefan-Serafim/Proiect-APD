@@ -69,8 +69,8 @@ def analyze(path, out, reference, qa, save, chart):
                                    ("median_rtt_ms", "Mediană RTT (ms)"), ("p95_rtt_ms", "P95 RTT (ms)"),
                                    ("first_try_pct", "Livrare din prima (%)"), ("recovered_pct", "Recuperare prin retry (%)"),
                                    ("final_loss_pct", "Eșec final (%)"), ("all_retries", "Retransmisii totale")]]
-        title = scene + (" · Model teoretic" if same else "")
-        chart(out/f"scenario_{i}.svg", title, "Distanța în metri pe axa orizontală. RTT include numai mesajele confirmate.", panels)
+        source = "messages.csv · aceeași serie ca în exemplul generat" if same else path.name
+        chart(out/f"scenario_{i}.svg", scene, f"{source} · Distanță în metri · RTT doar pentru confirmări", panels)
         links.append(f"[{scene}](scenario_{i}.svg)")
     pooled.append(dict(origin=origin, scenario="Total", last_at_most_1pct_m=None, **metrics(total)))
     save(out/"by_distance.csv", details)
