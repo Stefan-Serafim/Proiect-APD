@@ -60,6 +60,18 @@ Copiați tabelul pentru fiecare lot. Folosiți „necunoscut” pentru informaț
 
 **Fișă recuperată · 08.12.2026 · PT-04 parțial.** Cetățuia Brașov, zăpadă, B→A, scenariu exportat `default`. 75 recepții distincte, RSSI mediu −75,69 dBm. Marcajul de 75 m apare pe A. Cel de 100 m apare numai pe B. Numărul trimiterilor, configurația exactă și RTT sunt necunoscute. Verdict INCOMPLET pentru C4. PM și QA repetă cu exporturi pereche. [Date și interpretare](management/sprint_reports.md).
 
+## Fișa C · importul unui jurnal consolidat
+
+Pentru [messages.csv](model/messages.csv), rulați din rădăcina proiectului
+
+```sh
+python scripts/plot_metrics.py docs/model/messages.csv --out build/messages
+```
+
+Scriptul citește scenariul, distanța în metri, numărul de ordine, confirmarea (0 sau 1), numărul de retransmisii și RTT în ms. Fiecare combinație scenariu–distanță–număr trebuie să fie unică. Exportați separat sesiunile în care numerotarea reîncepe. Lăsați RTT gol la eșec. Coloanele fără antet sunt ignorate, iar raportul numără valorile găsite în ele.
+
+Rezultatul include [fișa completată pentru 20 de condiții](model/analysis/README.md), două tabele CSV și opt grafice pentru fiecare mediu. Comparația cu setul de referință folosește toate cele șase câmpuri, independent de ordinea rândurilor. Când valorile coincid, păstrați o singură copie în calcule. Pentru trasabilitatea unei sesiuni fizice, atașați fișa A și exporturile originale.
+
 ## Calcul și reproducere
 
 Din trimiterile încercate scădem erorile locale pentru a obține N acceptate. Împărțim fiecare categorie la N și înmulțim cu 100. Prima încercare, recuperările prin retry și eșecurile finale trebuie să însumeze N înainte de rotunjire. Dacă N este zero, procentele rămân necompletate. Numărul retransmiterilor livrate însumează retry-urile mesajelor confirmate.

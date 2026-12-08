@@ -8,6 +8,7 @@ from collections import defaultdict
 from html import escape
 from pathlib import Path
 import metrics_dashboard as dashboard
+import message_analysis
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tests" / "tools"))
@@ -140,13 +141,22 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     capture = ROOT/"docs/management/field/node_a.csv"
     parser.add_argument("input", type=Path, nargs="?", default=capture,
-                        help="One recovered receiver CSV or a directory of QA sender batches")
+                        help="Receiver CSV, consolidated messages.csv or directory of QA sender batches")
     parser.add_argument("--out", type=Path, default=Path("build/metrics"))
     parser.add_argument("--model", action="store_true", help="Also generate a separate synthetic example")
     args = parser.parse_args()
     args.out.mkdir(parents=True, exist_ok=True)
     try:
-        (sender if args.input.is_dir() else receiver)(args.input, args.out)
+        if args.input.is_dir():
+            sender(args.input, args.out)
+        else:
+            with args.input.open(encoding="utf-8-sig", newline="") as stream:
+                header = next(csv.reader(stream), [])
+            if set(message_analysis.FIELDS).issubset(header):
+                message_analysis.analyze(args.input, args.out, ROOT/"docs/model/model_messages.csv",
+                                         qa, save, chart)
+            else:
+                receiver(args.input, args.out)
         if args.input.resolve() == capture.resolve():
             dashboard.field(read(capture), args.out/"field_dashboard.svg")
         if args.model:

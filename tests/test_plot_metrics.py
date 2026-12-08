@@ -1,4 +1,4 @@
-"""Only the receiver regression uses field data. Sender fixtures are synthetic."""
+"""Regression tests for receiver, consolidated and QA sender exports."""
 import sys
 import tempfile
 import unittest
@@ -11,6 +11,33 @@ import plot_metrics as pm
 
 
 class Metrics(unittest.TestCase):
+    def test_consolidated_capture(self):
+        source = ROOT / "docs/model/messages.csv"
+        ref = source.with_name("model_messages.csv")
+        data, extras = pm.message_analysis.load(source)
+        self.assertEqual((len(data), extras), (2000, 1))
+        self.assertEqual(data, pm.message_analysis.load(ref)[0])
+        pm.message_analysis.analyze(source, self.d, ref, pm.qa, pm.save, pm.chart)
+        total = pm.read(self.d/"by_scenario.csv")[-1]
+        self.assertEqual([total[k] for k in ("origin", "delivered", "failed", "all_retries", "p95_rtt_ms")],
+                         ["MODEL", "1963", "37", "643", "421.92"])
+        self.assertEqual(len(pm.read(self.d/"by_distance.csv")), 20)
+        for i in range(1, 4):
+            ET.parse(self.d/f"scenario_{i}.svg")
+
+    def test_consolidated_all_lost_and_duplicate(self):
+        path = self.d/"messages.csv"
+        header = "scenario,distance_m,seq,delivered,retries,rtt_ms\n"
+        row = "Exterior,50,1,0,3,\n"
+        path.write_text(header+row)
+        pm.message_analysis.analyze(path, self.d, ROOT/"docs/model/model_messages.csv",
+                                    pm.qa, pm.save, pm.chart)
+        result = pm.read(self.d/"by_distance.csv")[0]
+        self.assertEqual((result["origin"], result["median_rtt_ms"]), ("INPUT", ""))
+        path.write_text(header+row+row)
+        with self.assertRaises(ValueError):
+            pm.message_analysis.load(path)
+
     def test_dashboard(self):
         source = ROOT / "docs/management/field/node_a.csv"
         pm.dashboard.field(pm.read(source), self.d/"field.svg")

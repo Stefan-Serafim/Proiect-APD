@@ -39,6 +39,24 @@ Punctele reprezintă recepții individuale. Timpul de la pornire nu măsoară la
 
 Sursele întâlnirilor sunt Sprint1.pdf, Sprint2.pdf și Sprint3.pdf ale echipei. Datele de mai sus sunt datele întâlnirilor. Calendarul orientativ al disciplinei rezervă luna ianuarie pentru campania completă. Foile cu semnături rămân în arhiva echipei.
 
+## Analiza pe distanțe · messages.csv
+
+[Raport detaliat](../model/analysis/README.md) · [Date de intrare](../model/messages.csv) · [Indicatori pe scenariu](../model/analysis/by_scenario.csv)
+
+Cele 2.000 de rânduri reproduc modelul de referință. Le analizăm separat de jurnalul radio de la Cetățuie. Din 2.000 de mesaje, 1.580 au primit confirmare din prima, 383 după retransmitere și 37 au rămas fără confirmare. Rata finală de livrare este **98,15%**. Cele 643 de retransmisii includ 111 încercări pentru mesaje care au rămas fără confirmare.
+
+| Mediu | Confirmate / total | RTT median | P95 RTT | Cea mai mare distanță cu cel mult 1% eșecuri |
+|---|---:|---:|---:|---:|
+| Interior liber | 600 / 600 | 21,48 ms | 30,74 ms | 25 m, ultima poziție din serie |
+| Doi pereți | 592 / 600 | 23,59 ms | 423,88 ms | 15 m |
+| Exterior | 771 / 800 | 26,56 ms | 429,97 ms | 40 m |
+
+![Latență, livrare și retransmisii pe distanțe](../model/model.svg)
+
+**Ce arată comparația la 25 m.** În interior liber, 92 de mesaje din 100 ajung din prima și toate sunt confirmate în final. Prin doi pereți, 52 ajung din prima, 43 sunt recuperate și 5 rămân fără confirmare. Mediana crește cu numai 5,83 ms, însă P95 urcă de la 217,39 la 624,39 ms. La prezentare arătăm ambele valori pentru a explica întârzierile resimțite la retransmitere.
+
+**Ce verificăm în teren.** În seria de exterior, eșecurile cresc de la 1% la 40 m la 2% la 50 m. Pentru următoarea sesiune propunem o poziție intermediară la 45 m. Marcajul primit la 75 m în jurnalul A rămâne o dovadă punctuală de conectivitate.
+
 ## Plan de lucru și criterii de închidere
 
 Termenele de mai jos sunt propuneri interne. Data obligatorie a prezentării se verifică pe e-Learning.

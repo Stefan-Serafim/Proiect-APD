@@ -1,0 +1,206 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1974" width="900" height="1974">
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="sans-serif" fill="#18354b">
+<text x="26" y="34" font-size="23" text-anchor="start">Interior liber · Model teoretic</text>
+<text x="26" y="60" font-size="14" text-anchor="start">Distanța în metri pe axa orizontală. RTT include numai mesajele confirmate.</text>
+<text x="26" y="93" font-size="17" text-anchor="start">RTT mediu (ms)</text>
+<path d="M88 108h770" stroke="#d6e1e8"/>
+<text x="77" y="113" font-size="14" text-anchor="end">39.26</text>
+<text x="88" y="292" font-size="14" text-anchor="middle">0</text>
+<path d="M88 140h770" stroke="#d6e1e8"/>
+<text x="77" y="145" font-size="14" text-anchor="end">31.41</text>
+<text x="242" y="292" font-size="14" text-anchor="middle">5</text>
+<path d="M88 172h770" stroke="#d6e1e8"/>
+<text x="77" y="177" font-size="14" text-anchor="end">23.56</text>
+<text x="396" y="292" font-size="14" text-anchor="middle">10</text>
+<path d="M88 204h770" stroke="#d6e1e8"/>
+<text x="77" y="209" font-size="14" text-anchor="end">15.7</text>
+<text x="550" y="292" font-size="14" text-anchor="middle">15</text>
+<path d="M88 236h770" stroke="#d6e1e8"/>
+<text x="77" y="241" font-size="14" text-anchor="end">7.852</text>
+<text x="704" y="292" font-size="14" text-anchor="middle">20</text>
+<path d="M88 268h770" stroke="#d6e1e8"/>
+<text x="77" y="273" font-size="14" text-anchor="end">0</text>
+<text x="858" y="292" font-size="14" text-anchor="middle">25</text>
+<circle cx="118.80" cy="174.92" r="4" fill="#007c79"><title>1, 22.84</title></circle>
+<circle cx="242.00" cy="159.76" r="4" fill="#007c79"><title>5, 26.56</title></circle>
+<circle cx="396.00" cy="146.59" r="4" fill="#007c79"><title>10, 29.79</title></circle>
+<circle cx="550.00" cy="122.96" r="4" fill="#007c79"><title>15, 35.59</title></circle>
+<circle cx="704.00" cy="120.63" r="4" fill="#007c79"><title>20, 36.16</title></circle>
+<circle cx="858.00" cy="108.00" r="4" fill="#007c79"><title>25, 39.26</title></circle>
+<text x="26" y="328" font-size="17" text-anchor="start">Deviație standard RTT (ms)</text>
+<path d="M88 343h770" stroke="#d6e1e8"/>
+<text x="77" y="348" font-size="14" text-anchor="end">58.58</text>
+<text x="88" y="527" font-size="14" text-anchor="middle">0</text>
+<path d="M88 375h770" stroke="#d6e1e8"/>
+<text x="77" y="380" font-size="14" text-anchor="end">46.86</text>
+<text x="242" y="527" font-size="14" text-anchor="middle">5</text>
+<path d="M88 407h770" stroke="#d6e1e8"/>
+<text x="77" y="412" font-size="14" text-anchor="end">35.15</text>
+<text x="396" y="527" font-size="14" text-anchor="middle">10</text>
+<path d="M88 439h770" stroke="#d6e1e8"/>
+<text x="77" y="444" font-size="14" text-anchor="end">23.43</text>
+<text x="550" y="527" font-size="14" text-anchor="middle">15</text>
+<path d="M88 471h770" stroke="#d6e1e8"/>
+<text x="77" y="476" font-size="14" text-anchor="end">11.72</text>
+<text x="704" y="527" font-size="14" text-anchor="middle">20</text>
+<path d="M88 503h770" stroke="#d6e1e8"/>
+<text x="77" y="508" font-size="14" text-anchor="end">0</text>
+<text x="858" y="527" font-size="14" text-anchor="middle">25</text>
+<circle cx="118.80" cy="424.53" r="4" fill="#007c79"><title>1, 28.73</title></circle>
+<circle cx="242.00" cy="407.92" r="4" fill="#007c79"><title>5, 34.81</title></circle>
+<circle cx="396.00" cy="395.96" r="4" fill="#007c79"><title>10, 39.19</title></circle>
+<circle cx="550.00" cy="343.00" r="4" fill="#007c79"><title>15, 58.58</title></circle>
+<circle cx="704.00" cy="362.99" r="4" fill="#007c79"><title>20, 51.26</title></circle>
+<circle cx="858.00" cy="354.53" r="4" fill="#007c79"><title>25, 54.36</title></circle>
+<text x="26" y="563" font-size="17" text-anchor="start">Mediană RTT (ms)</text>
+<path d="M88 578h770" stroke="#d6e1e8"/>
+<text x="77" y="583" font-size="14" text-anchor="end">23.58</text>
+<text x="88" y="762" font-size="14" text-anchor="middle">0</text>
+<path d="M88 610h770" stroke="#d6e1e8"/>
+<text x="77" y="615" font-size="14" text-anchor="end">18.86</text>
+<text x="242" y="762" font-size="14" text-anchor="middle">5</text>
+<path d="M88 642h770" stroke="#d6e1e8"/>
+<text x="77" y="647" font-size="14" text-anchor="end">14.15</text>
+<text x="396" y="762" font-size="14" text-anchor="middle">10</text>
+<path d="M88 674h770" stroke="#d6e1e8"/>
+<text x="77" y="679" font-size="14" text-anchor="end">9.432</text>
+<text x="550" y="762" font-size="14" text-anchor="middle">15</text>
+<path d="M88 706h770" stroke="#d6e1e8"/>
+<text x="77" y="711" font-size="14" text-anchor="end">4.716</text>
+<text x="704" y="762" font-size="14" text-anchor="middle">20</text>
+<path d="M88 738h770" stroke="#d6e1e8"/>
+<text x="77" y="743" font-size="14" text-anchor="end">0</text>
+<text x="858" y="762" font-size="14" text-anchor="middle">25</text>
+<circle cx="118.80" cy="615.05" r="4" fill="#007c79"><title>1, 18.12</title></circle>
+<circle cx="242.00" cy="596.32" r="4" fill="#007c79"><title>5, 20.88</title></circle>
+<circle cx="396.00" cy="585.87" r="4" fill="#007c79"><title>10, 22.42</title></circle>
+<circle cx="550.00" cy="587.43" r="4" fill="#007c79"><title>15, 22.19</title></circle>
+<circle cx="704.00" cy="584.24" r="4" fill="#007c79"><title>20, 22.66</title></circle>
+<circle cx="858.00" cy="578.00" r="4" fill="#007c79"><title>25, 23.58</title></circle>
+<text x="26" y="798" font-size="17" text-anchor="start">P95 RTT (ms)</text>
+<path d="M88 813h770" stroke="#d6e1e8"/>
+<text x="77" y="818" font-size="14" text-anchor="end">222.4</text>
+<text x="88" y="997" font-size="14" text-anchor="middle">0</text>
+<path d="M88 845h770" stroke="#d6e1e8"/>
+<text x="77" y="850" font-size="14" text-anchor="end">177.9</text>
+<text x="242" y="997" font-size="14" text-anchor="middle">5</text>
+<path d="M88 877h770" stroke="#d6e1e8"/>
+<text x="77" y="882" font-size="14" text-anchor="end">133.4</text>
+<text x="396" y="997" font-size="14" text-anchor="middle">10</text>
+<path d="M88 909h770" stroke="#d6e1e8"/>
+<text x="77" y="914" font-size="14" text-anchor="end">88.96</text>
+<text x="550" y="997" font-size="14" text-anchor="middle">15</text>
+<path d="M88 941h770" stroke="#d6e1e8"/>
+<text x="77" y="946" font-size="14" text-anchor="end">44.48</text>
+<text x="704" y="997" font-size="14" text-anchor="middle">20</text>
+<path d="M88 973h770" stroke="#d6e1e8"/>
+<text x="77" y="978" font-size="14" text-anchor="end">2.842e-14</text>
+<text x="858" y="997" font-size="14" text-anchor="middle">25</text>
+<circle cx="118.80" cy="954.20" r="4" fill="#007c79"><title>1, 26.13</title></circle>
+<circle cx="242.00" cy="953.18" r="4" fill="#007c79"><title>5, 27.55</title></circle>
+<circle cx="396.00" cy="952.76" r="4" fill="#007c79"><title>10, 28.13</title></circle>
+<circle cx="550.00" cy="813.00" r="4" fill="#007c79"><title>15, 222.39</title></circle>
+<circle cx="704.00" cy="817.47" r="4" fill="#007c79"><title>20, 216.18</title></circle>
+<circle cx="858.00" cy="816.60" r="4" fill="#007c79"><title>25, 217.39</title></circle>
+<text x="26" y="1033" font-size="17" text-anchor="start">Livrare din prima (%)</text>
+<path d="M88 1048h770" stroke="#d6e1e8"/>
+<text x="77" y="1053" font-size="14" text-anchor="end">100</text>
+<text x="88" y="1232" font-size="14" text-anchor="middle">0</text>
+<path d="M88 1080h770" stroke="#d6e1e8"/>
+<text x="77" y="1085" font-size="14" text-anchor="end">80</text>
+<text x="242" y="1232" font-size="14" text-anchor="middle">5</text>
+<path d="M88 1112h770" stroke="#d6e1e8"/>
+<text x="77" y="1117" font-size="14" text-anchor="end">60</text>
+<text x="396" y="1232" font-size="14" text-anchor="middle">10</text>
+<path d="M88 1144h770" stroke="#d6e1e8"/>
+<text x="77" y="1149" font-size="14" text-anchor="end">40</text>
+<text x="550" y="1232" font-size="14" text-anchor="middle">15</text>
+<path d="M88 1176h770" stroke="#d6e1e8"/>
+<text x="77" y="1181" font-size="14" text-anchor="end">20</text>
+<text x="704" y="1232" font-size="14" text-anchor="middle">20</text>
+<path d="M88 1208h770" stroke="#d6e1e8"/>
+<text x="77" y="1213" font-size="14" text-anchor="end">0</text>
+<text x="858" y="1232" font-size="14" text-anchor="middle">25</text>
+<circle cx="118.80" cy="1051.20" r="4" fill="#007c79"><title>1, 98</title></circle>
+<circle cx="242.00" cy="1052.80" r="4" fill="#007c79"><title>5, 97</title></circle>
+<circle cx="396.00" cy="1054.40" r="4" fill="#007c79"><title>10, 96</title></circle>
+<circle cx="550.00" cy="1057.60" r="4" fill="#007c79"><title>15, 94</title></circle>
+<circle cx="704.00" cy="1059.20" r="4" fill="#007c79"><title>20, 93</title></circle>
+<circle cx="858.00" cy="1060.80" r="4" fill="#007c79"><title>25, 92</title></circle>
+<text x="26" y="1268" font-size="17" text-anchor="start">Recuperare prin retry (%)</text>
+<path d="M88 1283h770" stroke="#d6e1e8"/>
+<text x="77" y="1288" font-size="14" text-anchor="end">100</text>
+<text x="88" y="1467" font-size="14" text-anchor="middle">0</text>
+<path d="M88 1315h770" stroke="#d6e1e8"/>
+<text x="77" y="1320" font-size="14" text-anchor="end">80</text>
+<text x="242" y="1467" font-size="14" text-anchor="middle">5</text>
+<path d="M88 1347h770" stroke="#d6e1e8"/>
+<text x="77" y="1352" font-size="14" text-anchor="end">60</text>
+<text x="396" y="1467" font-size="14" text-anchor="middle">10</text>
+<path d="M88 1379h770" stroke="#d6e1e8"/>
+<text x="77" y="1384" font-size="14" text-anchor="end">40</text>
+<text x="550" y="1467" font-size="14" text-anchor="middle">15</text>
+<path d="M88 1411h770" stroke="#d6e1e8"/>
+<text x="77" y="1416" font-size="14" text-anchor="end">20</text>
+<text x="704" y="1467" font-size="14" text-anchor="middle">20</text>
+<path d="M88 1443h770" stroke="#d6e1e8"/>
+<text x="77" y="1448" font-size="14" text-anchor="end">0</text>
+<text x="858" y="1467" font-size="14" text-anchor="middle">25</text>
+<circle cx="118.80" cy="1439.80" r="4" fill="#007c79"><title>1, 2</title></circle>
+<circle cx="242.00" cy="1438.20" r="4" fill="#007c79"><title>5, 3</title></circle>
+<circle cx="396.00" cy="1436.60" r="4" fill="#007c79"><title>10, 4</title></circle>
+<circle cx="550.00" cy="1433.40" r="4" fill="#007c79"><title>15, 6</title></circle>
+<circle cx="704.00" cy="1431.80" r="4" fill="#007c79"><title>20, 7</title></circle>
+<circle cx="858.00" cy="1430.20" r="4" fill="#007c79"><title>25, 8</title></circle>
+<text x="26" y="1503" font-size="17" text-anchor="start">Eșec final (%)</text>
+<path d="M88 1518h770" stroke="#d6e1e8"/>
+<text x="77" y="1523" font-size="14" text-anchor="end">100</text>
+<text x="88" y="1702" font-size="14" text-anchor="middle">0</text>
+<path d="M88 1550h770" stroke="#d6e1e8"/>
+<text x="77" y="1555" font-size="14" text-anchor="end">80</text>
+<text x="242" y="1702" font-size="14" text-anchor="middle">5</text>
+<path d="M88 1582h770" stroke="#d6e1e8"/>
+<text x="77" y="1587" font-size="14" text-anchor="end">60</text>
+<text x="396" y="1702" font-size="14" text-anchor="middle">10</text>
+<path d="M88 1614h770" stroke="#d6e1e8"/>
+<text x="77" y="1619" font-size="14" text-anchor="end">40</text>
+<text x="550" y="1702" font-size="14" text-anchor="middle">15</text>
+<path d="M88 1646h770" stroke="#d6e1e8"/>
+<text x="77" y="1651" font-size="14" text-anchor="end">20</text>
+<text x="704" y="1702" font-size="14" text-anchor="middle">20</text>
+<path d="M88 1678h770" stroke="#d6e1e8"/>
+<text x="77" y="1683" font-size="14" text-anchor="end">0</text>
+<text x="858" y="1702" font-size="14" text-anchor="middle">25</text>
+<circle cx="118.80" cy="1678.00" r="4" fill="#007c79"><title>1, 0</title></circle>
+<circle cx="242.00" cy="1678.00" r="4" fill="#007c79"><title>5, 0</title></circle>
+<circle cx="396.00" cy="1678.00" r="4" fill="#007c79"><title>10, 0</title></circle>
+<circle cx="550.00" cy="1678.00" r="4" fill="#007c79"><title>15, 0</title></circle>
+<circle cx="704.00" cy="1678.00" r="4" fill="#007c79"><title>20, 0</title></circle>
+<circle cx="858.00" cy="1678.00" r="4" fill="#007c79"><title>25, 0</title></circle>
+<text x="26" y="1738" font-size="17" text-anchor="start">Retransmisii totale</text>
+<path d="M88 1753h770" stroke="#d6e1e8"/>
+<text x="77" y="1758" font-size="14" text-anchor="end">8</text>
+<text x="88" y="1937" font-size="14" text-anchor="middle">0</text>
+<path d="M88 1785h770" stroke="#d6e1e8"/>
+<text x="77" y="1790" font-size="14" text-anchor="end">6.4</text>
+<text x="242" y="1937" font-size="14" text-anchor="middle">5</text>
+<path d="M88 1817h770" stroke="#d6e1e8"/>
+<text x="77" y="1822" font-size="14" text-anchor="end">4.8</text>
+<text x="396" y="1937" font-size="14" text-anchor="middle">10</text>
+<path d="M88 1849h770" stroke="#d6e1e8"/>
+<text x="77" y="1854" font-size="14" text-anchor="end">3.2</text>
+<text x="550" y="1937" font-size="14" text-anchor="middle">15</text>
+<path d="M88 1881h770" stroke="#d6e1e8"/>
+<text x="77" y="1886" font-size="14" text-anchor="end">1.6</text>
+<text x="704" y="1937" font-size="14" text-anchor="middle">20</text>
+<path d="M88 1913h770" stroke="#d6e1e8"/>
+<text x="77" y="1918" font-size="14" text-anchor="end">0</text>
+<text x="858" y="1937" font-size="14" text-anchor="middle">25</text>
+<circle cx="118.80" cy="1873.00" r="4" fill="#007c79"><title>1, 2</title></circle>
+<circle cx="242.00" cy="1853.00" r="4" fill="#007c79"><title>5, 3</title></circle>
+<circle cx="396.00" cy="1833.00" r="4" fill="#007c79"><title>10, 4</title></circle>
+<circle cx="550.00" cy="1773.00" r="4" fill="#007c79"><title>15, 7</title></circle>
+<circle cx="704.00" cy="1773.00" r="4" fill="#007c79"><title>20, 7</title></circle>
+<circle cx="858.00" cy="1753.00" r="4" fill="#007c79"><title>25, 8</title></circle>
+</g></svg>
